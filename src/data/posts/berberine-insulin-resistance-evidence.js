@@ -9,6 +9,7 @@ export default {
     "gut-microbiome"
   ],
   "date": "2026-11-21",
+  "featured": true,
   "image": "/images/berberine-insulin-resistance-evidence.jpg",
   "cats": [
     "nutrition",
