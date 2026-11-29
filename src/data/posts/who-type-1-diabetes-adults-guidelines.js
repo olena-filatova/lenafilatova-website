@@ -105,6 +105,11 @@ export default {
         "title": "Related reading",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "Convert the targets in this guideline between % and mmol/mol."
+          },
+          {
             "name": "Perimenopause or your thyroid? How to tell when you also have type 1 diabetes",
             "url": "/blog/perimenopause-or-thyroid-type-1-diabetes/",
             "desc": "The other diagnosis that gets missed in women over 40 with type 1 — and the blood test you are already entitled to."
@@ -227,6 +232,11 @@ export default {
         "t": "links",
         "title": "Читати далі",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Переведіть цільові значення з цих рекомендацій між % і ммоль/моль."
+          },
           {
             "name": "Перименопауза чи щитоподібна залоза? Як розрізнити, коли у вас ще й діабет 1 типу",
             "url": "/ua/blog/perimenopause-or-thyroid-type-1-diabetes/",

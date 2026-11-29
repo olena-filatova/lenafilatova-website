@@ -155,6 +155,11 @@ export default {
         "t": "links",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "Turn a winter HbA1c into % or mmol/mol and the average glucose behind it."
+          },
+          {
             "name": "Walking after meals and what it does to blood sugar",
             "url": "/blog/walking-after-meals-blood-sugar/",
             "desc": "The ten minutes that most of the winter effect comes down to."
@@ -399,6 +404,11 @@ export default {
       {
         "t": "links",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Переведіть зимовий HbA1c у % чи ммоль/моль і подивіться середню глюкозу за ним."
+          },
           {
             "name": "Ходьба після їжі: як вона впливає на цукор",
             "url": "/ua/blog/walking-after-meals-blood-sugar/",
