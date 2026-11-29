@@ -191,6 +191,11 @@ export default {
         "title": "UK resources worth knowing about",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "The units used in these studies, converted both ways, with a reference table."
+          },
+          {
             "name": "Diabetes UK — Type 2 diabetes",
             "url": "https://www.diabetes.org.uk/about-diabetes/type-2-diabetes",
             "desc": "Comprehensive, evidence-based information on type 2 diabetes management, remission and lifestyle approaches. They also run a helpline on 0345 123 2399."
@@ -411,6 +416,11 @@ export default {
         "t": "links",
         "title": "Британські ресурси, які варто знати",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Одиниці з цих досліджень, переведені в обидва боки, з довідковою таблицею."
+          },
           {
             "name": "Diabetes UK — Діабет 2 типу",
             "url": "https://www.diabetes.org.uk/about-diabetes/type-2-diabetes",

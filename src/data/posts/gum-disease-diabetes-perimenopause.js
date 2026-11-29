@@ -200,6 +200,11 @@ export default {
         "title": "Related reading",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "Switch an HbA1c between % and mmol/mol, and see the average glucose it means."
+          },
+          {
             "name": "Perimenopause and diabetes: what is really happening to your blood sugar",
             "url": "/blog/perimenopause-diabetes-blood-sugar/",
             "desc": "The pillar piece behind everything in this post."
@@ -427,6 +432,11 @@ export default {
         "t": "links",
         "title": "Читайте також",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Переведіть HbA1c між % і ммоль/моль і подивіться, якому середньому цукру він відповідає."
+          },
           {
             "name": "Перименопауза й діабет: що насправді відбувається з цукром у крові",
             "url": "/ua/blog/perimenopause-diabetes-blood-sugar/",

@@ -302,6 +302,8 @@ td:first-child { font-weight: 700; color: var(--ink); }
 .related { margin-top: 28px; font-size: 14.5px; }
 .related a, .faq a, .disclaimer a { color: var(--accent); }
 .related ul { list-style: none; margin-top: 8px; display: grid; gap: 6px; }
+.prose p { font-size: 14.5px; line-height: 1.6; }
+.prose p + p { margin-top: 12px; }
 .disclaimer { margin-top: 24px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 14px; }
 
 @media (max-width: 420px) {
@@ -668,7 +670,7 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
   <div class="header">
     <p class="kicker">Безкоштовно · без реєстрації</p>
     <h1>Конвертер HbA1c і цукру в крові</h1>
-    <p>Переведіть HbA1c з % у ммоль/моль і назад, дізнайтеся, якому середньому цукру він відповідає, і конвертуйте показники глюкози між ммоль/л і мг/дл.</p>
+    <p>Переведіть HbA1c з % у ммоль/моль і назад, дізнайтеся, якому середньому цукру він відповідає, і конвертуйте показники глюкози між ммоль/л і мг/дл. У Британії лабораторії подають HbA1c у ммоль/моль, тож цей конвертер потрібен, коли старий запис, застосунок CGM або американське дослідження дають відсотки.</p>
   </div>
 
   <section class="card" aria-labelledby="a1cTitle">
@@ -692,6 +694,13 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
     </dl>
     <div class="band" id="a1cBand" role="status"></div>
     <p class="note" id="gmiNote" hidden></p>
+  </section>
+
+  <section class="card prose" aria-labelledby="ukTitle">
+    <h2 id="ukTitle">HbA1c у Британії: що означають цифри</h2>
+    <p>Британські лабораторії подають HbA1c у ммоль/моль &mdash; це одиниця IFCC. Відсотки, старіша одиниця DCCT, досі трапляються в записах до 2011 року, у застосунках CGM і в американських дослідженнях, тому їх так часто доводиться переводити.</p>
+    <p>Менше за 42&nbsp;ммоль/моль (6,0%) &mdash; це норма. Від 42 до 47&nbsp;ммоль/моль (6,0&ndash;6,4%) означає підвищений ризик діабету 2 типу. 48&nbsp;ммоль/моль (6,5%) або вище &mdash; рівень, за яким ставлять діагноз, зазвичай із підтвердженням другим аналізом.</p>
+    <p>Щодо цілей: NICE радить 48&nbsp;ммоль/моль (6,5%) або нижче для більшості дорослих із діабетом 1 типу. Для 2 типу &mdash; 48&nbsp;ммоль/моль, якщо лікування це дієта або один препарат, що не викликає гіпо, і 53&nbsp;ммоль/моль (7,0%) на препаратах, які можуть. Ваша команда може поставити іншу цифру, а в США діапазон предіабету починається нижче, з 5,7% (39&nbsp;ммоль/моль).</p>
   </section>
 
   <section class="card" aria-labelledby="gluTitle">

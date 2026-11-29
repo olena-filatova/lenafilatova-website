@@ -97,6 +97,11 @@ export default {
         "title": "Related reading",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "Convert the HbA1c targets in the consensus between % and mmol/mol."
+          },
+          {
             "name": "Type 2 diabetes is rising twice as fast in women under 40 — and care hasn’t caught up",
             "url": "/blog/type2-diabetes-women-under-40-sex-bias/",
             "desc": "The group the consensus now flags as deteriorating faster and needing earlier treatment."
@@ -197,6 +202,11 @@ export default {
         "t": "links",
         "title": "Читайте також",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Переведіть цільові HbA1c з консенсусу між % і ммоль/моль."
+          },
           {
             "name": "Діабет 2 типу зростає вдвічі швидше серед жінок до 40 — а система догляду цього ще не наздогнала",
             "url": "/ua/blog/type2-diabetes-women-under-40-sex-bias/",
