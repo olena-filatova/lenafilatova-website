@@ -264,6 +264,11 @@ export default {
         "title": "Two places worth reading before you decide anything",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "Check what a change in HbA1c of half a point actually means in average glucose."
+          },
+          {
             "name": "Diabetes UK — Fasting and diabetes",
             "url": "https://www.diabetes.org.uk/living-with-diabetes/eating/fasting",
             "desc": "Who is usually not expected to fast, what to do about hypos and ketones, and when to break a fast."
@@ -555,6 +560,11 @@ export default {
         "t": "links",
         "title": "Два джерела, які варто прочитати, перш ніж щось вирішувати",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Перевірте, що насправді означає зміна HbA1c на пів відсотка в середній глюкозі."
+          },
           {
             "name": "Diabetes UK — Голодування та діабет",
             "url": "https://www.diabetes.org.uk/living-with-diabetes/eating/fasting",

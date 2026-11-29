@@ -1,5 +1,5 @@
 # recipe--valentine-love-salad
 
-- Last checked: 2026-10-19
-- PR: (opened in this run)
-- Notes: Title dropped "Heart" from "Heart Salad" (central to the recipe — vegetables are cut into heart shapes) — fixed to "Салат-серце «Покажи любов»". Standardised "salad leaves" to "листя салату" (ingredients + method step 1), matching the term already used for the same ingredient elsewhere on the site (`chickpea-olive-avocado-salad`) and matching the recipe's own method step 3, which already said "листя". Rest of the text (why, nutrition, ingredients, remaining method steps) matches EN and reads naturally.
+- Last checked: 2026-11-29
+- PR: (opened in this run — see the `UA proofread: recipe--carrot-muffins, recipe--valentine-love-salad` PR)
+- Notes: Second pass, 6 fixes. «листкова зелень» (that word means flaky, as in pastry) → «листова зелень», the term used elsewhere on the site. The long intro sentence is split so it reads naturally. «червоні перці, без верхівки та низу» → «червоні солодкі перці, з відрізаними верхівками й донцями» (makes clear it is bell pepper, not chilli). Euphony fix «у широку» → «в широку». «розкидайте» → «зверху розкладіть» (for "scatter over"), and «формою» → «формочкою» (a small cutter, not a baking tin). The method now says «бальзамічний оцет», matching the ingredient list, and "just before serving" is rendered in full as «безпосередньо перед подачею».

@@ -222,6 +222,11 @@ export default {
         "title": "Related reading",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "Put your own result in and see the average glucose it implies — the gap this post is about, in your numbers."
+          },
+          {
             "name": "Why your blood sugar goes haywire in perimenopause",
             "url": "/blog/perimenopause-diabetes-blood-sugar/",
             "desc": "The hormonal background to insulin needs that have stopped making sense."
@@ -479,6 +484,11 @@ export default {
         "t": "links",
         "title": "Читайте також",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Введіть свій результат і побачте, якому середньому цукру він відповідає — та сама розбіжність, про яку ця стаття, у ваших числах."
+          },
           {
             "name": "Чому цукор у крові скаче в перименопаузі",
             "url": "/ua/blog/perimenopause-diabetes-blood-sugar/",

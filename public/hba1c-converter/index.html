@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>HbA1c Converter: % to mmol/mol & Average Glucose — Lena Filatova</title>
-<meta name="description" content="Free HbA1c converter: switch between % and mmol/mol, see the average blood sugar it means in mmol/L and mg/dL, and convert glucose readings. With a reference table.">
+<title>HbA1c Converter UK: % to mmol/mol & Average Glucose — Lena Filatova</title>
+<meta name="description" content="Free UK HbA1c converter and calculator: switch between % and mmol/mol, see the average blood sugar in mmol/L and mg/dL, with the NICE 42 and 48 mmol/mol thresholds and a reference table.">
 <link rel="canonical" href="https://lenafilatova.co.uk/hba1c-converter/">
 <link rel="alternate" hreflang="en" href="https://lenafilatova.co.uk/hba1c-converter/">
 <link rel="alternate" hreflang="uk" href="https://lenafilatova.co.uk/hba1c-converter-ua/">
@@ -302,6 +302,8 @@ td:first-child { font-weight: 700; color: var(--ink); }
 .related { margin-top: 28px; font-size: 14.5px; }
 .related a, .faq a, .disclaimer a { color: var(--accent); }
 .related ul { list-style: none; margin-top: 8px; display: grid; gap: 6px; }
+.prose p { font-size: 14.5px; line-height: 1.6; }
+.prose p + p { margin-top: 12px; }
 .disclaimer { margin-top: 24px; font-size: 13px; color: var(--muted); border-top: 1px solid var(--rule); padding-top: 14px; }
 
 @media (max-width: 420px) {
@@ -695,7 +697,7 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
   <div class="header">
     <p class="kicker">Free tool · no sign-up</p>
     <h1>HbA1c &amp; blood sugar converter</h1>
-    <p>Convert HbA1c between % and mmol/mol, see the average blood sugar it corresponds to, and switch glucose readings between mmol/L and mg/dL.</p>
+    <p>Convert HbA1c between % and mmol/mol, see the average blood sugar it corresponds to, and switch glucose readings between mmol/L and mg/dL. UK labs report HbA1c in mmol/mol, so this is the converter to reach for when an older record, a CGM app or an American study hands you a percentage instead.</p>
   </div>
 
   <section class="card" aria-labelledby="a1cTitle">
@@ -719,6 +721,13 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
     </dl>
     <div class="band" id="a1cBand" role="status"></div>
     <p class="note" id="gmiNote" hidden></p>
+  </section>
+
+  <section class="card prose" aria-labelledby="ukTitle">
+    <h2 id="ukTitle">HbA1c in the UK: what the numbers mean</h2>
+    <p>UK laboratories report HbA1c in mmol/mol, the IFCC unit. Percentages, the older DCCT unit, still turn up in records from before 2011, in CGM apps and in American research, which is why the two so often need converting.</p>
+    <p>Below 42&nbsp;mmol/mol (6.0%) is the normal range. From 42 to 47&nbsp;mmol/mol (6.0&ndash;6.4%) means a higher risk of type 2 diabetes. 48&nbsp;mmol/mol (6.5%) or above is the level used to diagnose it, normally confirmed with a second test.</p>
+    <p>On targets, NICE suggests 48&nbsp;mmol/mol (6.5%) or lower for most adults with type 1 diabetes. For type 2 it suggests 48&nbsp;mmol/mol when you are managed by diet or by a single medicine that cannot cause hypos, and 53&nbsp;mmol/mol (7.0%) on medicines that can. Your own team may set a different number for you, and in the US the prediabetes range starts lower, at 5.7% (39&nbsp;mmol/mol).</p>
   </section>
 
   <section class="card" aria-labelledby="gluTitle">

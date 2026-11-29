@@ -170,6 +170,11 @@ export default {
         "title": "Keep reading",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "The 42 and 48 mmol/mol lines in both units, with the full reference table."
+          },
+          {
             "name": "Perimenopause & diabetes: what’s really happening to your blood sugar",
             "url": "/blog/perimenopause-diabetes-blood-sugar/",
             "desc": "The same decade, written from the other side of a diagnosis — 23 years of type 1, and what changed from 38."
@@ -362,6 +367,11 @@ export default {
         "t": "links",
         "title": "Читайте також",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Межі 42 і 48 ммоль/моль в обох одиницях, з повною довідковою таблицею."
+          },
           {
             "name": "Перименопауза й діабет: що насправді відбувається з вашим цукром",
             "url": "/ua/blog/perimenopause-diabetes-blood-sugar/",
