@@ -1,6 +1,7 @@
 export default {
   "slug": "who-type-1-diabetes-adults-guidelines",
   "date": "2026-11-22",
+  "featured": true,
   "image": "/images/who-type-1-diabetes-adults-guidelines.jpg",
   "cats": [
     "diabetes"
