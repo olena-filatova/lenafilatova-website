@@ -1,9 +1,5 @@
 # recipe--caprese-valentine-salad
 
-- Last checked: 2026-10-19
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/419
-- Notes: Fixed a case-agreement error in method step 1 ("з кожного скибочки" →
-  "з кожної скибочки" — скибочка is feminine, so the modifier needs the feminine
-  genitive). Added "просто" in the intro to match EN "dressed simply with olive
-  oil and balsamic", which the UA had slightly flattened. Everything else matched
-  the EN meaning and read naturally.
+- Last checked: 2026-11-29 (second pass; previous 2026-10-19)
+- PR: (opened in this run — see the `UA proofread: recipe--shrimp-heart-appetizer, recipe--caprese-valentine-salad` PR)
+- Notes: 4 fixes. Title "до Дня Валентина" → "до Дня святого Валентина" (standard name). `why`: "готовий за хвилини, заправлений просто…" (ambiguous "просто") → "готується за кілька хвилин, а заправка — лише оливкова олія та бальзамік". Method steps 1–2: added "скибочками", "формочкою для печива" (EN "cookie cutter"), and "такої ж" → "такої самої". Ingredients and the remaining steps read naturally; no other issues.

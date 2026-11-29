@@ -117,6 +117,11 @@ export default {
         "title": "Related reading",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "The 48 mmol/mol remission threshold in % as well, with the average glucose behind it."
+          },
+          {
             "name": "What new research says about type 2 diabetes",
             "url": "/blog/type-2-diabetes-research/",
             "desc": "The DiRECT remission data at five years, and what else is actually worth trying."
@@ -256,6 +261,11 @@ export default {
         "t": "links",
         "title": "Читайте також",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Поріг ремісії 48 ммоль/моль також у %, із середньою глюкозою за ним."
+          },
           {
             "name": "Що каже нове дослідження про діабет 2 типу",
             "url": "/ua/blog/type-2-diabetes-research/",

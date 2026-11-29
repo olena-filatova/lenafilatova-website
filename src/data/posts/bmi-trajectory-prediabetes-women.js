@@ -76,6 +76,11 @@ export default {
         "title": "Related reading",
         "items": [
           {
+            "name": "HbA1c converter",
+            "url": "/hba1c-converter/",
+            "desc": "Where a borderline HbA1c sits in both units, against the UK thresholds."
+          },
+          {
             "name": "Type 2 diabetes is rising twice as fast in women under 40 — and care hasn’t caught up",
             "url": "/blog/type2-diabetes-women-under-40-sex-bias/",
             "desc": "The same age group as this cohort, and why their risk keeps being read as somebody else’s."
@@ -158,6 +163,11 @@ export default {
         "t": "links",
         "title": "Читайте також",
         "items": [
+          {
+            "name": "Конвертер HbA1c",
+            "url": "/hba1c-converter-ua/",
+            "desc": "Де пограничний HbA1c у двох одиницях — проти британських порогів."
+          },
           {
             "name": "Діабет 2 типу зростає вдвічі швидше в жінок до 40 — а медицина за цим не встигає",
             "url": "/ua/blog/type2-diabetes-women-under-40-sex-bias/",

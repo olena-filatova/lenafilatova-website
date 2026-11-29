@@ -1,5 +1,5 @@
 # recipe--valentine-heart-cookies
 
-- Last checked: 2026-10-20
+- Last checked: 2026-11-29 (second cycle; previously 2026-10-20)
 - PR: (this PR)
-- Notes: First proofread of this item — `src/data/recipes.js`, the `valentine-heart-cookies` recipe's `ua` values (title, why, nutrition, meta, ingredients, method). Three small fixes: "стримують природний цукор фруктів" (English-style possessive order) → "стримують природний фруктовий цукор"; "1 середньо-великий банан" (awkward ad-hoc compound adjective) → "1 банан середнього або великого розміру"; and "Складіть серце-начинку між двома печивами" (ambiguous noun compound) → "Вкладіть серцеподібну начинку між двома печивами" for clarity. No changes to quantities, units, or `en` text.
+- Notes: 5 fixes. Title «Печиво «Серце Валентина»» (reads as "the heart of a man called Valentyn") → «Печиво-серця без випікання до Дня святого Валентина». «Заморозка» → «Заморожування» (more standard). Method: «Збийте горіхи та насіння… до тіста» (calque of "blend … to a dough") → «Подрібніть … в блендері … і замісіть тісто»; «розподіліть на дошці та заморозьте до твердості» → «розкладіть рівним шаром … й заморозьте, доки не затвердне»; «між двома печивами» (awkward plural of uncountable «печиво») → «між двома печивинками», «Повторіть із рештою». Quantities, units, `en` untouched.
