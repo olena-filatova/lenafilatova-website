@@ -1,9 +1,5 @@
 # recipe--shrimp-heart-appetizer
 
-- Last checked: 2026-10-19
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/419
-- Notes: Fixed a calque ("блакитний сир" → "сир з блакитною пліснявою" for "blue cheese")
-  and restored "skewers" (шпажки) in the UA title, which the previous translation had
-  dropped even though the dish and method are built around them. Rest of the text
-  (ingredients, method) matched the EN meaning and read naturally; no grammar or
-  punctuation issues found there.
+- Last checked: 2026-11-29 (second pass; previous 2026-10-19)
+- PR: (opened in this run — see the `UA proofread: recipe--shrimp-heart-appetizer, recipe--caprese-valentine-salad` PR)
+- Notes: 8 fixes. Rewrote the `why` text, which had a dangling "у поєднанні з…" and the calque "глазурує"; "смажені" → "на грилі" to match EN "grilled". Method: "по чотири" → "чотири з них" (EN says four prawns, not four each), "наповнений/наповніть" → "начинений/начиніть", "до гладкості" → "до однорідності", added "настоюватися" for "steep", "до прогрівання" → "доки креветки повністю прогріються", and step 6 now says which brandy (the steeping liquid, EN "the brandy") and "чорним перцем" instead of a second bare "перцем". Ingredient "плюс за потреби" → "і ще трохи за потреби".
