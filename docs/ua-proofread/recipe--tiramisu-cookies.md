@@ -1,14 +1,9 @@
 # recipe--tiramisu-cookies
 
-Last checked: 2026-10-19
-PR: (this PR)
-
-Notes: no issues found. Checked title, why, nutrition, meta, ingredients
-and method paragraph-by-paragraph against EN. Title correctly uses «»
-guillemets for the dish name; section headers "— ПЕЧИВО —" / "— КРЕМ —"
-mirror EN's em-dash style; apostrophes already curly (’); grammar and case
-agreement correct throughout. "олії каноли" for "canola oil" is a loanword
-rendering rather than "ріпакова олія" — it's the only canola-oil mention in
-the file, so there's no cross-recipe inconsistency, and it's understandable
-and in real use in Ukrainian, so left as is. No hero/imgAlt field exists for
-this recipe in either language — pre-existing content gap, out of scope.
+- Last checked: 2026-11-29
+- PR: (see PR titled "UA proofread: recipe--almond-cranberry-cookies, recipe--tiramisu-cookies")
+- Notes: 6 fixes (second cycle). Meaning: «бісквіт класичного тірамісу» → «печиво савоярді в класичному
+  тірамісу» (EN: sponge fingers). Terminology: «олії каноли» → «ріпакової олії» (matches the site's other
+  canola mention). Calques: «з’єднайте в м’яке тісто» → «замісіть… м’яке тісто»; «до гладкості» → «до
+  однорідності»; «між двома печивами» → «на одне печиво, накрийте другим». «при 175°C» → «за 175°C».
+  No numbers changed.
