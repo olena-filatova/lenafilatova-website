@@ -1,5 +1,5 @@
 # post--ada-easd-2026-type-2-diabetes-consensus
 
 - Last checked: 2026-11-30 (second cycle; previously 2026-10-21)
-- PR: opened from branch `claude/ua-proofread-20261130-0602` (see "UA proofread: post--ada-easd-2026-type-2-diabetes-consensus, recipe--salmon-asparagus-foil")
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/648
 - Notes: 22 fixes. Meaning vs EN (4): metaDesc restored "type 2 diabetes care"; excerpt restored "nobody quoted"; "cardiovascular, kidney or heart-failure risk" rendered properly (×2, body + FAQ). Calques/style (12): «Складіть це разом» → «Якщо скласти все це докупи»; «рамку здорової поведінки» → «підходи до здорової поведінки»; «ревізія» → «перегляд»; «надати перевагу продовженню метформіну» → «захоче й далі приймати метформін»; «не рандомізованих саме під це питання»; «визнаваною рисою»; «пишуть… написано» repetition; «найкорисніше» → «найпрактичніше» (actionable); etc. Grammar/punctuation (3): «перелічує чому» → «перелічує причини»; «при ШКФ» → «за ШКФ»; heading «Статеві відмінності» capitalised. Consistency (1): "Read also" link name now matches the linked post's UA title. UA metaDesc 152, excerpt 161 chars. Numbers, URLs, slugs, `en` untouched.
