@@ -1348,11 +1348,11 @@ export const RECIPES = [
     slug: 'frozen-strawberry-yogurt', dateAdded: '2026-07-10', img: '115-frozen-strawberry-yogurt.jpg', cat: 'dessert', gi: 38,
     tags: ['sugar-free', 'gluten-free', 'vegetarian'],
     title: { en: 'Frozen Yoghurt Strawberries', ua: 'Заморожена полуниця в йогурті' },
-    why: { en: 'Two-ingredient frozen bites: strawberries dipped in Greek yoghurt and frozen, sweetened only with stevia. High in protein, very low in calories and sugar — a guilt-free cold snack.', ua: 'Заморожені шматочки з двох інгредієнтів: полуниця в грецькому йогурті, підсолодженому лише стевією. Багато білка, дуже мало калорій і цукру — легкий холодний перекус.' },
+    why: { en: 'Two-ingredient frozen bites: strawberries dipped in Greek yoghurt and frozen, sweetened only with stevia. High in protein, very low in calories and sugar — a guilt-free cold snack.', ua: 'Заморожені ласощі з двох інгредієнтів: полуницю вмочують у грецький йогурт, підсолоджений лише стевією, і заморожують. Багато білка, дуже мало калорій і цукру — холодний перекус без докорів сумління.' },
     nutrition: { en: 'Per serving (est.): ~52 kcal · Carbs 6 g · Fat 2 g · Protein 3 g', ua: 'На порцію (прибл.): ~52 ккал · Вуглеводи 6 г · Жири 2 г · Білки 3 г' },
-    meta: { prep: { en: '3 min', ua: '3 хв' }, cook: { en: 'Freeze', ua: 'Заморозка' }, serves: { en: 'Serves 3', ua: '3 порції' } },
+    meta: { prep: { en: '3 min', ua: '3 хв' }, cook: { en: 'Freeze', ua: 'Заморожування' }, serves: { en: 'Serves 3', ua: '3 порції' } },
     ingredients: { en: ['2 handfuls strawberries','240 ml (1 cup) Greek yoghurt','1 g stevia'], ua: ['2 жмені полуниці','240 мл (1 склянка) грецького йогурту','1 г стевії'] },
-    method: { en: ['Mix the yoghurt with the stevia.','Halve the strawberries.','Dip each strawberry in the yoghurt.','Freeze until solid.','Enjoy straight from the freezer.'], ua: ['Змішайте йогурт зі стевією.','Розріжте полуницю навпіл.','Занурте кожну ягоду в йогурт.','Заморозьте до твердості.','Смакуйте просто з морозилки.'] }
+    method: { en: ['Mix the yoghurt with the stevia.','Halve the strawberries.','Dip each strawberry in the yoghurt.','Freeze until solid.','Enjoy straight from the freezer.'], ua: ['Змішайте йогурт зі стевією.','Розріжте полуницю навпіл.','Занурте кожну ягоду в йогурт.','Заморозьте, доки не затвердне.','Смакуйте одразу з морозилки.'] }
   },
   {
     slug: 'chocolate-avocado-pudding', dateAdded: '2026-07-10', img: '116-chocolate-avocado-pudding.jpg', cat: 'dessert', gi: 35,
