@@ -15,7 +15,7 @@ export default {
   ],
   "en": {
     "cat": "Nutrition",
-    "imageAlt": "Raw celery, carrots, an onion and a head of garlic laid out on a wooden chopping board.",
+    "imageAlt": "Celery stalks, two carrots, a red onion and two garlic cloves laid out on a wooden chopping board.",
     "title": "Harvard compared 11 diets through menopause — and the healthy ones all helped",
     "seoTitle": "11 Diets Compared Through Menopause: Harvard Study",
     "excerpt": "A low-insulinaemic pattern shaved the most weight gain; the planetary diet had the lowest obesity risk. Every healthy pattern helped by something.",
@@ -130,7 +130,7 @@ export default {
   },
   "ua": {
     "cat": "Харчування",
-    "imageAlt": "Сирий сельдерей, морква, цибуля й головка часнику на дерев'яній дошці для нарізання.",
+    "imageAlt": "Стебла селери, дві морквини, червона цибулина й два зубчики часнику на дерев'яній дошці для нарізання.",
     "title": "Гарвард порівняв 11 дієт у період менопаузи — і всі здорові раціони допомогли",
     "seoTitle": "11 дієт у менопаузі: що показав Гарвард",
     "excerpt": "Низькоінсуліновий раціон зрізав найбільше набору ваги, планетарна дієта дала найнижчий ризик ожиріння. Але допоміг кожен здоровий раціон.",
