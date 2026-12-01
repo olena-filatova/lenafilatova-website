@@ -134,6 +134,56 @@ export const GI_DISCLAIMER = {
   ua: 'Харчова цінність і глікемічний індекс (ГІ) — орієнтовні значення, розраховані за інгредієнтами. Якщо це важливо для вашого раціону, перевірте їх перед приготуванням.',
 };
 
+/* Hub FAQ (OPS-650). Lives here rather than in RecipeHubBody because the two
+   hub pages also need it verbatim for the FAQPage markup — Google requires the
+   marked-up answer to be the answer on the page, so there can only be one copy
+   of the words. Four questions, chosen from what the hub actually ranks for:
+   "low gi recipes for diabetics" and "low gi diet recipes" are both people
+   asking whether this food is for them and what the number means.
+
+   The claims attributed to Diabetes UK are from its "Glycaemic index and
+   diabetes" page (reviewed 22 Sep 2025), which is where the bands and the
+   type 1 / type 2 asymmetry come from. Carbohydrate per portion is quoted on
+   every one of the recipe pages, so the pointer to it is safe to make. */
+export const HUB_FAQ = {
+  en: [
+    {
+      q: 'Are these recipes suitable for type 2 diabetes?',
+      a: 'That is what they are written for — food that leaves blood glucose steady rather than spiking it. Diabetes UK points to research showing that choosing low-GI foods can particularly help long-term blood glucose (HbA1c) in type 2 diabetes. It is not the only thing that matters: how much carbohydrate a portion holds moves blood glucose more than its GI alone, which is why every recipe page here gives carbohydrate per serving next to the estimated GI. If you take glucose-lowering medication and you are changing how you eat, talk to your GP or diabetes nurse first.',
+    },
+    {
+      q: 'Are they suitable for type 1 diabetes?',
+      a: 'Yes, with the obvious caveat that the insulin does the work, not the recipe. Diabetes UK notes there is less evidence for low-GI eating in type 1 than in type 2, but that choosing low-GI foods helps keep levels steadier after a meal. Carbohydrate per serving is on every recipe page, so you can count it as usual. One practical thing: a low-GI meal releases its glucose more slowly, so the dose timing that suited a higher-GI version of the same dish may not suit this one — worth watching on a sensor the first few times.',
+    },
+    {
+      q: 'How is the glycaemic index measured?',
+      a: 'In people, not in a calculator. Volunteers eat a portion of the food containing 50 g of carbohydrate and their blood glucose is followed for the next two hours. That rise is compared with the rise after the same 50 g of pure glucose, which is set at 100, and the published figure is the average across the group. It is why 55 or below counts as low, 56 to 69 as medium and 70 or more as high. The figures on these cards are estimates calculated from the ingredients rather than laboratory tests on the finished dish.',
+    },
+    {
+      q: 'Does a low GI mean low in carbohydrate, or healthy?',
+      a: 'No, and the three are worth keeping apart. GI describes how quickly the carbohydrate in a food arrives, not how much of it is there: pasta ranks lower than watermelon but carries far more carbohydrate per plate. Low GI is not the same as healthy either — a lot of chocolate scores low because of its fat content, while a baked potato scores high. Glycaemic load, which combines the GI with the carbohydrate in a real portion, is the more useful number, and the carb and GI table on this site gives it ingredient by ingredient.',
+    },
+  ],
+  ua: [
+    {
+      q: 'Чи підходять ці рецепти при діабеті 2 типу?',
+      a: 'Саме для цього вони й написані — страви, після яких рівень цукру в крові тримається рівно, а не стрибає. Британська Diabetes UK посилається на дослідження, за якими вибір продуктів із низьким ГІ особливо допомагає з довгостроковим показником глюкози (HbA1c) при діабеті 2 типу. Але це не єдине, що має значення: кількість вуглеводів у порції впливає на рівень глюкози сильніше, ніж сам лише ГІ, — тому на сторінці кожного рецепта поруч з орієнтовним ГІ вказано й вуглеводи на порцію. Якщо ви приймаєте препарати, що знижують цукор, і змінюєте харчування, спершу порадьтеся з лікарем.',
+    },
+    {
+      q: 'Чи підходять вони при діабеті 1 типу?',
+      a: 'Так — із очевидною поправкою на те, що працює інсулін, а не рецепт. Diabetes UK зазначає, що доказів щодо низького ГІ при діабеті 1 типу менше, ніж при 2 типі, але вибір страв із низьким ГІ допомагає тримати рівень цукру стабільнішим після їжі. Вуглеводи на порцію є на сторінці кожного рецепта, тож їх можна підрахувати як завжди. Одна практична річ: страва з низьким ГІ віддає глюкозу повільніше, тому час підколки, який підходив для варіанту з вищим ГІ, тут може не підійти — перші кілька разів варто подивитися на моніторі.',
+    },
+    {
+      q: 'Як вимірюють глікемічний індекс?',
+      a: 'На людях, а не в калькуляторі. Добровольці з’їдають порцію продукту, що містить 50 г вуглеводів, і протягом наступних двох годин у них вимірюють рівень глюкози в крові. Це підвищення порівнюють із підвищенням після тих самих 50 г чистої глюкози, якій присвоєно 100, а опублікований показник — середнє значення по групі. Саме тому 55 і менше вважають низьким ГІ, 56–69 — середнім, а 70 і більше — високим. Числа на цих картках — оцінки, розраховані за інгредієнтами, а не лабораторні виміри готової страви.',
+    },
+    {
+      q: 'Чи означає низький ГІ «мало вуглеводів» або «корисно»?',
+      a: 'Ні — і ці три речі варто розрізняти. ГІ описує, як швидко вуглеводи з їжі потрапляють у кров, а не скільки їх там: у макаронів ГІ нижчий, ніж у кавуна, але вуглеводів у порції значно більше. Низький ГІ — це й не те саме, що корисно: у багатьох шоколадок ГІ низький через вміст жиру, а в запеченої картоплі — високий. Корисніший показник — глікемічне навантаження, тобто ГІ разом із кількістю вуглеводів у реальній порції; у таблиці вуглеводів і ГІ на цьому сайті воно є для кожного продукту.',
+    },
+  ],
+};
+
 // Every recipe carries one primary `img`; `imgs` (optional) drives the slider.
 export const imagesOf = (R) => (Array.isArray(R.imgs) && R.imgs.length ? R.imgs : [R.img]);
 

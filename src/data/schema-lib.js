@@ -75,37 +75,53 @@ export function breadcrumb(lang, trail) {
  * @param {string} o.crumb        — the hub's own breadcrumb label
  * @param {{name: string, url: string}[]} o.items
  */
-export function hubJsonLd({ lang, name, description, url, crumb, items }) {
-  return {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'CollectionPage',
-        '@id': `${url}#collection`,
-        url,
-        name,
-        description,
-        inLanguage: lang === 'ua' ? 'uk' : 'en',
-        isPartOf: { '@id': `${SITE}${lang === 'ua' ? '/ua/' : '/'}#website` },
-        // The collection is hers; `creator` is accurate where `about` would not
-        // be — these pages are not *about* Lena, they are authored by her.
-        creator: personRef(),
-        mainEntity: { '@id': `${url}#list` },
-      },
-      {
-        '@type': 'ItemList',
-        '@id': `${url}#list`,
-        name,
-        numberOfItems: items.length,
-        itemListElement: items.map((it, i) => ({
-          '@type': 'ListItem',
-          position: i + 1,
-          name: it.name,
-          url: it.url,
-        })),
-      },
-      breadcrumb(lang, [{ name: crumb, url }]),
-      personNode(),
-    ],
-  };
+/* `faq`, when given, is a list of visible {q, a} pairs on that hub — the
+   recipes hub answers four questions in its own copy (OPS-650), and FAQPage
+   markup is only valid where the answer is really on the page. */
+export function hubJsonLd({ lang, name, description, url, crumb, items, faq }) {
+  const graph = [
+  {
+    '@type': 'CollectionPage',
+    '@id': `${url}#collection`,
+    url,
+    name,
+    description,
+    inLanguage: lang === 'ua' ? 'uk' : 'en',
+    isPartOf: { '@id': `${SITE}${lang === 'ua' ? '/ua/' : '/'}#website` },
+    // The collection is hers; `creator` is accurate where `about` would not
+    // be — these pages are not *about* Lena, they are authored by her.
+    creator: personRef(),
+    mainEntity: { '@id': `${url}#list` },
+  },
+  {
+    '@type': 'ItemList',
+    '@id': `${url}#list`,
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((it, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: it.name,
+      url: it.url,
+    })),
+  },
+  breadcrumb(lang, [{ name: crumb, url }]),
+  personNode(),
+  ];
+  if (faq && faq.length) {
+    graph.push({
+      '@type': 'FAQPage',
+      '@id': `${url}#faq`,
+      url,
+      inLanguage: lang === 'ua' ? 'uk' : 'en',
+      isPartOf: { '@id': `${SITE}${lang === 'ua' ? '/ua/' : '/'}#website` },
+      creator: personRef(),
+      mainEntity: faq.map((f) => ({
+        '@type': 'Question',
+        name: f.q,
+        acceptedAnswer: { '@type': 'Answer', text: f.a },
+      })),
+    });
+  }
+  return { '@context': 'https://schema.org', '@graph': graph };
 }

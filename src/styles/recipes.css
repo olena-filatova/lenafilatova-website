@@ -146,12 +146,12 @@
    furniture — a heavy ink rule with a serif head hanging off it, hairline rows,
    small-caps labels — rather than introducing card chrome the OPS-275 restyle
    deliberately removed. */
-.rx-gi-note, .rx-collections, .rx-uk-note {
+.rx-gi-note, .rx-collections, .rx-uk-note, .rx-faq {
   border-top: 1.5px solid var(--ink); padding-top: 14px;
 }
 .rx-gi-note { margin-top: 40px; }
-.rx-collections, .rx-uk-note { margin-top: 52px; }
-.rx-gi-note h2, .rx-collections h2, .rx-uk-note h2 {
+.rx-collections, .rx-uk-note, .rx-faq { margin-top: 52px; }
+.rx-gi-note h2, .rx-collections h2, .rx-uk-note h2, .rx-faq h2 {
   font-family: var(--font-head); font-weight: 400; font-size: clamp(21px, 2.6vw, 25px);
   line-height: 1.2; letter-spacing: -0.02em; color: var(--ink); margin-bottom: 10px;
 }
@@ -173,6 +173,28 @@
   letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent);
 }
 .rx-gi-bands .band-desc { display: block; font-size: var(--fs-fine); line-height: 1.5; color: var(--muted); }
+
+/* Hub FAQ (OPS-650). Hairline rows like the collections list, so it reads as
+   one more section of the page rather than an accordion bolted on. Left open:
+   these are four short answers and a <details> would hide the words from the
+   visitor while the FAQPage markup promises them to Google. */
+.rx-faq-list { max-width: 68ch; margin-top: 18px; }
+.rx-faq-item { border-top: 1px solid var(--line); padding: 14px 0 16px; }
+.rx-faq-item:first-child { border-top: 0; padding-top: 4px; }
+.rx-faq-list dt {
+  font-family: var(--font-body); font-size: var(--fs-small); font-weight: 700;
+  line-height: 1.45; color: var(--ink);
+}
+.rx-faq-list dd {
+  margin: 8px 0 0; font-size: var(--fs-small); line-height: 1.6; color: var(--body);
+}
+
+/* The December line above the grid. One sentence on a hairline, the same
+   device as the Ukrainian meal-plan row above the filters. */
+.rx .rx-festive {
+  margin: 28px 0 0; padding-top: 12px; border-top: 1px solid var(--line);
+  font-size: var(--fs-fine); line-height: 1.55; color: var(--muted); max-width: 70ch;
+}
 
 /* Meal-plan guide row (OPS-415). Deliberately quiet: one hairline and a link,
    sitting between the GI explainer and the filters. A coloured panel here would

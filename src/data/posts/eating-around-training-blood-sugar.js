@@ -164,7 +164,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "If you want to see how a specific combination is likely to land for you, the [food calculator](/resources/food-calculator/) estimates glycaemic load and the macro split for whatever you type in. And for the post-training meal, the [flourless vegetable quiche](/recipes/vegetable-quiche-no-flour/) is the one I make most often — protein-heavy, low GI, and it keeps for the next day."
+        "text": "If you want to see how a specific combination is likely to land for you, the [food calculator](/resources/food-calculator/) estimates glycaemic load and the macro split for whatever you type in. And for the post-training meal, the [flourless vegetable quiche](/recipes/vegetable-quiche-no-flour/) is the one I make most often — protein-heavy, low GI, and it keeps for the next day. There are more in the same shape among my [low-GI recipes](/recipes/), each with its carbohydrate per portion on the page."
       },
       {
         "t": "h",
@@ -443,7 +443,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Якщо хочете побачити, як конкретна комбінація подіє саме на вас, [калькулятор їжі](/ua/resources/food-calculator/) оцінює глікемічне навантаження і розподіл макронутрієнтів для будь-якої страви. А на прийом їжі після тренування я найчастіше готую [овочевий кіш без борошна](/ua/recipes/vegetable-quiche-no-flour/) — багато білка, низький ГІ, і він добре зберігається до наступного дня."
+        "text": "Якщо хочете побачити, як конкретна комбінація подіє саме на вас, [калькулятор їжі](/ua/resources/food-calculator/) оцінює глікемічне навантаження і розподіл макронутрієнтів для будь-якої страви. А на прийом їжі після тренування я найчастіше готую [овочевий кіш без борошна](/ua/recipes/vegetable-quiche-no-flour/) — багато білка, низький ГІ, і він добре зберігається до наступного дня. Схожих страв більше серед моїх [рецептів з низьким ГІ](/ua/recipes/), і на сторінці кожного вказано вуглеводи на порцію."
       },
       {
         "t": "h",
