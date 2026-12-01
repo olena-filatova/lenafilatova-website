@@ -1491,6 +1491,24 @@
       ]
     ]
   },
+  "/images/menopause-diet-patterns-weight-gain.jpg": {
+    "w": 1600,
+    "h": 900,
+    "avif": [
+      [
+        480,
+        "/images/v/menopause-diet-patterns-weight-gain-480.avif"
+      ],
+      [
+        800,
+        "/images/v/menopause-diet-patterns-weight-gain-800.avif"
+      ],
+      [
+        1200,
+        "/images/v/menopause-diet-patterns-weight-gain-1200.avif"
+      ]
+    ]
+  },
   "/images/menopause-physiological-cliff-study.jpg": {
     "w": 1600,
     "h": 900,
