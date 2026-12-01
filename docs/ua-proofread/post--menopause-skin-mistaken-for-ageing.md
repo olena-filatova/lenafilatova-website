@@ -1,5 +1,5 @@
 # post--menopause-skin-mistaken-for-ageing
 
 - Last checked: 2026-12-01 (second pass; previous 2026-10-21, PR #426)
-- PR: PR_LINK
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/649
 - Notes: 23 fixes. Calques/clumsy phrasing (14): "купують відповідно" (bought accordingly), "стартовими точками", "Повідомлена різниця", "у групі зі скінбустерами першими", "Набір — 50 жінок (фактичний)", "від початку до N-го тижня" → "від початкового рівня", "описували з трьома різними тривалостями", "це розмова з лікарем про те…", "Важить вона радше для очікувань", "проведений компанією" participle, etc. Grammar/agreement (4): elliptical "Хронологічний… Гормональний…" → full subjects with matching agreement; "і те, і те" → "і те, й інше"; repeated "ішлося"/"публікацій". Word choice (2): "приймають за" → "сприймають як"; "діє на" → "впливає на". Meaning vs EN (2): excerpt now names the injectable trial; "інший механізм" → "не той механізм" (EN: wrong mechanism). Consistency (3): two "Читайте також" link names and one inline link label aligned with the target posts' actual UA titles. No numeric or structural changes.
