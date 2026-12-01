@@ -13,7 +13,7 @@
 // with an active underline (blog hub), each group on its own labelled hairline
 // row so it stays clear that Type and Diet narrow together.
 import { PUBLISHED } from '../data/recipes.js';
-import { CAT_HUB, warnRecipeAssetGaps } from '../data/recipes-lib.js';
+import { CAT_HUB, HUB_FAQ, warnRecipeAssetGaps } from '../data/recipes-lib.js';
 import DIMS from '../data/image-dims.json';
 import ShareRow from './ShareRow.astro';
 import '../styles/recipes.css';
@@ -40,11 +40,29 @@ warnRecipeAssetGaps(PUBLISHED, DIMS);
 
 // Hand-picked recipes to lead the hub, in this exact order; everything else
 // follows in its original (unsorted) data order.
-const FEATURED_SLUGS = [
+const FEATURED_STANDING = [
   'pear-courgette-salad', 'strawberry-white-chocolate-tartlets', 'zucchini-spaghetti-salmon',
   'broccoli-spinach-cream-soup', 'blueberry-jam', 'lemon-thyme-cookies', 'cornmeal-syrniki',
   'ratatouille-yellow-tomatoes', 'summer-berry-pie',
 ];
+/* December lineup (OPS-650). The hub's own search data asked for this: the
+   sugar-free stollen was pulling clicks at position 4.7 in the week to 25 Nov
+   while the page above it led on a summer berry pie. Nine festive dishes, in
+   the order they should read — the stollen first because it is the one already
+   earning the clicks, then the gingerbread, then kutia and the meat-free
+   tartlets for Christmas Eve, with one roasting-tin main for Christmas Day.
+   Every slug here is checked against PUBLISHED below, so a retired recipe
+   degrades to the standing list instead of dropping a card.
+   The swap is decided at BUILD time, so it appears on the next deploy and
+   reverts on the first deploy in January; nothing has to be remembered. */
+const FEATURED_DECEMBER = [
+  'sugar-free-stollen', 'gingerbread-cookies', 'pearl-barley-kutia',
+  'mushroom-potato-tartlets', 'beef-skewers-wine-sauce', 'cranberry-curd-cake',
+  'chocolate-ginger-cake-avocado-cream', 'raw-new-year-cake', 'carob-chocolates',
+];
+const isDecember = new Date().getMonth() === 11;
+const published = new Set(PUBLISHED.map((r) => r.slug));
+const FEATURED_SLUGS = (isDecember ? FEATURED_DECEMBER : FEATURED_STANDING).filter((s) => published.has(s));
 const featuredSet = new Set(FEATURED_SLUGS);
 const orderedRecipes = [
   ...FEATURED_SLUGS.map((slug) => PUBLISHED.find((r) => r.slug === slug)).filter(Boolean),
@@ -196,6 +214,15 @@ const T = {
   mpText: 'Не знаєте, що готувати цього тижня? Є авторська система харчування на 4 тижні — 200 страв і готовий план на 28 днів, безкоштовно.',
   mpCta: 'Отримати систему',
 
+  // FAQ under the kitchen note (OPS-650). The questions themselves are in
+  // recipes-lib.js so the two hub pages can mark up the same words.
+  faqH: lang === 'ua' ? 'Поширені запитання' : 'Common questions',
+  faq: HUB_FAQ[lang],
+  // Only rendered in December, above the grid.
+  festive: lang === 'ua'
+    ? 'Цього місяця список починається зі святкових рецептів — штолен без цукру, пряники, кутя та святкові страви на Різдво й Новий рік.'
+    : 'This month the list opens with the festive recipes — sugar-free stollen, gingerbread, kutia and the dishes for Christmas and New Year.',
+
   foot: lang === 'ua'
     ? 'Рецепти адаптовано з lenafilatova.com. Примітки щодо ГІ мають загальний характер і не замінюють індивідуальної консультації лікаря чи дієтолога.'
     : 'Recipes adapted from lenafilatova.com. GI notes are for general guidance, not personalised medical or dietary advice.',
@@ -316,6 +343,8 @@ const T = {
       })();
     </script>
 
+    {isDecember && <p class="rx-festive">{T.festive}</p>}
+
     <div class="bar2">
       <div class="count"><b id="countNum">{PUBLISHED.length}</b> <span id="countWord">{recipeWord(PUBLISHED.length)}</span></div>
       <button class="clear" id="clearBtn" disabled>{T.clear}</button>
@@ -369,6 +398,23 @@ const T = {
       <h2>{T.ukH}</h2>
       <p>{T.ukP1}</p>
       <p>{T.ukP2}</p>
+    </section>
+
+    {/* The two questions the hub is actually being asked in search — whether
+        this food suits type 1 or type 2 diabetes, and what the number means —
+        answered on the page rather than left to the recipe pages. <dl> for the
+        same reason the meal-plan page uses one: a question and its answer are
+        a pair, not two paragraphs that happen to be adjacent. */}
+    <section class="rx-faq">
+      <h2>{T.faqH}</h2>
+      <dl class="rx-faq-list">
+        {T.faq.map((item) => (
+          <div class="rx-faq-item">
+            <dt>{item.q}</dt>
+            <dd>{item.a}</dd>
+          </div>
+        ))}
+      </dl>
     </section>
 
     <ShareRow lang={lang} path={sharePath} title={T.h1} kind="page" />
