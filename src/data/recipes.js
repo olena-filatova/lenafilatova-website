@@ -1509,7 +1509,7 @@ export const RECIPES = [
     slug: 'pineapple-citrus-sorbet', dateAdded: '2026-07-10', img: '131-pineapple-citrus-sorbet.jpg', cat: 'dessert', gi: 51,
     tags: ['sugar-free', 'gluten-free', 'vegetarian', 'dairy-free'],
     title: { en: 'Pineapple & Citrus Sorbet', ua: 'Ананасово-цитрусовий сорбет' },
-    why: { en: 'Whole pineapple and oranges blended and frozen — no added sugar, just stevia and a drop of rum extract. Fruit fibre keeps it lighter on blood sugar than a shop sorbet.', ua: 'Цілий ананас та апельсини, збиті й заморожені — без доданого цукру, лише стевія та крапля ромового екстракту. Завдяки клітковині фруктів він м’якше впливає на рівень цукру в крові, ніж магазинний сорбет.' },
+    why: { en: 'Whole pineapple and oranges blended and frozen — no added sugar, just stevia and a drop of rum extract. Fruit fibre keeps it lighter on blood sugar than a shop sorbet.', ua: 'Ананас і апельсини разом із м’якоттю, збиті й заморожені — без доданого цукру, лише стевія та крапля ромового екстракту. Завдяки клітковині фруктів такий сорбет м’якше впливає на рівень цукру в крові, ніж магазинний.' },
     nutrition: { en: 'Per serving (est.): ~120 kcal · Carbs 29 g · Fat 0 g · Protein 1 g', ua: 'На порцію (прибл.): ~120 ккал · Вуглеводи 29 г · Жири 0 г · Білки 1 г' },
     meta: { prep: { en: '5 min', ua: '5 хв' }, cook: { en: 'Freeze overnight', ua: 'Заморозка на ніч' }, serves: { en: 'Serves 2', ua: '2 порції' } },
     ingredients: { en: ['500 g chopped pineapple in its own juice','230 g oranges or mandarins','120 ml (½ cup) water','2 tsp stevia','2 tsp rum extract'], ua: ['500 г нарізаного ананаса у власному соку','230 г апельсинів або мандаринів','120 мл (½ склянки) води','2 ч. л. стевії','2 ч. л. ромового екстракту'] },
