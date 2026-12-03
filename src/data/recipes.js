@@ -1459,7 +1459,7 @@ export const RECIPES = [
     slug: 'cacao-latte', dateAdded: '2026-07-10', img: '126-cacao-latte.jpg', cat: 'drink', gi: 42,
     tags: ['gluten-free', 'vegetarian', 'dairy-free'],
     title: { en: 'Cacao Latte (Coffee Alternative)', ua: 'Какао-латте (замість кави)' },
-    why: { en: 'Raw cacao made from unroasted beans is a powerful antioxidant. Blended with almond milk, a little honey and a pinch of cayenne, it makes a warming, caffeine-light alternative to coffee.', ua: 'Сире какао з необсмажених какао-бобів — потужний антиоксидант. Якщо збити його з мигдалевим молоком, трохи меду та щіпкою кайенського перцю, вийде зігрівальна альтернатива каві з невеликим вмістом кофеїну.' },
+    why: { en: 'Raw cacao made from unroasted beans is a powerful antioxidant. Blended with almond milk, a little honey and a pinch of cayenne, it makes a warming, caffeine-light alternative to coffee.', ua: 'Сире какао з необсмажених какао-бобів — потужний антиоксидант. Якщо збити його з мигдалевим молоком, ложечкою меду та щіпкою кайенського перцю, вийде зігрівальна альтернатива каві з невеликим вмістом кофеїну.' },
     nutrition: { en: 'Per serving (est.): ~90 kcal · Carbs 10 g · Fat 5 g · Protein 2 g', ua: 'На порцію (прибл.): ~90 ккал · Вуглеводи 10 г · Жири 5 г · Білки 2 г' },
     meta: { prep: { en: '3 min', ua: '3 хв' }, cook: { en: '10 min', ua: '10 хв' }, serves: { en: 'Serves 1', ua: '1 порція' } },
     ingredients: { en: ['230 g almond milk','1 tbsp raw cacao','1 tsp honey','½ tsp coconut oil','1 g cayenne pepper','1 g vanilla extract'], ua: ['230 г мигдалевого молока','1 ст. л. сирого какао','1 ч. л. меду','½ ч. л. кокосової олії','1 г кайенського перцю','1 г ванільного екстракту'] },

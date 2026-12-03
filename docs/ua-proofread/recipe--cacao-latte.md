@@ -1,5 +1,5 @@
 # recipe--cacao-latte
 
-- Last checked: 2026-10-21
-- PR: (opened in this run)
-- Notes: 4 fixes — `why`: "бобів" → "какао-бобів"; calqued participle + "стає альтернативою" rewritten as "Якщо збити його з…, вийде зігрівальна альтернатива…"; "невеликою кількістю меду" → "трохи меду", "з малим вмістом" → "з невеликим вмістом". `method` step 1: calque "З’єднайте" → "Змішайте", "маленькій" → "невеликій", added "віничком" for EN "whisking".
+- Last checked: 2026-12-01 (second pass; previous 2026-10-21)
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/649
+- Notes: 1 fix — `why`: broken case parallel "з мигдалевим молоком, трохи меду та щіпкою" → "з мигдалевим молоком, ложечкою меду та щіпкою" (recipe uses 1 tsp honey). Title, ingredients, method and nutrition: no issues.
