@@ -1,0 +1,5 @@
+# UA proofread: post--acog-menopause-guideline-2026
+
+- Last checked: 2026-11-30 (first pass)
+- PR: (this PR)
+- Notes: 48 fixes: 7 straight ' → ’ apostrophes; 2 grammar («А випала … ось що» → «випало»; euphony «поряд з нею» → «із нею»); 4 wrong word / malformed («сонних і настроєвих симптомів» ×3 → «порушень сну й настрою»; «щодванадцять» → «кожні дванадцять місяців»); 4 terminology («першим типом» / «перший тип» → «діабет 1 типу»; «гінекологи» → «акушери-гінекологи» ×2); 24 calques/style (title, lead «Ось де різниця, бо саме різниця тут найкорисніша», «варто мати написаною організацією», «через ці двері діабет мав би зайти», «отримує … те саме речення», «збігаються з тим, де Велика Британія вже була», «вибудовують різний порядок», etc.); 7 meaning vs EN (B1 missing subject; B2 «таке саме сильне формулювання»; B4 «instead» → «натомість»; B5 «first» → «спершу», "birthday" → «за віком»; NHS GP → «сімейний лікар» ×2; Healio "outside clinician" made gender-neutral; heading «What … actually says»). UA excerpt 143, metaDesc 155. «наполегливо рекомендує» kept for "strongly recommends" throughout. Numbers, URLs, slugs, `en` untouched.
