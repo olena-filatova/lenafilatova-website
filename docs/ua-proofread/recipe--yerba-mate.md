@@ -1,10 +1,5 @@
 # UA proofread: recipe--yerba-mate
 
-- Last checked: 2026-10-21
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/428
-- Notes: 4 fixes. Title «Йерба» → «Єрба» (Ukrainian spelling); `why` rewritten
-  (calque «Природно з малою кількістю цукру», «ложкою» → «чайною ложкою» to match
-  EN "teaspoon"); method «гарячої (не кип’ячої) води» → «гарячої води (не окропу)»
-  (кип’ячена = already boiled, the opposite sense; now matches the ingredient line);
-  «Вмішайте мед і лимон» → «Додайте мед і лимонний сік, перемішайте» (the ingredient
-  is the juice). `nutrition`, `meta`, `ingredients` checked — no issues.
+- Last checked: 2026-12-02 (second pass; previous 2026-10-21, PR #428)
+- PR: (this PR — branch `claude/ua-proofread-20261202-0900`)
+- Notes: no issues. Re-read every `ua` value (title, why, nutrition, meta, ingredients, method) against EN; the 2026-10-21 fixes («Єрба», «чайною ложкою», «не окропу», «лимонний сік») hold and the text reads naturally.
