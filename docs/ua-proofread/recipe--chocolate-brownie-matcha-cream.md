@@ -1,5 +1,5 @@
 # recipe--chocolate-brownie-matcha-cream
 
-- Last checked: 2026-10-23
-- PR: (opened in this run)
-- Notes: 7 fixes — `why.ua` restored the omitted "than usual" and the "topped with" structure, and rewrote the clipped "охолодіть, щоб гарно нарізати"; `method.ua` restored the omitted "if crumbly" condition before freezing, recast "введіть борошно до густого тіста" and "Намастіть на холодний брауні" calques, specified "вершкове масло"; imgAlt "матча-крему" → "крему матча" to match the title. Ingredients and quantities unchanged.
+- Last checked: 2026-12-03 (second pass; previous 2026-10-23)
+- PR: (opened in this run — see "UA proofread: recipe--chocolate-brownie-matcha-cream, recipe--strawberry-breakfast-glass")
+- Notes: 3 fixes — imgAlt «зверху товстий шар» → «зверху — товстий завиток» (EN "swirl"; dash in an elliptical sentence); method «на середньо-слабкому вогні» (calque of "medium-low") → «на вогні трохи нижче середнього»; «потім вмішайте» → «потім умішайте» (в/у euphony). Quantities and temperatures unchanged.
