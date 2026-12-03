@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Порівняння CGM-сенсорів 2026 — Олена Філатова</title>
-<meta name="description" content="Зрозуміле порівняння систем безперервного моніторингу глюкози (CGM-сенсорів) 2026 — точність, час носіння, функції та ціна, щоб обрати потрібний сенсор.">
+<meta name="description" content="Порівняння 22 CGM-сенсорів — Libre, Dexcom, Sibionics, Eversense: час носіння, калібрування, сповіщення й британські ціни за 28 днів.">
 <link rel="canonical" href="https://lenafilatova.co.uk/cgm-comparison-ua/">
 <link rel="alternate" hreflang="en" href="https://lenafilatova.co.uk/cgm-comparison/">
 <link rel="alternate" hreflang="uk" href="https://lenafilatova.co.uk/cgm-comparison-ua/">
@@ -13,7 +13,7 @@
 <link rel="alternate" type="application/rss+xml" title="Lena Filatova — Журнал" href="https://lenafilatova.co.uk/ua/rss.xml">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Порівняння CGM-сенсорів 2026">
-<meta property="og:description" content="Зрозуміле порівняння систем безперервного моніторингу глюкози 2026 — точність, час носіння, функції та ціна.">
+<meta property="og:description" content="Час носіння, калібрування, сповіщення й британські ціни для 22 CGM-сенсорів — Libre, Dexcom, Sibionics та Eversense.">
 <meta property="og:url" content="https://lenafilatova.co.uk/cgm-comparison-ua/">
 <meta property="og:site_name" content="Lena Filatova">
 <meta property="og:image" content="https://lenafilatova.co.uk/images/cards/cgm-comparison-ua.jpg">
@@ -22,7 +22,7 @@
 <meta property="og:image:alt" content="Порівняння CGM-сенсорів (2026)">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Порівняння CGM-сенсорів 2026">
-<meta name="twitter:description" content="Зрозуміле порівняння систем безперервного моніторингу глюкози 2026 — точність, час носіння, функції та ціна.">
+<meta name="twitter:description" content="Час носіння, калібрування, сповіщення й британські ціни для 22 CGM-сенсорів — Libre, Dexcom, Sibionics та Eversense.">
 <meta name="twitter:image" content="https://lenafilatova.co.uk/images/cards/cgm-comparison-ua.jpg">
 <!-- Self-hosted webfonts (OPS-211). These pages are standalone HTML outside the
      Astro bundle, so they can't import global.css — the same @font-face rules are
@@ -515,6 +515,73 @@ tbody tr.section-header td { position: static; border-right: none; }
   letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink); margin-bottom: 8px;
 }
 
+/* ── Prose sections below the table (OPS-651) ───────────────────────
+   The page answered "which sensor" and then stopped: no prose under the table,
+   no price in pounds, and nothing on Eversense beyond one row. Two sections,
+   wearing the same furniture as the header — .est label, serif h2, square
+   tables — so they read as part of the page and not as a bolted-on footer. */
+.prose { margin-top: 2.6rem; max-width: 90ch; }
+.prose h2 {
+  font-family: var(--font-head); font-weight: 400;
+  font-size: clamp(22px, 2.8vw, 29px); line-height: 1.12;
+  letter-spacing: -0.02em; color: var(--ink); text-wrap: balance;
+}
+.prose p { margin-top: 0.9rem; font-size: 0.95rem; line-height: 1.7; color: var(--body); }
+.prose p.lead {
+  font-family: var(--font-head); font-weight: 300; font-size: 17px;
+  line-height: 1.5; color: var(--muted);
+}
+.prose strong { color: var(--ink); font-weight: 700; }
+.prose a {
+  color: var(--accent-deep); text-decoration: underline;
+  text-decoration-thickness: 1px; text-underline-offset: 2px;
+}
+.prose a:hover { color: var(--accent); }
+.prose .note { margin-top: 1.05rem; font-size: 0.82rem; color: var(--muted); line-height: 1.7; }
+
+/* The two static tables. Deliberately NOT the big table's CSS: they are narrow
+   enough to read on a phone without a sticky first column, so they must not
+   inherit the sticky thead or the 860px floor. */
+.vs-wrap {
+  overflow-x: auto; margin-top: 1.3rem;
+  background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius);
+}
+table.vs { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 460px; }
+table.vs thead th {
+  position: static; top: auto; z-index: auto;
+  background: var(--paper2); padding: 0.55rem 0.7rem; text-align: left;
+  font-family: var(--font-body); font-size: 9.5px; font-weight: 800;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink);
+  box-shadow: inset 0 -1px 0 var(--ink);
+  white-space: normal; cursor: default; border-right: 0;
+}
+table.vs thead th:hover { color: var(--ink); }
+table.vs tbody th {
+  position: static; text-align: left; padding: 0.6rem 0.7rem;
+  font-size: 0.8rem; font-weight: 700; color: var(--ink);
+  background: var(--card); border-bottom: 1px solid var(--line);
+  border-right: 0; vertical-align: top; width: 30%;
+}
+table.vs tbody td { border-bottom: 1px solid var(--line); vertical-align: top; }
+table.vs tbody tr:last-child th,
+table.vs tbody tr:last-child td { border-bottom: none; }
+table.vs tbody tr:hover th,
+table.vs tbody tr:hover td { background: var(--hover); }
+/* Figures in the serif, so a column of prices scans as numbers. */
+table.vs .num {
+  font-family: var(--font-head); font-size: 0.95rem;
+  color: var(--ink); white-space: nowrap;
+}
+@media (max-width: 640px) {
+  table.vs tbody th { width: 34%; }
+}
+/* The corner cell of a feature-vs-product table has no visible label, but a
+   screen reader still needs one. */
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+
 /* ── Responsive ────────────────────────────────────────────────────────
    Below 640px the first column is pinned to 40vw so the sensor name stays
    legible while the specs scroll past it. */
@@ -954,6 +1021,32 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
       ]
     },
     {
+      "@type": "FAQPage",
+      "@id": "https://lenafilatova.co.uk/cgm-comparison-ua/#faq",
+      "inLanguage": "uk",
+      "isPartOf": {
+        "@id": "https://lenafilatova.co.uk/cgm-comparison-ua/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "\u0427\u0438 \u0434\u043e\u0441\u0442\u0443\u043f\u043d\u0438\u0439 Eversense \u0443 \u0412\u0435\u043b\u0438\u043a\u0456\u0439 \u0411\u0440\u0438\u0442\u0430\u043d\u0456\u0457?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\u041f\u043e\u043a\u0438 \u0449\u043e \u043d\u0456. Senseonics \u043d\u0435 \u043e\u0433\u043e\u043b\u043e\u0448\u0443\u0432\u0430\u043b\u0430 \u043f\u0440\u043e \u0437\u0430\u043f\u0443\u0441\u043a Eversense 365 \u0443 \u0411\u0440\u0438\u0442\u0430\u043d\u0456\u0457. \u0404\u0432\u0440\u043e\u043f\u0435\u0439\u0441\u044c\u043a\u0438\u0439 \u0432\u0438\u0445\u0456\u0434 \u043f\u043e\u0447\u0430\u0432\u0441\u044f \u0443 \u043a\u0432\u0456\u0442\u043d\u0456 2026 \u0440\u043e\u043a\u0443 \u0437\u0456 \u0428\u0432\u0435\u0446\u0456\u0457, \u0430 \u043d\u0430\u0441\u0442\u0443\u043f\u043d\u0438\u043c\u0438 \u043d\u0430\u0437\u0432\u0430\u043d\u043e \u041d\u0456\u043c\u0435\u0447\u0447\u0438\u043d\u0443, \u0406\u0441\u043f\u0430\u043d\u0456\u044e \u0442\u0430 \u0406\u0442\u0430\u043b\u0456\u044e. Dexcom ONE+ \u0456 Dexcom G7 \u043f\u0440\u043e\u0434\u0430\u044e\u0442\u044c\u0441\u044f \u0443 \u0411\u0440\u0438\u0442\u0430\u043d\u0456\u0457 \u2014 \u0456 \u0437\u0430 \u0440\u0435\u0446\u0435\u043f\u0442\u043e\u043c NHS, \u0456 \u043f\u0440\u0438\u0432\u0430\u0442\u043d\u043e."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "\u042f\u043a\u0438\u0439 CGM \u043d\u0430\u0439\u0434\u0435\u0448\u0435\u0432\u0448\u0438\u0439 \u0443 \u0412\u0435\u043b\u0438\u043a\u0456\u0439 \u0411\u0440\u0438\u0442\u0430\u043d\u0456\u0457?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "\u0406\u0437 \u0441\u0435\u043d\u0441\u043e\u0440\u0456\u0432, \u044f\u043a\u0456 \u043c\u043e\u0436\u043d\u0430 \u043a\u0443\u043f\u0438\u0442\u0438 \u043f\u0440\u0438\u0432\u0430\u0442\u043d\u043e \u0443 \u0411\u0440\u0438\u0442\u0430\u043d\u0456\u0457, \u043d\u0430\u0439\u0434\u0435\u0448\u0435\u0432\u0448\u0438\u043c \u0432\u0438\u0445\u043e\u0434\u0438\u0442\u044c Sibionics GS3-R \u2014 \u0431\u043b\u0438\u0437\u044c\u043a\u043e \u00a384 \u0437\u0430 28 \u0434\u043d\u0456\u0432 (\u00a342.00 \u0437\u0430 \u0441\u0435\u043d\u0441\u043e\u0440, \u043f\u043e 14 \u0434\u043d\u0456\u0432). FreeStyle Libre 2 Plus \u2014 \u0431\u043b\u0438\u0437\u044c\u043a\u043e \u00a395, Dexcom ONE+ \u2014 \u00a398, Dexcom G7 \u2014 \u0431\u043b\u0438\u0437\u044c\u043a\u043e \u00a3144, FreeStyle Libre 3 Plus \u2014 \u0431\u043b\u0438\u0437\u044c\u043a\u043e \u00a3149. \u0426\u0456\u043d\u0438 \u043f\u0435\u0440\u0435\u0432\u0456\u0440\u0435\u043d\u043e 2 \u0433\u0440\u0443\u0434\u043d\u044f 2026 \u0440\u043e\u043a\u0443; Dexcom \u043f\u043e\u043a\u0430\u0437\u0443\u0454 \u0446\u0456\u043d\u0438 \u0431\u0435\u0437 \u041f\u0414\u0412, \u0430 \u043b\u044e\u0434\u0438 \u0437 \u0434\u0456\u0430\u0431\u0435\u0442\u043e\u043c \u043c\u043e\u0436\u0443\u0442\u044c \u043f\u0440\u0435\u0442\u0435\u043d\u0434\u0443\u0432\u0430\u0442\u0438 \u043d\u0430 \u0437\u0432\u0456\u043b\u044c\u043d\u0435\u043d\u043d\u044f \u0432\u0456\u0434 \u041f\u0414\u0412."
+          }
+        }
+      ]
+    },
+    {
       "@type": "Person",
       "@id": "https://lenafilatova.co.uk/#person",
       "name": "Lena Filatova",
@@ -1109,8 +1202,70 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
     <div class="no-results" id="noResults" style="display:none;">Жоден сенсор не відповідає вибраним фільтрам.</div>
   </div>
 
+  <!-- ── OPS-651: два питання, на які таблиця ніколи не відповідала ─────
+       Same two sections as the English page, same figures. -->
+  <section class="prose" id="eversense-vs-dexcom">
+    <p class="est"><span class="est-label">Порівняння</span><span class="est-rule"></span></p>
+    <h2>Eversense (Senseonics) проти Dexcom</h2>
+    <p class="lead">Ці дві системи — протилежні полюси безперервного моніторингу глюкози. Dexcom — це пластир, який ви наклеюєте самі й міняєте кожні десять днів. Eversense — сенсор, який лікар встановлює під шкіру плеча й залишає там до року.</p>
+    <p><strong>Якщо ви у Великій Британії, коротка відповідь така: Eversense тут поки що недоступний.</strong> Senseonics не оголошувала про запуск у Британії. Європейський вихід почався у квітні 2026 року зі Швеції, а наступними названо Німеччину, Іспанію та Італію. Dexcom ONE+ і Dexcom G7 продаються тут — і за рецептом NHS, і приватно.</p>
+    <div class="vs-wrap">
+      <table class="vs">
+        <thead>
+          <tr>
+            <th scope="col"><span class="visually-hidden">Характеристика</span></th>
+            <th scope="col">Eversense 365 (Senseonics)</th>
+            <th scope="col">Dexcom G7</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Як носиться</th><td>Підготовлений лікар встановлює сенсор під шкіру плеча; передавач кріпиться на шкірі над ним</td><td>Клейкий пластир, який ви наклеюєте самі</td></tr>
+          <tr><th scope="row">Один сенсор служить</th><td class="num">365 днів</td><td class="num">10 днів + 12 год</td></tr>
+          <tr><th scope="row">Калібрування проколом пальця</th><td>Раз на тиждень</td><td>Не потрібне — відкалібровано на заводі</td></tr>
+          <tr><th scope="row">Очікування до перших значень</th><td>24 години після встановлення</td><td>30 хвилин</td></tr>
+          <tr><th scope="row">Нове значення кожні</th><td class="num">5 хв</td><td class="num">5 хв</td></tr>
+          <tr><th scope="row">Якщо зняти</th><td>Передавач можна зняти й повернути назад; сенсор залишається на місці й нічого не марнується</td><td>Знятий пластир означає кінець цього сенсора</td></tr>
+          <tr><th scope="row">Клейка основа</th><td>Змінюється щодня (силіконова)</td><td>Тримається всі десять днів</td></tr>
+          <tr><th scope="row">Сповіщення</th><td>Передавач вібрує на руці — з телефоном і без нього</td><td>На телефоні, приймачі або годиннику — не від самого сенсора</td></tr>
+          <tr><th scope="row">Інсулінові помпи</th><td>twiist (лише США)</td><td>Omnipod 5 · Tandem Control-IQ · iLet · twiist · CamAPS FX</td></tr>
+          <tr><th scope="row">Продається у Великій Британії</th><td><strong>Ні</strong></td><td><strong>Так</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Eversense 365 замінив шестимісячний Eversense E3 і зменшив калібрування зі щоденного до щотижневого. Схвалений у США у вересні 2024 року, отримав маркування CE у січні 2026 року. Джерела: пресрелізи Senseonics за січень і квітень 2026 року, eversensecgm.com та документація Dexcom.</p>
+  </section>
+
+  <section class="prose" id="cheapest-cgm-uk">
+    <p class="est"><span class="est-label">Ціна</span><span class="est-rule"></span></p>
+    <h2>Який CGM найдешевший у Великій Британії?</h2>
+    <p class="lead">Якщо у вас діабет 1 типу — або 2 типу й ви робите інсулін кілька разів на день — найдешевший сенсор майже завжди той, за який ви не платите. Рекомендації NICE кажуть, що вам мають запропонувати безперервний моніторинг через NHS, тож спитайте свою діабетичну команду, перш ніж щось купувати. Ціни нижче — для приватної покупки.</p>
+    <p><strong>Ціна на полиці сама по собі каже дуже мало.</strong> Чотирнадцятиденний сенсор може коштувати дорожче за десятиденний і все одно виходити дешевшим у носінні — просто тому, що їх потрібно менше. Чотири тижні — це 28 днів, і це справедливий спосіб порівняти.</p>
+    <div class="vs-wrap">
+      <table class="vs">
+        <thead>
+          <tr>
+            <th scope="col">Сенсор</th>
+            <th scope="col">Один служить</th>
+            <th scope="col">Ціна за штуку</th>
+            <th scope="col">Сенсорів на 28 днів</th>
+            <th scope="col">Вартість 28 днів</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Sibionics GS3-R</th><td>14 днів</td><td class="num">£42.00</td><td>2</td><td class="num">£84</td></tr>
+          <tr><th scope="row">FreeStyle Libre 2 Plus</th><td>15 днів</td><td class="num">£50.99</td><td>1,9</td><td class="num">близько £95</td></tr>
+          <tr><th scope="row">Dexcom ONE+</th><td>10 днів</td><td class="num">£35.00</td><td>2,8</td><td class="num">£98</td></tr>
+          <tr><th scope="row">Dexcom G7</th><td>10 днів</td><td class="num">£51.25</td><td>2,8</td><td class="num">близько £144</td></tr>
+          <tr><th scope="row">FreeStyle Libre 3 Plus</th><td>15 днів</td><td class="num">£79.99</td><td>1,9</td><td class="num">близько £149</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Ціни перевірено 2 грудня 2026 року. Ціна Sibionics — від Air Liquide Healthcare UK, з доставкою. Дві ціни Dexcom — із власної британської крамниці Dexcom, яка показує ціни без ПДВ і зазначає, що люди з діабетом можуть претендувати на звільнення від ПДВ. Abbott не публікує ціни для самостійної оплати, тому цифри по Libre — це ціни британської аптеки. Роздрібні ціни змінюються, а набори з трьох сенсорів виходять трохи дешевшими.</p>
+    <p class="note">Найдешевше не означає найкраще для вас. Із п’яти сенсорів вище лише два Dexcom можуть керувати інсуліновою помпою у Британії; Sibionics з помпами не працює й продається тільки приватно — через NHS його не виписують. Якщо ви порівнюєте середнє з сенсора з лабораторним результатом, <a href="/hba1c-converter-ua/">конвертер HbA1c</a> переведе одне в інше.</p>
+  </section>
+
   <div class="footnote">
-    <strong>Порівняння має суто освітню мету — це не медична порада і не рекомендація.</strong> Перш ніж змінювати CGM, обговоріть вибір зі своєю діабетичною командою. Ціна орієнтовна й суттєво залежить від країни, страховки та статусу фінансування NHS/CDEC. <strong>iCGM</strong> — регуляторна категорія FDA (США); в ЄС/ВБ застосовується еквівалент із маркуванням CE/UKCA. Сенсори Medtronic працюють лише в екосистемі Medtronic SmartGuard. Dexcom ONE+ має маркування CE для використання в AID у ЄС/ВБ, але недоступний у США. <strong>Sibionics GS1</strong> перебуває в центрі патентного спору з Abbott, що триває, і його не можна продавати в Німеччині, Франції, Нідерландах та Ірландії — на GS3 такі обмеження не поширюються. Специфікації китайських брендів, позначені ~, звірені з документацією виробника; реальна точність може відрізнятися. Терміни для сенсорів у розробці орієнтовні: вони залежать від регуляторного схвалення й можуть змінитися. Джерела: Diabetotech.com · пресрелізи Eversense / Senseonics · Dexcom · Abbott · Medtronic · Sibionics · Medtrum · AiDEX · дані виробника Sinocare · DiaTribe · JDRF.
+    <strong>Порівняння має суто освітню мету — це не медична порада і не рекомендація.</strong> Перш ніж змінювати CGM, обговоріть вибір зі своєю діабетичною командою. Ціна орієнтовна й суттєво залежить від країни, страховки та статусу фінансування NHS/CDEC. <strong>iCGM</strong> — регуляторна категорія FDA (США); в ЄС/ВБ застосовується еквівалент із маркуванням CE/UKCA. Сенсори Medtronic працюють лише в екосистемі Medtronic SmartGuard. Dexcom ONE+ має маркування CE для використання в AID у ЄС/ВБ, але недоступний у США. <strong>Sibionics GS1</strong> перебуває в центрі патентного спору з Abbott, що триває, і його не можна продавати в Німеччині, Франції, Нідерландах та Ірландії — на GS3 такі обмеження не поширюються. Специфікації китайських брендів, позначені ~, звірені з документацією виробника; реальна точність може відрізнятися. Терміни для сенсорів у розробці орієнтовні: вони залежать від регуляторного схвалення й можуть змінитися. Британські ціни для самостійної оплати перевірено 2 грудня 2026 року, і вони змінюються разом із роздрібними. Джерела: Diabetotech.com · пресрелізи Eversense / Senseonics · Dexcom · Abbott · Medtronic · Sibionics · Medtrum · AiDEX · дані виробника Sinocare · DiaTribe · JDRF.
   </div>
 
 </div><!-- /page -->
@@ -1153,8 +1308,8 @@ const SENSORS = [
     interval: "1 хв", intervalMin: 1,
     alerts: "yes", icgm: "yes",
     aid: "Omnipod 5",
-    availability: ["US","EU"],
-    cost: "~$89/сенсор"
+    availability: ["US","EU","UK"],
+    cost: "~$89 (US) · £51/сенсор (UK)"
   },
   {
     name: "FreeStyle Libre 3",
@@ -1180,7 +1335,7 @@ const SENSORS = [
     alerts: "yes", icgm: "yes",
     aid: "Omnipod 5 · Tandem t:slim X2 · twiist",
     availability: ["US","EU","UK"],
-    cost: "~$89/сенсор"
+    cost: "~$89 (US) · £80/сенсор (UK)"
   },
   {
     name: "Abbott Lingo",
@@ -1222,7 +1377,7 @@ const SENSORS = [
     alerts: "yes", icgm: "yes",
     aid: "Omnipod 5 · Control-IQ · iLet · twiist · CamAPS FX",
     availability: ["US","EU","UK","AU"],
-    cost: "~$120/сенсор"
+    cost: "~$120 (US) · £51.25/сенсор ex VAT (UK)"
   },
   {
     name: "Dexcom ONE+",
@@ -1235,7 +1390,7 @@ const SENSORS = [
     alerts: "yes", icgm: "eu",
     aid: "CamAPS FX (EU/UK)",
     availability: ["EU","UK"],
-    cost: "~£35–40/сенсор"
+    cost: "£35/сенсор ex VAT (UK)"
   },
   {
     name: "Dexcom Stelo",
@@ -1353,8 +1508,8 @@ const SENSORS = [
     interval: "~5 хв", intervalMin: 5,
     alerts: "yes", icgm: "no",
     aid: "Немає",
-    availability: ["EU"],
-    cost: "~€30–45/сенсор"
+    availability: ["EU","UK"],
+    cost: "£42/сенсор (UK) · ~€30–45 (EU)"
   },
 
   // ──────── MEDTRUM ─────────────────────────────────────────

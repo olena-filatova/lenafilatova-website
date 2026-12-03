@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Compare 22 CGM Sensors: Libre, Dexcom, Cost &amp; Wear</title>
-<meta name="description" content="Side-by-side table of 22 CGM sensors — wear time, warm-up, calibration, alerts, pump compatibility and cost. Filter by brand and country. No sign-up.">
+<title>Compare 22 CGM Sensors: Libre, Dexcom, Eversense, UK Prices</title>
+<meta name="description" content="Compare 22 CGM sensors — Libre, Dexcom, Sibionics and Eversense — on wear time, calibration, alerts and pump use, with UK self-pay prices per 28 days. No sign-up.">
 <link rel="canonical" href="https://lenafilatova.co.uk/cgm-comparison/">
 <link rel="alternate" hreflang="en" href="https://lenafilatova.co.uk/cgm-comparison/">
 <link rel="alternate" hreflang="uk" href="https://lenafilatova.co.uk/cgm-comparison-ua/">
@@ -12,8 +12,8 @@
 <link rel="alternate" hreflang="x-default" href="https://lenafilatova.co.uk/cgm-comparison/">
 <link rel="alternate" type="application/rss+xml" title="Lena Filatova — Journal" href="https://lenafilatova.co.uk/rss.xml">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Compare 22 CGM Sensors: Libre, Dexcom, Cost &amp; Wear">
-<meta property="og:description" content="Wear time, warm-up, calibration, alerts, pump compatibility and cost for 22 CGM sensors — filterable by brand and country.">
+<meta property="og:title" content="Compare 22 CGM Sensors: Libre, Dexcom, Eversense, UK Prices">
+<meta property="og:description" content="Wear time, calibration, alerts, pump compatibility and UK self-pay prices for 22 CGM sensors — Libre, Dexcom, Sibionics and Eversense, filterable by brand and country.">
 <meta property="og:url" content="https://lenafilatova.co.uk/cgm-comparison/">
 <meta property="og:site_name" content="Lena Filatova">
 <meta property="og:image" content="https://lenafilatova.co.uk/images/cards/cgm-comparison.jpg">
@@ -21,8 +21,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="CGM sensor comparison (2026)">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Compare 22 CGM Sensors: Libre, Dexcom, Cost &amp; Wear">
-<meta name="twitter:description" content="Wear time, warm-up, calibration, alerts, pump compatibility and cost for 22 CGM sensors — filterable by brand and country.">
+<meta name="twitter:title" content="Compare 22 CGM Sensors: Libre, Dexcom, Eversense, UK Prices">
+<meta name="twitter:description" content="Wear time, calibration, alerts, pump compatibility and UK self-pay prices for 22 CGM sensors — Libre, Dexcom, Sibionics and Eversense, filterable by brand and country.">
 <meta name="twitter:image" content="https://lenafilatova.co.uk/images/cards/cgm-comparison.jpg">
 <!-- Self-hosted webfonts (OPS-211). These pages are standalone HTML outside the
      Astro bundle, so they can't import global.css — the same @font-face rules are
@@ -514,6 +514,73 @@ tbody tr.section-header td { position: static; border-right: none; }
   letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink); margin-bottom: 8px;
 }
 
+/* ── Prose sections below the table (OPS-651) ───────────────────────
+   The page answered "which sensor" and then stopped: no prose under the table,
+   no price in pounds, and nothing on Eversense beyond one row. Two sections,
+   wearing the same furniture as the header — .est label, serif h2, square
+   tables — so they read as part of the page and not as a bolted-on footer. */
+.prose { margin-top: 2.6rem; max-width: 90ch; }
+.prose h2 {
+  font-family: var(--font-head); font-weight: 400;
+  font-size: clamp(22px, 2.8vw, 29px); line-height: 1.12;
+  letter-spacing: -0.02em; color: var(--ink); text-wrap: balance;
+}
+.prose p { margin-top: 0.9rem; font-size: 0.95rem; line-height: 1.7; color: var(--body); }
+.prose p.lead {
+  font-family: var(--font-head); font-weight: 300; font-size: 17px;
+  line-height: 1.5; color: var(--muted);
+}
+.prose strong { color: var(--ink); font-weight: 700; }
+.prose a {
+  color: var(--accent-deep); text-decoration: underline;
+  text-decoration-thickness: 1px; text-underline-offset: 2px;
+}
+.prose a:hover { color: var(--accent); }
+.prose .note { margin-top: 1.05rem; font-size: 0.82rem; color: var(--muted); line-height: 1.7; }
+
+/* The two static tables. Deliberately NOT the big table's CSS: they are narrow
+   enough to read on a phone without a sticky first column, so they must not
+   inherit the sticky thead or the 860px floor. */
+.vs-wrap {
+  overflow-x: auto; margin-top: 1.3rem;
+  background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius);
+}
+table.vs { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 460px; }
+table.vs thead th {
+  position: static; top: auto; z-index: auto;
+  background: var(--paper2); padding: 0.55rem 0.7rem; text-align: left;
+  font-family: var(--font-body); font-size: 9.5px; font-weight: 800;
+  letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink);
+  box-shadow: inset 0 -1px 0 var(--ink);
+  white-space: normal; cursor: default; border-right: 0;
+}
+table.vs thead th:hover { color: var(--ink); }
+table.vs tbody th {
+  position: static; text-align: left; padding: 0.6rem 0.7rem;
+  font-size: 0.8rem; font-weight: 700; color: var(--ink);
+  background: var(--card); border-bottom: 1px solid var(--line);
+  border-right: 0; vertical-align: top; width: 30%;
+}
+table.vs tbody td { border-bottom: 1px solid var(--line); vertical-align: top; }
+table.vs tbody tr:last-child th,
+table.vs tbody tr:last-child td { border-bottom: none; }
+table.vs tbody tr:hover th,
+table.vs tbody tr:hover td { background: var(--hover); }
+/* Figures in the serif, so a column of prices scans as numbers. */
+table.vs .num {
+  font-family: var(--font-head); font-size: 0.95rem;
+  color: var(--ink); white-space: nowrap;
+}
+@media (max-width: 640px) {
+  table.vs tbody th { width: 34%; }
+}
+/* The corner cell of a feature-vs-product table has no visible label, but a
+   screen reader still needs one. */
+.visually-hidden {
+  position: absolute; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+
 /* ── Responsive ────────────────────────────────────────────────────────
    Below 640px the first column is pinned to 40vw so the sensor name stays
    legible while the specs scroll past it. */
@@ -763,7 +830,7 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
       "@id": "https://lenafilatova.co.uk/cgm-comparison/#webpage",
       "url": "https://lenafilatova.co.uk/cgm-comparison/",
       "name": "CGM sensor comparison (2026)",
-      "description": "Wear time, warm-up, calibration, alerts, iCGM status, pump compatibility and cost for every major continuous glucose monitor, filterable by brand and country.",
+      "description": "Wear time, warm-up, calibration, alerts, iCGM status, pump compatibility, cost and UK self-pay price per 28 days for every major continuous glucose monitor, filterable by brand and country.",
       "inLanguage": "en",
       "isPartOf": {
         "@id": "https://lenafilatova.co.uk/#website"
@@ -783,7 +850,7 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
       "@id": "https://lenafilatova.co.uk/cgm-comparison/#dataset",
       "url": "https://lenafilatova.co.uk/cgm-comparison/",
       "name": "CGM sensor comparison (2026)",
-      "description": "Wear time, warm-up, calibration, alerts, iCGM status, pump compatibility and cost for every major continuous glucose monitor, filterable by brand and country.",
+      "description": "Wear time, warm-up, calibration, alerts, iCGM status, pump compatibility, cost and UK self-pay price per 28 days for every major continuous glucose monitor, filterable by brand and country.",
       "inLanguage": "en",
       "creator": {
         "@id": "https://lenafilatova.co.uk/#person"
@@ -949,6 +1016,40 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
           "@type": "ListItem",
           "position": 3,
           "name": "CGM sensor comparison"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://lenafilatova.co.uk/cgm-comparison/#faq",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://lenafilatova.co.uk/cgm-comparison/#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Eversense available in the UK?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Not yet. Senseonics has not announced a UK launch for Eversense 365. Its European rollout began in April 2026 in Sweden, with Germany, Spain and Italy named as the markets to follow. Dexcom ONE+ and Dexcom G7 are both sold in the UK, on NHS prescription and privately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which CGM is cheapest in the UK?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Of the sensors you can buy privately in the UK, Sibionics GS3-R works out cheapest at about \u00a384 per 28 days (\u00a342.00 a sensor, 14 days each). FreeStyle Libre 2 Plus is about \u00a395, Dexcom ONE+ \u00a398, Dexcom G7 about \u00a3144 and FreeStyle Libre 3 Plus about \u00a3149. Prices checked 2 December 2026; Dexcom shows its prices before VAT and people with diabetes can claim VAT relief. If you have type 1 diabetes, or type 2 and take insulin several times a day, NICE guidance says you should be offered a sensor on the NHS, which costs you nothing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is a 14-day sensor cheaper than a 10-day one?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Usually, yes. A longer-wearing sensor can cost more on the shelf and still be cheaper to wear, because you buy fewer of them. Over 28 days: a \u00a342.00 sensor worn 14 days costs \u00a384, while a \u00a335.00 sensor worn 10 days costs \u00a398."
+          }
         }
       ]
     },
@@ -1135,8 +1236,75 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
     <div class="no-results" id="noResults" style="display:none;">No sensors match your filters.</div>
   </div>
 
+  <!-- ── OPS-651: the two questions the table never answered ──────────────
+       /cgm-comparison/ is the most-seen page on the site and the least
+       clicked (194 impressions, 1 click in the week to 25 Nov). The queries
+       landing on it are questions — "senseonics vs dexcom", "which cgm has
+       the lowest out-of-pocket cost", "cash price of 14-day vs 10-day glucose
+       sensors" — and a filterable spec table answers none of them in words.
+       These two sections do, in the same figures the table carries. -->
+  <section class="prose" id="eversense-vs-dexcom">
+    <p class="est"><span class="est-label">Head to head</span><span class="est-rule"></span></p>
+    <h2>Eversense (Senseonics) vs Dexcom</h2>
+    <p class="lead">These two sit at opposite ends of continuous glucose monitoring. Dexcom is a patch you apply yourself and replace every ten days. Eversense is a sensor a clinician places under the skin of your upper arm and leaves there for up to a year.</p>
+    <p><strong>If you are in the UK, the short answer is that Eversense is not an option yet.</strong> Senseonics has not announced a UK launch. Its European rollout began in April 2026 in Sweden, with Germany, Spain and Italy named as the markets to follow. Dexcom ONE+ and Dexcom G7 are both sold here, on NHS prescription and privately.</p>
+    <div class="vs-wrap">
+      <table class="vs">
+        <thead>
+          <tr>
+            <th scope="col"><span class="visually-hidden">Feature</span></th>
+            <th scope="col">Eversense 365 (Senseonics)</th>
+            <th scope="col">Dexcom G7</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">How it is worn</th><td>A trained clinician inserts the sensor under the skin of your upper arm; a transmitter sits on the skin above it</td><td>An adhesive patch you apply yourself</td></tr>
+          <tr><th scope="row">One sensor lasts</th><td class="num">365 days</td><td class="num">10 days + 12 hr</td></tr>
+          <tr><th scope="row">Finger-prick calibration</th><td>Once a week</td><td>None — calibrated in the factory</td></tr>
+          <tr><th scope="row">Wait before it reads</th><td>24 hours after insertion</td><td>30 minutes</td></tr>
+          <tr><th scope="row">New reading every</th><td class="num">5 min</td><td class="num">5 min</td></tr>
+          <tr><th scope="row">Taking it off</th><td>The transmitter lifts off and goes back on; the sensor stays put and nothing is wasted</td><td>Peeling off the patch ends that sensor</td></tr>
+          <tr><th scope="row">Adhesive</th><td>Changed daily (silicone)</td><td>Stays on for the full ten days</td></tr>
+          <tr><th scope="row">Alerts</th><td>The transmitter vibrates on your arm, with or without a phone</td><td>On your phone, receiver or watch — not from the sensor itself</td></tr>
+          <tr><th scope="row">Insulin pumps it drives</th><td>twiist (United States only)</td><td>Omnipod 5 · Tandem Control-IQ · iLet · twiist · CamAPS FX</td></tr>
+          <tr><th scope="row">Sold in the UK</th><td><strong>No</strong></td><td><strong>Yes</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Eversense 365 replaced the six-month Eversense E3 and cut calibration from once a day to once a week. It was approved in the United States in September 2024 and CE marked in January 2026. Sources: Senseonics press releases of January and April 2026, eversensecgm.com, and Dexcom's own product documentation.</p>
+  </section>
+
+  <section class="prose" id="cheapest-cgm-uk">
+    <p class="est"><span class="est-label">Cost</span><span class="est-rule"></span></p>
+    <h2>Which CGM is cheapest in the UK?</h2>
+    <p class="lead">If you have type 1 diabetes — or type 2 and take insulin several times a day — the cheapest sensor is almost always the one you do not pay for. NICE guidance says you should be offered continuous glucose monitoring on the NHS, so ask your diabetes team before buying anything. The prices below are for paying privately.</p>
+    <p><strong>A shelf price on its own tells you very little.</strong> A fourteen-day sensor can cost more than a ten-day one and still be cheaper to wear, simply because you buy fewer of them. Four weeks is twenty-eight days, which is the fair way to line them up.</p>
+    <div class="vs-wrap">
+      <table class="vs">
+        <thead>
+          <tr>
+            <th scope="col">Sensor</th>
+            <th scope="col">One lasts</th>
+            <th scope="col">Price each</th>
+            <th scope="col">Sensors per 28 days</th>
+            <th scope="col">Cost per 28 days</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Sibionics GS3-R</th><td>14 days</td><td class="num">£42.00</td><td>2</td><td class="num">£84</td></tr>
+          <tr><th scope="row">FreeStyle Libre 2 Plus</th><td>15 days</td><td class="num">£50.99</td><td>1.9</td><td class="num">about £95</td></tr>
+          <tr><th scope="row">Dexcom ONE+</th><td>10 days</td><td class="num">£35.00</td><td>2.8</td><td class="num">£98</td></tr>
+          <tr><th scope="row">Dexcom G7</th><td>10 days</td><td class="num">£51.25</td><td>2.8</td><td class="num">about £144</td></tr>
+          <tr><th scope="row">FreeStyle Libre 3 Plus</th><td>15 days</td><td class="num">£79.99</td><td>1.9</td><td class="num">about £149</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Prices checked on 2 December 2026. The Sibionics figure is Air Liquide Healthcare UK's, with postage included. The two Dexcom figures come from Dexcom's own UK shop, which shows its prices before VAT and points out that people with diabetes can claim VAT relief. Abbott does not publish a self-funding price, so the Libre figures are a UK pharmacy's shelf prices. Retail prices move, and buying three at a time shaves a little off each one.</p>
+    <p class="note">Cheapest is not the same as right for you. Of the five above, only the two Dexcom sensors can drive an insulin pump in the UK; Sibionics has no pump compatibility and is a private purchase only, not something the NHS prescribes. If you are weighing a sensor's average against a lab result, the <a href="/hba1c-converter/">HbA1c converter</a> turns one into the other.</p>
+  </section>
+
   <div class="footnote">
-    <strong>Educational comparison only — not medical advice or an endorsement.</strong> Discuss your CGM choice with your diabetes team before switching. Cost is approximate and varies widely by country, insurance, and NHS/CDEC funding status. <strong>iCGM</strong> = FDA regulatory category (US); CE/UKCA-marked equivalent applies in EU/UK. Medtronic sensors work exclusively within the Medtronic SmartGuard ecosystem. Dexcom ONE+ is CE-marked for AID use in EU/UK but not available in the US. <strong>Sibionics GS1</strong> is subject to an ongoing patent dispute with Abbott and cannot be sold in Germany, France, the Netherlands, or Ireland — the GS3 has no such restriction. Chinese-brand specs marked ~ are verified from manufacturer documentation; real-world accuracy results may vary. Pipeline timelines are estimates subject to regulatory approval and may change. Sources: Diabetotech.com · Eversense / Senseonics press releases · Dexcom · Abbott · Medtronic · Sibionics · Medtrum · AiDEX · Sinocare manufacturer data · DiaTribe · JDRF.
+    <strong>Educational comparison only — not medical advice or an endorsement.</strong> Discuss your CGM choice with your diabetes team before switching. Cost is approximate and varies widely by country, insurance, and NHS/CDEC funding status. <strong>iCGM</strong> = FDA regulatory category (US); CE/UKCA-marked equivalent applies in EU/UK. Medtronic sensors work exclusively within the Medtronic SmartGuard ecosystem. Dexcom ONE+ is CE-marked for AID use in EU/UK but not available in the US. <strong>Sibionics GS1</strong> is subject to an ongoing patent dispute with Abbott and cannot be sold in Germany, France, the Netherlands, or Ireland — the GS3 has no such restriction. Chinese-brand specs marked ~ are verified from manufacturer documentation; real-world accuracy results may vary. Pipeline timelines are estimates subject to regulatory approval and may change. UK self-pay prices were checked on 2 December 2026 and move with retail. Sources: Diabetotech.com · Eversense / Senseonics press releases · Dexcom · Abbott · Medtronic · Sibionics · Medtrum · AiDEX · Sinocare manufacturer data · DiaTribe · JDRF.
   </div>
 
 </div><!-- /page -->
@@ -1179,8 +1347,8 @@ const SENSORS = [
     interval: "1 min", intervalMin: 1,
     alerts: "yes", icgm: "yes",
     aid: "Omnipod 5",
-    availability: ["US","EU"],
-    cost: "~$89/sensor"
+    availability: ["US","EU","UK"],
+    cost: "~$89 (US) · £51/sensor (UK)"
   },
   {
     name: "FreeStyle Libre 3",
@@ -1206,7 +1374,7 @@ const SENSORS = [
     alerts: "yes", icgm: "yes",
     aid: "Omnipod 5 · Tandem t:slim X2 · twiist",
     availability: ["US","EU","UK"],
-    cost: "~$89/sensor"
+    cost: "~$89 (US) · £80/sensor (UK)"
   },
   {
     name: "Abbott Lingo",
@@ -1248,7 +1416,7 @@ const SENSORS = [
     alerts: "yes", icgm: "yes",
     aid: "Omnipod 5 · Control-IQ · iLet · twiist · CamAPS FX",
     availability: ["US","EU","UK","AU"],
-    cost: "~$120/sensor"
+    cost: "~$120 (US) · £51.25/sensor ex VAT (UK)"
   },
   {
     name: "Dexcom ONE+",
@@ -1261,7 +1429,7 @@ const SENSORS = [
     alerts: "yes", icgm: "eu",
     aid: "CamAPS FX (EU/UK)",
     availability: ["EU","UK"],
-    cost: "~£35–40/sensor"
+    cost: "£35/sensor ex VAT (UK)"
   },
   {
     name: "Dexcom Stelo",
@@ -1379,8 +1547,8 @@ const SENSORS = [
     interval: "~5 min", intervalMin: 5,
     alerts: "yes", icgm: "no",
     aid: "None",
-    availability: ["EU"],
-    cost: "~€30–45/sensor"
+    availability: ["EU","UK"],
+    cost: "£42/sensor (UK) · ~€30–45 (EU)"
   },
 
   // ──────── MEDTRUM ─────────────────────────────────────────
