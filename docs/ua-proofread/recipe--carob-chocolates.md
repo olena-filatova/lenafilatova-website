@@ -1,5 +1,5 @@
 # recipe--carob-chocolates
 
-- Last checked: 2026-10-23
-- PR: (opened in this run)
-- Notes: 9 fixes — UA title dropped "carob" and called them «Шоколадні» (EN says no cocoa) → «Цукерки з керобу без цукру та какао»; "з ріжкового дерева" (the tree) → "з керобу"; substantivised "Ріжкове солодке" and calqued "означає без цукру" / "Чисте частування" rewritten; ingredient now «керобу (ріжкового борошна)»; doubled «та … та» in method fixed.
+- Last checked: 2026-12-03 (second cycle; previously 2026-10-23)
+- PR: (opened in this run — `UA proofread: recipe--carob-chocolates, recipe--sugar-free-stollen`)
+- Notes: 2 fixes. `why.ua` «ні молоко» → «ні молочні продукти» (EN "no dairy"; matches metaDesc/seoTitle); method step 2 «Вмішайте прянощі.» → «Всипте прянощі й перемішайте.» to avoid «вмішайте» twice in consecutive steps. Title, quantities, nutrition unchanged.
