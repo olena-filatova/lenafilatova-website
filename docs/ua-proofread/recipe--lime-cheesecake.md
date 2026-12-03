@@ -1,5 +1,5 @@
 # recipe--lime-cheesecake
 
-- Last checked: 2026-10-22
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/433
-- Notes: 9 fixes — `why.ua` rewritten ("Сирий чизкейк" → "Сироїдний", "застиглий на кокосовій олії" → "застигає завдяки кокосовій олії", "насиченим" → "ситним" for "rich"); "фундука" → "фундуку" (genitive of a mass noun); "маффінів" → "мафінів" (2019 правопис); method calques: "Заморозьте для застигання" → "Поставте в морозилку, щоб основа застигла", "до твердості" → "доки вона не застигне", "вийміть" → "вийміть із форми", "Збийте … в комбайні" → "Подрібніть" for the nut crust. Other recipes still spell "маффін" — left for their own runs.
+- Last checked: 2026-12-02 (second cycle; previously 2026-10-22, PR #433)
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/655
+- Notes: 3 fixes. `why`: «роблять його ситним і з низьким ГІ» (mixed adjective + prepositional phrase) → «Завдяки горіхам і корисним жирам він ситний і має низький ГІ»; method step 2: «вкладіть… у кожну формочку…, формуючи основу» (formочку/формуючи repetition, "press firmly" lost) → «Щільно втисніть по 1–2 ст. л. маси в дно кожної формочки… — це буде основа»; step 5 «заморозьте на 2–3 години» → «поставте в морозилку на 2–3 години». No quantities or structure changed.
