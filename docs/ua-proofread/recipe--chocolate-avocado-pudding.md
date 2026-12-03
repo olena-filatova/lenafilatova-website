@@ -1,8 +1,5 @@
 # recipe--chocolate-avocado-pudding
 
-- Last checked: 2026-10-20
-- PR: (this PR)
-- Notes: Added "рівномірно" to the intro so "сповільнюють фруктовий цукор" also
-  covers the "and steady" half of EN "keep the fruit sugar slow and steady",
-  which the UA had dropped. Everything else (ingredients, method, nutrition)
-  matched the EN meaning and read naturally.
+- Last checked: 2026-11-30 (second cycle; previously 2026-10-20)
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/645
+- Notes: 6 fixes. `why`: «згущений» → «загущений» (culinary term) + missing comma before the dash after the participial phrase; «клітковину, що рівномірно сповільнюють фруктовий цукор» (sugar itself "slowed") → «завдяки яким цукор із фруктів засвоюється повільно й рівномірно». Ingredients: «смаженого рубаного фундука» → «подрібненого смаженого фундука». Method: «кілька хвилин для шовковистості» → «кілька хвилин, щоб текстура стала шовковистою» (+ «в блендері» for EN "Blend"); «охолоджуйте 1 годину» → «поставте в холодильник на 1 годину» (EN "refrigerate"); «з додатковими топінгами за бажанням» (redundant) → «з топінгами за бажанням». Numbers, quantities, slug, `en` untouched.
