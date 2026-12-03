@@ -1,11 +1,5 @@
-# UA proofread: recipe--easter-kulich-coconut-flour
+# recipe--easter-kulich-coconut-flour
 
-- Last checked: 2026-10-22
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/436
-- Notes: 7 fixes — `why`: EN "grain-free" was rendered «безглютеновий»
-  (different meaning) → «без зернових», and the clumsy «що роблять його ситним і
-  з низьким ГІ» rewritten; `imgAlt` «сухих волошок» → «сушених»; `method`:
-  «інгредієнти куличу» → «інгредієнти для кулича», «форму з пергаментом» →
-  «форму, застелену пергаментом», «намастіть на остиглий» → «нанесіть на
-  охололий», «до подачі» → «до подавання». Rest checked against `en` — no other
-  issues.
+- Last checked: 2026-12-03 (second pass; previous 2026-10-22)
+- PR: (this PR — `UA proofread: recipe--easter-kulich-coconut-flour, recipe--easter-kulich-yeast-free`)
+- Notes: 3 fixes. Terminology: title «Пасхальний кулич» → «Великодній» (site standard; matches imgAlt). Style: cream step «збийте … до гладкості, розводячи йогуртом» (calque of "until smooth, loosening with") → «збийте блендером … до однорідності, розріджуючи масу йогуртом» (EN "blend"); «нанесіть на охололий кулич» → «нанесіть його на…» (missing object). `why`, `imgAlt`, `nutrition`, `meta`, ingredients and other steps checked against `en` — no other issues. Quantities, temperature and times untouched.
