@@ -1,5 +1,5 @@
 # recipe--beetroot-heart-cakes
 
-- Last checked: 2026-10-23
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/443
-- Notes: 6 fixes — restored "pink" omitted from UA `why`; «кекси» → «тістечка» (consistent with imgAlt); «горіхові борошна додають білок… для частування» calque rewritten; «5 штук чорносливу» → «5 чорносливин»; «збийте» → «змішайте блендером» (EN "blend"); added «для випікання», «ложкою» (EN "baking tin", "spoon in"); dash and «чорносливина» in imgAlt.
+- Last checked: 2026-12-03 (second cycle; previously 2026-10-23)
+- PR: (opened in this run — `UA proofread: post--omega-3-supplement-everyone-1000mg, recipe--beetroot-heart-cakes`)
+- Notes: 1 fix — word order in `why` («тістечка, які забарвлює в рожевий колір варений буряк, на мигдалевому…» → «тістечка на мигдалевому… борошні зі стевією, рожевий колір яким надає варений буряк»). Title, imgAlt, ingredients and method otherwise clean.
