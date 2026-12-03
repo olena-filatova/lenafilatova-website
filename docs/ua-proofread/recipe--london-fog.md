@@ -1,11 +1,5 @@
-# UA proofread: recipe--london-fog
+# recipe--london-fog
 
-- Last checked: 2026-10-21
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/428
-- Notes: 4 fixes. Title and `why` now name Earl Grey («чай Ерл Грей», as in the
-  ingredient list) instead of a generic «чай з бергамотом»; «ложкою меду» → «чайною
-  ложкою меду» (EN "a teaspoon"); ambiguous «альтернатива кавовому латте з малим
-  вмістом цукру» (read as "a low-sugar coffee latte") → «альтернатива латте з
-  кав’ярні — і цукру в ній зовсім мало»; method «Заваріть чай у гарячій воді 5
-  хвилин» → «Залийте чай гарячою водою й дайте настоятися 5 хвилин», «до пінистості»
-  → «до утворення піни». `nutrition`, `meta`, `ingredients` — no issues.
+- Last checked: 2026-12-01 (second cycle; previously 2026-10-21, PR #428)
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/653
+- Notes: No issues. Every `ua` field (title, why, nutrition, meta, ingredients, method) compared with EN line by line: the 2026-10-21 fixes hold («чай Ерл Грей» consistent across title, why and ingredients; «чайною ложкою меду» = "a teaspoon"; low-sugar clause unambiguous). Apostrophe is the typographic ’ («кав’ярні»), dash spacing correct, and no Russianisms or calques. «Ерл Грей» was deliberately left unquoted for consistency with the previous pass.
