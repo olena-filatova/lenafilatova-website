@@ -1,5 +1,5 @@
 # recipe--shrimp-tartlets
 
-- Last checked: 2026-10-24
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/444
-- Notes: 7 fixes — "пікантні" (implies spicy) → "закусочні" for *savoury*; calque "пісний білок" → "нежирний білок"; "при 180°C" → "за температури 180°C"; "збийте" → "подрібніть блендером" for the pesto; method wording smoothed (бортики, вийміть горох, "на кожну тарталетку" restored from EN "top each").
+- Last checked: 2026-12-04
+- PR: (opened in this run — title "UA proofread: recipe--shrimp-tartlets, recipe--raw-new-year-cake")
+- Notes: 1 fix (second pass) — `why`: triple «з … з … з» chain ("на житньому тісті з начинкою з пармезану") → «з житнього тіста, наповнені сумішшю пармезану й базиліку», restoring EN "filled with a parmesan-basil blend". Rest of title, ingredients and method read naturally; no further issues.
