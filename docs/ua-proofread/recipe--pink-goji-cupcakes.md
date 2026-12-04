@@ -1,5 +1,5 @@
 # recipe--pink-goji-cupcakes
 
-- Last checked: 2026-10-23
-- PR: (opened in this run)
-- Notes: 6 fixes — imgAlt «Капкейки» → «Кекси» to match title/nutrition; «притрушені кокосом» → «посипані кокосовою стружкою» (EN coconut shreds); «з чіа» → «з насінням чіа»; method: «Збийте» → «Змішайте», «по формах у вигляді сердець» → «у формочки-серця», «при 180°C» → «за температури 180°C»; «5 штук чорносливу» → «5 чорносливин».
+- Last checked: 2026-12-04 (second cycle; previously 2026-10-23)
+- PR: (see PR "UA proofread: recipe--pink-goji-cupcakes, recipe--strawberry-white-chocolate-tartlets")
+- Notes: 1 fix — omission vs EN: `why` «підфарбовані буряковим пюре» → «підфарбовані в рожевий колір буряковим пюре» ("tinted pink"). Rest of UA (title, imgAlt, ingredients, method) clean. Numbers, slugs, `en` untouched.
