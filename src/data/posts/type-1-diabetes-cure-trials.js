@@ -4,6 +4,7 @@ export const seq = 1;
 export default {
   "slug": "type-1-diabetes-cure-trials",
   "date": "2026-07-19",
+  "updated": "2026-12-04",
   "filedUnder": "tools",
   "image": "/images/type-1-diabetes-cure-trials.jpg",
   "cats": [
@@ -14,9 +15,9 @@ export default {
     "imageAlt": "A doctor taking a finger-prick blood sample from a young girl while her mother sits beside her.",
     "title": "Type 1 diabetes cure research: the trials worth following in 2026",
     "seoTitle": "Type 1 Diabetes Cure: What’s Actually Working in 2026",
-    "metaDesc": "Some people in type 1 trials have lived years without insulin. An honest, verified guide to the cure research worth following — and how to join a trial.",
+    "metaDesc": "An honest, verified guide to the type 1 cure research worth following — including the seven programmes with a UK arm, and the one the NHS now funds.",
     "excerpt": "For the first time, people in trials are living without insulin for years. An honest, verified map of the type 1 cure research worth following — and how to join it.",
-    "meta": "19 July 2026 · 9 min read",
+    "meta": "19 July 2026 · 11 min read",
     "lead": "A cure for type 1 diabetes has been “five years away” for as long as many of us have lived with it. But something has genuinely shifted. For the first time, people in trials are living without insulin — not for a week, but for years. Here is an honest map of the research actually worth following, and how to follow or even join it yourself.",
     "blocks": [
       {
@@ -93,6 +94,22 @@ export default {
       {
         "t": "p",
         "text": "Two long-running approaches remain genuinely contested. The repeat BCG vaccine work and “Stem Cell Educator” therapy both have loyal followings and years of small studies, but their claims have not been independently reproduced, and mainstream diabetes researchers urge real caution. I have included both in the tracker with clear warnings, because you deserve to see them and to see why experts are sceptical — not to have them quietly left out."
+      },
+      {
+        "t": "h",
+        "text": "What is actually open in the UK"
+      },
+      {
+        "t": "p",
+        "text": "If you are reading this from Britain, seven of the twenty programmes in the tracker have a UK arm, and that is the shortest route into this list. One of them is no longer experimental: teplizumab was [recommended for NHS use in England and Wales in July 2026](https://www.nice.org.uk/guidance/ta1176) for people aged 8 and over with stage 2 type 1 — so it is a conversation with an endocrinologist rather than a trial application."
+      },
+      {
+        "t": "p",
+        "text": "Five more were recruiting in the UK when I last checked the registry: the [zimislecel cell-replacement study](https://clinicaltrials.gov/study/NCT04786262), which runs about 28 sites including British ones; the [baricitinib tablet](https://clinicaltrials.gov/study/NCT07222137) in people recently diagnosed; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), which also tests teplizumab in the newly diagnosed; [TrialNet](https://clinicaltrials.gov/study/NCT00097292), the free screening programme for relatives of someone with type 1, whose UK site is in Bristol; and [ELSA](https://www.isrctn.com/ISRCTN97974414), free childhood screening that runs only in the UK. The seventh, the frexalimab FABULINUS study, is still running but has closed to new participants."
+      },
+      {
+        "t": "p",
+        "text": "Recruitment opens and closes quickly, so treat that as a starting point rather than a current list: set the tracker's country filter to the United Kingdom for the full set, and confirm today's status on the trial's own registry page before you contact anyone."
       },
       {
         "t": "h",
@@ -204,6 +221,10 @@ export default {
         "a": "For now, most do — including the furthest-advanced programme, because the body would otherwise reject or re-attack the new cells. That’s why these trials are currently limited to people with the hardest-to-manage diabetes. The most exciting newer work (gene-edited “hidden” cells and a person’s own reprogrammed cells) is specifically trying to remove that requirement, but it is still very early."
       },
       {
+        "q": "Are any of these trials open in the UK?",
+        "a": "Yes. Seven of the twenty programmes in the tracker have a UK arm. Teplizumab is no longer a trial at all — NICE recommended it for NHS use in England and Wales in July 2026 for people aged 8 and over with stage 2 type 1. Five others were recruiting in Britain at the last check: the zimislecel cell-replacement study, the baricitinib tablet, βETA PRESERVE, TrialNet screening (UK site in Bristol) and ELSA, the UK-only childhood screening study. Set the tracker's country filter to the United Kingdom, then confirm today's status on each trial's own registry page."
+      },
+      {
         "q": "What about teplizumab — how do I get it?",
         "a": "Teplizumab (TZIELD) is approved in the US for stage 2 type 1 — people who have the autoantibodies and early blood-sugar changes but not yet full diabetes, from age 1. It is usually reached through autoantibody screening (often offered free to relatives of someone with type 1) and given as a roughly two-week course of infusions. In England and Wales, NICE recommended it for NHS use in July 2026 for people aged 8 and over with stage 2 type 1. Speak to an endocrinologist about screening and eligibility."
       },
@@ -218,7 +239,7 @@ export default {
     "imageAlt": "Лікарка бере кров із пальця в дівчинки, поруч сидить її мама.",
     "title": "Пошуки ліків від діабету 1 типу: дослідження, за якими варто стежити у 2026 році",
     "seoTitle": "Ліки від діабету 1 типу: що справді працює у 2026 році",
-    "metaDesc": "Деякі учасники досліджень діабету 1 типу вже роками живуть без інсуліну. Чесний путівник дослідженнями, за якими варто стежити, — і як узяти в них участь.",
+    "metaDesc": "Чесний путівник дослідженнями вилікування діабету 1 типу — зокрема сім програм із британськими центрами та ліки, які вже фінансує NHS.",
     "excerpt": "Уперше люди в дослідженнях живуть без інсуліну роками. Ось чесна, перевірена карта досліджень щодо лікування діабету 1 типу — і як за ними стежити чи долучитися.",
     "meta": "19 липня 2026 · 11 хв читання",
     "lead": "Про ліки від діабету 1 типу кажуть «ще років п’ять» стільки, скільки багато хто з нас живе з цим діагнозом. Але щось справді змінилося. Уперше люди в дослідженнях живуть без інсуліну — не тиждень, а роками. Ось чесна карта досліджень, які справді варті уваги, — і як стежити за ними чи навіть узяти в них участь.",
@@ -297,6 +318,22 @@ export default {
       {
         "t": "p",
         "text": "Два давні напрями досі викликають серйозні суперечки. Робота з повторною вакциною БЦЖ і терапія «Stem Cell Educator» мають відданих прихильників і роки невеликих досліджень, але їхні результати не вдалося незалежно відтворити, і провідні дослідники діабету закликають бути дуже обережними. Я додала обидва до трекера з чіткими попередженнями, бо ви маєте право побачити їх і зрозуміти, чому експерти налаштовані скептично, — а не щоб їх тихо замовчали."
+      },
+      {
+        "t": "h",
+        "text": "Що реально доступно у Великій Британії"
+      },
+      {
+        "t": "p",
+        "text": "Якщо Ви читаєте це з Великої Британії, сім із двадцяти програм у трекері мають британські центри — і це найкоротший шлях до цього списку. Одна з них уже не експериментальна: теплізумаб [рекомендований для NHS в Англії та Вельсі з липня 2026 року](https://www.nice.org.uk/guidance/ta1176) для людей віком від 8 років із 2-ю стадією типу 1 — тобто це розмова з ендокринологом, а не заявка на дослідження."
+      },
+      {
+        "t": "p",
+        "text": "Ще п’ять набирали учасників у Британії на момент останньої перевірки реєстру: [дослідження заміщення клітин зіміслецелом](https://clinicaltrials.gov/study/NCT04786262), яке працює приблизно в 28 центрах, зокрема британських; [таблетка барицитинібу](https://clinicaltrials.gov/study/NCT07222137) для недавно діагностованих; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), де теплізумаб тестують у недавно діагностованих; [TrialNet](https://clinicaltrials.gov/study/NCT00097292), безкоштовна програма скринінгу для родичів людей із типом 1, британський центр якої — у Бристолі; та [ELSA](https://www.isrctn.com/ISRCTN97974414), безкоштовний скринінг дітей, який проводять лише у Британії. Сьоме, дослідження фрексалімабу FABULINUS, триває, але вже не набирає нових учасників."
+      },
+      {
+        "t": "p",
+        "text": "Набір відкривається і закривається швидко, тому сприймайте це як відправну точку, а не як актуальний список: у трекері оберіть фільтр країни «Велика Британія», щоб побачити весь перелік, і перевірте статус на сторінці самого дослідження, перш ніж звертатися."
       },
       {
         "t": "h",
@@ -406,6 +443,10 @@ export default {
       {
         "q": "Чи потребують лікування із заміною клітин довічних препаратів проти відторгнення?",
         "a": "Наразі більшість — так, зокрема найпросунутіша програма, бо інакше тіло відторгло б або знову атакувало нові клітини. Саме тому ці дослідження наразі відкриті лише для людей, чий діабет найважче контролювати. Найцікавіші новіші роботи (генетично «приховані» клітини та власні перепрограмовані клітини) саме намагаються зняти цю вимогу, але це ще дуже рання стадія."
+      },
+      {
+        "q": "Чи доступні ці дослідження у Великій Британії?",
+        "a": "Так. Сім із двадцяти програм у трекері мають британські центри. Теплізумаб уже не дослідження: NICE рекомендував його для NHS в Англії та Вельсі в липні 2026 року для людей віком від 8 років із 2-ю стадією типу 1. Ще п’ять набирали учасників у Британії на момент останньої перевірки: дослідження зіміслецелу, таблетка барицитинібу, βETA PRESERVE, скринінг TrialNet (британський центр у Бристолі) та ELSA — скринінг дітей, який проводять лише у Британії. У трекері оберіть фільтр країни «Велика Британія» і перевірте статус на сторінці кажного дослідження."
       },
       {
         "q": "А теплізумаб — як його отримати?",
