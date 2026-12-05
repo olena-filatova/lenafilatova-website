@@ -17,7 +17,7 @@ export default {
     "blocks": [
       {
         "t": "p",
-        "text": "The paper appeared in JAMA Internal Medicine on 8 September 2026, led by Zhe Wang with Samar El Khoudary of Virginia Commonwealth University as senior author. It uses the Study of Women's Health Across the Nation — SWAN — which followed a multi-ethnic group of American women through the menopause transition from 1997 to 2017. The researchers narrowed it to 2,737 women who reported hot flushes or night sweats, had no history of cardiovascular disease and had never used hormone therapy. Over twenty years of follow-up, 755 of them started it, at an average age of 53.7, and 224 cardiovascular events occurred across the whole group. Those are the real numbers, and they matter: this is a careful analysis of a well-characterised cohort, not a database of millions."
+        "text": "The paper appeared in JAMA Internal Medicine on 8 September 2026, led by Ziyuan Wang with Samar El Khoudary of Virginia Commonwealth University as senior author. It uses the Study of Women's Health Across the Nation — SWAN — which followed a multi-ethnic group of American women through the menopause transition from 1997 to 2017. The researchers narrowed it to 2,737 women who reported hot flushes or night sweats, had no history of cardiovascular disease and had never used hormone therapy. Over twenty years of follow-up, 755 of them started it, at an average age of 53.7, and 224 cardiovascular events occurred across the whole group. Those are the real numbers, and they matter: this is a careful analysis of a well-characterised cohort, not a database of millions."
       },
       {
         "t": "p",
@@ -112,7 +112,7 @@ export default {
     "blocks": [
       {
         "t": "p",
-        "text": "Стаття вийшла в JAMA Internal Medicine 8 вересня 2026 року; провідний автор — Zhe Wang, старший автор — Samar El Khoudary з Virginia Commonwealth University. В основі — дослідження Study of Women's Health Across the Nation (SWAN), яке від 1997 до 2017 року спостерігало багатоетнічну групу американських жінок у період менопаузального переходу. Дослідники звузили вибірку до 2737 жінок, які повідомляли про припливи або нічну пітливість, не мали серцево-судинних захворювань в анамнезі й ніколи не приймали гормональної терапії. За двадцять років спостереження 755 із них почали її приймати — у середньому в 53,7 року, — і в усій групі сталося 224 серцево-судинні події. Це справжні цифри, і вони важливі: перед нами ретельний аналіз добре описаної когорти, а не база на мільйони записів."
+        "text": "Стаття вийшла в JAMA Internal Medicine 8 вересня 2026 року; провідний автор — Ziyuan Wang, старший автор — Samar El Khoudary з Virginia Commonwealth University. В основі — дослідження Study of Women's Health Across the Nation (SWAN), яке від 1997 до 2017 року спостерігало багатоетнічну групу американських жінок у період менопаузального переходу. Дослідники звузили вибірку до 2737 жінок, які повідомляли про припливи або нічну пітливість, не мали серцево-судинних захворювань в анамнезі й ніколи не приймали гормональної терапії. За двадцять років спостереження 755 із них почали її приймати — у середньому в 53,7 року, — і в усій групі сталося 224 серцево-судинні події. Це справжні цифри, і вони важливі: перед нами ретельний аналіз добре описаної когорти, а не база на мільйони записів."
       },
       {
         "t": "p",
