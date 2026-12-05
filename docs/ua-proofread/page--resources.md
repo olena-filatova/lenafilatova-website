@@ -1,5 +1,5 @@
 # page--resources
 
-- Last checked: 2026-10-25
+- Last checked: 2026-12-05
 - PR: (this PR)
-- Notes: First proofread. `src/pages/ua/resources.astro` renders from `RESOURCES.ua`, `RESOURCES.cards[].ua` and `RESOURCES.guides[].ua` in `src/data/site.js` (badge string `HOME.ua.toolsFree` checked, fine). 14 fixes: «поряд» (calque of "side by side") ×3 → «в одному порівнянні / в одній таблиці»; «без умов» → «без жодних зобов’язань» ("no strings"); dangling adjectives («силові», kicker «Інтерактивний»); «базал» → «базальну дозу»; «діабетична команда» → «лікарі, що ведуть ваш діабет»; T1D tracker «лікування» → «вилікування» (cure ≠ treatment) and broken case «путівник тим, що працює» fixed; CGM card aligned to site term «безперервний моніторинг глюкози»; restored "likely" hedging from `en` in the calculator/table cards; «поштою» → «електронною поштою». URLs, numbers and `en` untouched.
+- Notes: Second pass (previous 2026-10-25). 3 fixes in `RESOURCES.cards[].ua` (`src/data/site.js`): Blood Sugar Investigator card — broken parallelism «дізнайтеся причину та що робити далі» → «дізнаєтеся причину й наступні кроки … отримаєте підсумок»; HbA1c converter — `en` "between % and mmol/mol" is two-way, so «і навпаки» added, plus «показники глюкози» ("glucose readings"); T1D tracker — colloquial «Плюс чесний гайд» → «До трекера додано чесний гайд». The `— Lena Filatova` brand in seoTitle left as-is (mixed site-wide; brand decision, not proofreading). URLs, numbers and `en` untouched.
