@@ -1,5 +1,5 @@
 # page--meal-plan
 
-- Last checked: 2026-10-25
+- Last checked: 2026-12-05
 - PR: (this PR)
-- Notes: First proofread. `src/pages/ua/meal-plan.astro` renders from `MEAL_PLAN.ua` in `src/data/site.js` (+ three hardcoded stat labels in `MealPlanBody.astro`, which were fine). This page is UA-only, so there is no EN version to compare against. 13 fixes: calques («порівнюваними» → «співмірними», «головна ціль» → «головна мета», «Плюс…», «який має сенс»), clumsy phrasing («у готові 28 днів», «лежать заради одного разу», «спростити зусилля на готування»), a missing object («втілити їх у життя»), «при діабеті» → «людям із діабетом», and «Тому» used to open two paragraphs in a row.
+- Notes: Second cycle. Copy lives in `MEAL_PLAN.ua` in `src/data/site.js` (UA-only page, no EN to compare). 4 fixes: «схожі й однакові страви» → «одні й ті самі або схожі страви» (+ «страви» repeated in one sentence → «рецепта»); calque «виходить одне готування на день замість двох» rewritten; euphony «плану узагалі» → «плану взагалі»; FAQ «вуглеводні порції» aligned with «порції вуглеводів» used elsewhere on the page. The three stat labels in `MealPlanBody.astro` were fine.
