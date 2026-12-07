@@ -1,5 +1,5 @@
 # page--blog
 
-- Last checked: 2026-10-26
+- Last checked: 2026-12-06 (second cycle; previously 2026-10-26)
 - PR: (this PR)
-- Notes: First proofread. Covers `src/pages/ua/blog/index.astro` plus the shared UA blog strings in `src/data/blog-lib.js` (`CATS`, `UI.ua`, `AUTHOR_BIO.ua`). 9 fixes: title calque "засноване на доказах" → "науково обґрунтовано"; "з діабетом 1 типу" → "з цукровим діабетом 1 типу" (site terminology, ×3); byline "Автор:" → "Авторка:"; "гайд"/"файли" anglicisms; "все, що вони зачіпають" → "все, що з ними пов’язано"; disclaimer word order; "ведення діабету" (calque of "diabetes management") → "контроль діабету"; author alt "авторка про жіноче здоров’я" → "авторка текстів про…". `AUTHOR_BIO.ua` kept as `\u` escapes. CATS labels fine.
+- Notes: 5 fixes in `src/pages/ua/blog/index.astro` and the shared UA strings in `src/data/blog-lib.js`. 1 calque/grammar: page title «науково обґрунтовано про жіноче здоров’я» (adverb with no noun) → «науково обґрунтовані статті про жіноче здоров’я» (EN "evidence-based women's health"). 1 spelling consistency: «Лєни Філатової» → «Лени Філатової» (the only «Лєн-» form on the site). 3 Latin name inside Ukrainian running text → «Лена Філатова»: `UI.ua.byline`, `AUTHOR_BIO.ua.alt`, `AUTHOR_BIO.ua.text` (bio `name` heading and the share-text brand line left Latin). `AUTHOR_BIO.ua` kept as `\u` escapes. «гайди» left as-is — it is the site-wide term (resources page, nav). Keys, URLs, `en` untouched.
