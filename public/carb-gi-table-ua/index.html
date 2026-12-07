@@ -866,7 +866,7 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
 
   <!-- Count + Legend -->
   <div class="count-bar">
-    <p class="count-badge"><span id="countNum">0</span> продуктів</p>
+    <p class="count-badge">Продуктів: <span id="countNum">0</span></p>
     <div class="legend">
       <div class="leg"><span class="dot dot-low"></span>Низький ГІ (≤ 55)</div>
       <div class="leg"><span class="dot dot-medium"></span>Середній (56–69)</div>
@@ -889,12 +889,12 @@ html[data-lf-framed] [data-lf-chrome] { display: none !important; }
       </thead>
       <tbody id="tbody"></tbody>
     </table>
-    <div class="no-results" id="noResults" style="display:none;">Немає продуктів за вашими фільтрами.</div>
+    <div class="no-results" id="noResults" style="display:none;">За вашими фільтрами продуктів не знайдено.</div>
   </div>
 
   <!-- Footnote -->
   <div class="footnote">
-    <strong>Джерела та примітки:</strong> Значення ГІ — з бази глікемічного індексу Університету Сіднея (Atkinson FS та ін., 2008), робіт Jenkins DJ та ін. і дієтичних настанов NHS. Значення з позначкою ~ — оцінки на основі складників. ГІ залежить від стиглості, способу приготування, поєднання продуктів та індивідуальної реакції. Вуглеводи для готових страв — на 100 г готового продукту. Таблиця має освітній характер і не є медичною порадою. По індивідуальні рекомендації завжди звертайтеся до своєї діабетичної команди.
+    <strong>Джерела та примітки:</strong> Значення ГІ — з бази глікемічного індексу Університету Сіднея (Atkinson FS та ін., 2008), робіт Jenkins DJ та ін. і дієтичних настанов NHS. Значення з позначкою ~ — орієнтовні оцінки за складниками страви. ГІ залежить від стиглості, способу приготування, поєднання продуктів та індивідуальної реакції. Вуглеводи для готових страв — на 100 г готового продукту. Таблиця має освітній характер і не є медичною порадою. Щоб отримати індивідуальні рекомендації, завжди звертайтеся до своєї діабетичної команди.
   </div>
 
 </div><!-- /page -->
@@ -950,7 +950,7 @@ const FOODS = [
   { name:"Морква (сира)",           category:"Овочі", cuisine:"general", carbs:10, gi:39, gi_level:"low" },
   { name:"Цвітна капуста",            category:"Овочі", cuisine:"general", carbs:5,  gi:15, gi_level:"low" },
   { name:"Селера",                 category:"Овочі", cuisine:"general", carbs:3,  gi:15, gi_level:"low" },
-  { name:"Кабачок / Цукіні",   category:"Овочі", cuisine:"general", carbs:3,  gi:15, gi_level:"low" },
+  { name:"Кабачок / цукіні",   category:"Овочі", cuisine:"general", carbs:3,  gi:15, gi_level:"low" },
   { name:"Огірок",               category:"Овочі", cuisine:"general", carbs:4,  gi:15, gi_level:"low" },
   { name:"Часник",                 category:"Овочі", cuisine:"general", carbs:33, gi:10, gi_level:"low" },
   { name:"Зелена квасоля",            category:"Овочі", cuisine:"general", carbs:7,  gi:15, gi_level:"low" },
@@ -961,7 +961,7 @@ const FOODS = [
   { name:"Пастернак (варений)",       category:"Овочі", cuisine:"uk",      carbs:18, gi:52, gi_level:"low" },
   { name:"Горошок (заморожений, варений)",  category:"Овочі", cuisine:"general", carbs:14, gi:54, gi_level:"low" },
   { name:"Горохове пюре (mushy peas)",             category:"Овочі", cuisine:"uk",      carbs:14, gi:45, gi_level:"low" },
-  { name:"Солодкий перець (будь-який колір)",category:"Овочі", cuisine:"general", carbs:6,  gi:15, gi_level:"low" },
+  { name:"Солодкий перець (будь-якого кольору)",category:"Овочі", cuisine:"general", carbs:6,  gi:15, gi_level:"low" },
   { name:"Картопля — варена (біла)",category:"Овочі", cuisine:"general", carbs:17, gi:78, gi_level:"high" },
   { name:"Картопля — запечена в мундирі",category:"Овочі", cuisine:"uk",      carbs:20, gi:85, gi_level:"high" },
   { name:"Картопляне пюре",        category:"Овочі", cuisine:"general", carbs:16, gi:87, gi_level:"high" },
@@ -983,7 +983,7 @@ const FOODS = [
   { name:"Чорна смородина",          category:"Фрукти", cuisine:"uk",      carbs:14, gi:25, gi_level:"low" },
   { name:"Чорниця",            category:"Фрукти", cuisine:"general", carbs:14, gi:53, gi_level:"low" },
   { name:"Вишні",               category:"Фрукти", cuisine:"ua",      carbs:16, gi:22, gi_level:"low" },
-  { name:"Клементин / Мандарин",   category:"Фрукти", cuisine:"general", carbs:12, gi:30, gi_level:"low" },
+  { name:"Клементин / мандарин",   category:"Фрукти", cuisine:"general", carbs:12, gi:30, gi_level:"low" },
   { name:"Фініки (сушені)",          category:"Фрукти", cuisine:"general", carbs:75, gi:42, gi_level:"low" },
   { name:"Грейпфрут",             category:"Фрукти", cuisine:"general", carbs:9,  gi:25, gi_level:"low" },
   { name:"Виноград",                 category:"Фрукти", cuisine:"general", carbs:18, gi:59, gi_level:"medium" },
@@ -1037,20 +1037,20 @@ const FOODS = [
   { name:"Куряча грудка (на грилі)",category:"М’ясо та риба", cuisine:"general", carbs:0,  gi:0,  gi_level:"negligible" },
   { name:"Грудка індички",          category:"М’ясо та риба", cuisine:"general",  carbs:0,  gi:0,  gi_level:"negligible" },
   { name:"Яловичина (нежирний фарш)",category:"М’ясо та риба",cuisine:"general", carbs:0,  gi:0,  gi_level:"negligible" },
-  { name:"Свиняча корейка (готова)",     category:"М’ясо та риба", cuisine:"general",  carbs:0,  gi:0,  gi_level:"negligible" },
-  { name:"Ягнятина (запечена нога)",    category:"М’ясо та риба", cuisine:"uk",       carbs:0,  gi:0,  gi_level:"negligible" },
+  { name:"Свиняча корейка (приготована)",     category:"М’ясо та риба", cuisine:"general",  carbs:0,  gi:0,  gi_level:"negligible" },
+  { name:"Ягняча ніжка (запечена)",    category:"М’ясо та риба", cuisine:"uk",       carbs:0,  gi:0,  gi_level:"negligible" },
   { name:"Бекон (зі спинки, на грилі)",  category:"М’ясо та риба", cuisine:"uk",       carbs:0,  gi:0,  gi_level:"negligible" },
   { name:"Свиняча ковбаска",           category:"М’ясо та риба", cuisine:"uk",       carbs:6,  gi:28, gi_level:"low" },
   { name:"Кров’янка",          category:"М’ясо та риба", cuisine:"uk",       carbs:15, gi:30, gi_level:"low" },
   { name:"Ковбаса (копчена)",category:"М’ясо та риба", cuisine:"ua",      carbs:3,  gi:28, gi_level:"low" },
   { name:"Сало",  category:"М’ясо та риба", cuisine:"ua",       carbs:0,  gi:0,  gi_level:"negligible" },
-  { name:"Лосось (готовий)",        category:"М’ясо та риба", cuisine:"general",  carbs:0,  gi:0,  gi_level:"negligible" },
+  { name:"Лосось (приготований)",        category:"М’ясо та риба", cuisine:"general",  carbs:0,  gi:0,  gi_level:"negligible" },
   { name:"Тунець (консервований у воді)", category:"М’ясо та риба", cuisine:"general",  carbs:0,  gi:0,  gi_level:"negligible" },
   { name:"Тріска (запечена)",            category:"М’ясо та риба", cuisine:"general",  carbs:0,  gi:0,  gi_level:"negligible" },
   { name:"Пікша (запечена)",        category:"М’ясо та риба", cuisine:"uk",       carbs:0,  gi:0,  gi_level:"negligible" },
   { name:"Скумбрія (копчена)",      category:"М’ясо та риба", cuisine:"uk",       carbs:0,  gi:0,  gi_level:"negligible" },
   { name:"Сардини (в олії)",      category:"М’ясо та риба", cuisine:"general",  carbs:0,  gi:0,  gi_level:"negligible" },
-  { name:"Креветки (готові)",category:"М’ясо та риба",cuisine:"general",  carbs:0.5,gi:0,  gi_level:"negligible" },
+  { name:"Креветки (приготовані)",category:"М’ясо та риба",cuisine:"general",  carbs:0.5,gi:0,  gi_level:"negligible" },
   { name:"Рибні палички (запечені)",   category:"М’ясо та риба", cuisine:"uk",       carbs:17, gi:38, gi_level:"low" },
 
   // ── NUTS & SEEDS ─────────────────────────────────
@@ -1068,8 +1068,8 @@ const FOODS = [
 
   // ── CONDIMENTS & SPREADS ─────────────────────────
   { name:"Мед",                  category:"Соуси та намазки", cuisine:"general", carbs:82, gi:61, gi_level:"medium" },
-  { name:"Джем / Варення",   category:"Соуси та намазки", cuisine:"uk",      carbs:65, gi:55, gi_level:"low" },
-  { name:"Мармелад (цитрусовий)",              category:"Соуси та намазки", cuisine:"uk",      carbs:63, gi:55, gi_level:"low" },
+  { name:"Джем / варення",   category:"Соуси та намазки", cuisine:"uk",      carbs:65, gi:55, gi_level:"low" },
+  { name:"Цитрусовий конфітюр (marmalade)",              category:"Соуси та намазки", cuisine:"uk",      carbs:63, gi:55, gi_level:"low" },
   { name:"Мармайт (Marmite)",                category:"Соуси та намазки", cuisine:"uk",      carbs:24, gi:40, gi_level:"low" },
   { name:"Арахісова паста (без цукру)",category:"Соуси та намазки",cuisine:"general",carbs:20,gi:14,gi_level:"low" },
   { name:"Хумус",                 category:"Соуси та намазки", cuisine:"general", carbs:15, gi:6,  gi_level:"low" },
@@ -1120,7 +1120,7 @@ const FOODS = [
   { name:"Голубці",category:"Українські страви", cuisine:"ua", carbs:10, gi:42, gi_level:"low" },
   { name:"Деруни",        category:"Українські страви", cuisine:"ua", carbs:20, gi:78, gi_level:"high" },
   { name:"Сирники",category:"Українські страви",cuisine:"ua", carbs:18, gi:52, gi_level:"low" },
-  { name:"Млинці / Налисники",    category:"Українські страви", cuisine:"ua", carbs:22, gi:68, gi_level:"medium" },
+  { name:"Млинці / налисники",    category:"Українські страви", cuisine:"ua", carbs:22, gi:68, gi_level:"medium" },
   { name:"Окрошка",      category:"Українські страви", cuisine:"ua", carbs:5,  gi:30, gi_level:"low" },
   { name:"Капусняк",     category:"Українські страви", cuisine:"ua", carbs:6,  gi:35, gi_level:"low" },
   { name:"Галушки",   category:"Українські страви", cuisine:"ua", carbs:22, gi:62, gi_level:"medium" },
