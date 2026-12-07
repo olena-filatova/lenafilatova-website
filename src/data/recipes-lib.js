@@ -35,12 +35,12 @@ export const clip = (s, n) => { s = String(s).replace(/\s+/g, ' ').trim(); retur
    still fits wins, and if none do the bare name is used (the longest name is
    57 chars, so a recipe title is never truncated). A per-recipe `seoTitle:
    { en, ua }` always wins — same escape hatch as `seoTitle` in blog.js.
-   The UA suffix is 6 chars longer than the EN one, which is why UA titles
+   The UA suffix is 7 chars longer than the EN one, which is why UA titles
    overflow far more often (23 of 86 vs 5 of 86 before this change). */
 export const TITLE_MAX = 60;
 const TITLE_SUFFIXES = {
   en: [' — Low-GI Recipe', ' — Low-GI'],
-  ua: [' — Рецепт з низьким ГІ', ' — Низький ГІ', ' — Рецепт'],
+  ua: [' — Рецепт із низьким ГІ', ' — Низький ГІ', ' — Рецепт'],
 };
 export function seoTitle(R, lang = 'en') {
   if (R.seoTitle?.[lang]) return R.seoTitle[lang];

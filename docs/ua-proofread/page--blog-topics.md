@@ -1,5 +1,5 @@
 # page--blog-topics
 
-- Last checked: 2026-10-26
+- Last checked: 2026-12-06 (second pass)
 - PR: (this PR)
-- Notes: First proofread. Covers `src/pages/ua/blog/topics.astro`, `UI.ua` in `src/data/tags-lib.js`, and the UA tag/group labels in `src/data/tags.js` shown in the cloud (tag `intro` texts belong to the tag pages and were not in scope). 7 fixes: tag labels "Гіпер" → "Гіперглікемія" (truncated jargon), "Живіт" → "Жир на животі" (omitted "fat"), "Поганий настрій" → "Знижений настрій" (clinical term for low mood), "Нестабільні цукри" → "Перепади цукру" (jargon); "а не на заголовок" → "а не на гучні заголовки" (EN "the headline" = news headlines); "про кожну написано" → "про кожну з них написано" (×2). Tag keys/URLs unchanged.
+- Notes: No issues. Re-read `src/pages/ua/blog/topics.astro` (title, description), `UI.ua` in `src/data/tags-lib.js` (kicker, cloudTitle, cloudLead, onThisPost, count plurals) and every UA tag/group label in `src/data/tags.js`. All grammatical and idiomatic; «туман у голові» matches the 33 uses in posts. Tag `glucose-variability` now reads «Нестабільний цукор у крові» (the first pass had set «Перепади цукру»; changed since) — correct as is, left alone; posts themselves say «коливання глюкози» if Lena wants the label aligned. Tag `intro` texts belong to page--blog-tag. Keys/URLs untouched.
