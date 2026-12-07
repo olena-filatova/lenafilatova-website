@@ -27,7 +27,7 @@ export default {
     "blocks": [
       {
         "t": "p",
-        "text": "Five decent studies exist on how often people with diabetes itch. A 2022 review that went looking for them [found exactly that number](https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/) after excluding anything with poor methodology, and the prevalence they report runs from 18.4% to 27.5%. That sounds like a settled answer until you look at what each study was actually measuring, because they were not measuring the same thing — and the oldest and most carefully controlled of them found something nobody quotes."
+        "text": "Very few decent studies exist on how often people with diabetes itch. A 2021 review that went looking for them [kept only five original studies](https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/) focused on itch in diabetes after excluding anything with poor methodology, and the prevalence they report runs from 18.4% to 27.5%. That sounds like a settled answer until you look at what each study was actually measuring, because they were not measuring the same thing — and the oldest and most carefully controlled of them found something nobody quotes."
       },
       {
         "t": "h",
@@ -51,15 +51,15 @@ export default {
       },
       {
         "t": "p",
-        "text": "The biggest came out of Japan in 2010 and compared 2,656 outpatients with diabetes against 499 people without. Truncal itch of unknown origin — itching on the trunk with nothing to see — was found in 11.3% of the diabetes group against 2.9% of age-matched controls. Total itch of any kind was 26.3% against 14.6%. The detail that matters is the one in the small print: every other form of itch the researchers asked about showed no difference between the groups at all."
+        "text": "The biggest came out of Japan in 2010 and compared 2,656 outpatients with diabetes against 499 people without. Truncal itch of unknown origin — itching on the trunk with nothing to see — was found in 11.3% of the diabetes group against 2.9% of age-matched controls. Total itch of any kind was 26.3% against 14.6%. The detail that matters is the one in the small print: apart from a small difference in itch from athlete's foot, the other forms of itch the researchers asked about showed no difference between the groups."
       },
       {
         "t": "p",
-        "text": "A Taiwanese study of 385 people in 2013 put generalised itch at 27.5%, and found that people with type 2 diabetes and higher post-meal glucose were more likely to have it — an odds ratio of 1.41, which is a real but modest effect."
+        "text": "A Taiwanese study of 385 people with type 2 diabetes in 2013 put generalised itch at 27.5%, and found that those with higher post-meal glucose were more likely to have it — an odds ratio of 1.41, which is a real but modest effect."
       },
       {
         "t": "p",
-        "text": "So the honest summary is not \"diabetes makes you itch\". It is that two specific patterns — genital itch in women, and itch on the trunk with no rash — come up more often, both of them connected to glucose rather than to the diagnosis. The review names two mechanisms that explain most of it: dry skin, and nerve damage."
+        "text": "So the honest summary is not \"diabetes makes you itch\". It is that two specific patterns — genital itch in women, and itch on the trunk with no rash — come up more often — the first tracking glucose, the second tracking nerve damage rather than glucose. The review names two mechanisms that explain most of it: dry skin, and nerve damage."
       },
       {
         "t": "h",
@@ -103,11 +103,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Very little, which is the short answer. The 2022 review found only a handful of treatment studies and most looked at creams."
+        "text": "Very little, which is the short answer. The 2021 review found only a handful of treatment studies and most looked at creams."
       },
       {
         "t": "p",
-        "text": "The useful one took 40 people with diabetes and had them use an emollient containing 5% urea twice a day for a month — on one arm and one leg, with the other side left alone as their own comparison. Itch scores fell from 2.0 to 0.1 on a 100mm scale, skin hydration improved, flaking fell and water loss through the skin dropped. It is small, it is open-label and there was no placebo cream, so the effect is almost certainly flattered. It is also the best evidence that exists, and it points at something cheap, safe and available in every chemist."
+        "text": "The useful one took 40 people with diabetes and had them use an emollient containing 5% urea twice a day for a month — on one arm and one leg — in a study led from a skincare company's own laboratories. Itch scores fell from 2.0 to 0.1 on a 100mm scale, skin hydration improved, flaking fell and water loss through the skin dropped. It is small, it is open-label and there was no placebo cream, so the effect is almost certainly flattered. It is also the best evidence that exists, and it points at something cheap, safe and available in every chemist."
       },
       {
         "t": "p",
@@ -149,27 +149,27 @@ export default {
         "t": "refs",
         "items": [
           {
-            "claim": "Only five reliable studies exist, and the itch in diabetes is driven by dry skin and nerve damage.",
+            "claim": "Only five original studies on itch in diabetes made the cut, and the itch in diabetes is driven by dry skin and nerve damage.",
             "detail": "A review that searched PubMed and Cochrane for original work on itch in diabetes, excluding studies with comorbidities, poor methodology or confounding treatment. Five original articles survived, with prevalence between 18.4% and 27.5%. It identifies skin dryness and diabetic polyneuropathy as the two mechanisms, notes that no treatment of choice exists, and concludes that chronic itch without a rash is a reason to screen for diabetes.",
-            "cite": "Advances in Dermatology and Allergology · Literature review, 2022",
+            "cite": "Advances in Dermatology and Allergology · Literature review, 2021",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/"
           },
           {
             "claim": "The controlled study: generalised itch no more common, genital itch three times more common.",
             "detail": "Neilly and colleagues, 1986, examined 300 patients with diabetes and 100 controls for generalised and localised itch. Generalised itch occurred in eight patients (2.7%) and was not significantly more common than in the non-diabetic group. Pruritus vulvae was significantly more common in women with diabetes — 18.4% against 5.6% — and was significantly associated with poorer glycaemic control.",
-            "cite": "Case-control study, 1986 · reported in the 2022 review",
+            "cite": "Case-control study, 1986 · reported in the 2021 review",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/"
           },
           {
             "claim": "In the largest comparison, only truncal itch separated the groups.",
-            "detail": "Yamaoka and colleagues studied 2,656 diabetic outpatients against 499 non-diabetic subjects in Japan. Truncal itch of unknown origin was found in 11.3% of the diabetes group against 2.9% of age-matched controls, and total itch in 26.3% against 14.6%. Every other form of itch assessed showed no difference between the two groups.",
-            "cite": "Cross-sectional multicentre study, 2010 · reported in the 2022 review",
+            "detail": "Yamaoka and colleagues studied 2,656 diabetic outpatients against 499 non-diabetic subjects in Japan. Truncal itch of unknown origin was found in 11.3% of the diabetes group against 2.9% of age-matched controls, and total itch in 26.3% against 14.6%. Apart from a small difference in itch caused by athlete's foot, the other forms of itch assessed showed no difference between the two groups.",
+            "cite": "Cross-sectional multicentre study, 2010 · reported in the 2021 review",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/"
           },
           {
             "claim": "Menopausal skin has fewer and shorter ceramides, and HRT users do not show the change.",
             "detail": "Twenty-eight white European women in three groups — seven premenopausal, eleven postmenopausal, ten postmenopausal on HRT — had stratum corneum lipids sampled from photoprotected skin and analysed by mass spectrometry. Postmenopausal samples contained lower levels of ceramides with shorter average chain length, changes absent in the HRT group, and serum oestradiol correlated with both. Oestradiol added to cultured human keratinocytes increased ceramide production.",
-            "cite": "Scientific Reports · Controlled laboratory and clinical study, 2022",
+            "cite": "Scientific Reports · Cross-sectional and laboratory study, 2022",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9755298/"
           },
           {
@@ -210,7 +210,7 @@ export default {
     "faq": [
       {
         "q": "Does diabetes make your whole body itch?",
-        "a": "Less than the warning lists suggest. The one properly controlled study, of 300 people with diabetes and 100 without, found generalised itch in 2.7% and no significant difference from the control group. The larger Japanese comparison did find itch on the trunk with no rash more often — 11.3% against 2.9% — but every other form of itch it asked about was no more common in the diabetes group."
+        "a": "Less than the warning lists suggest. The one properly controlled study, of 300 people with diabetes and 100 without, found generalised itch in 2.7% and no significant difference from the control group. The larger Japanese comparison did find itch on the trunk with no rash more often — 11.3% against 2.9% — but, apart from itch from athlete's foot, the other forms of itch it asked about were no more common in the diabetes group."
       },
       {
         "q": "Which itch is actually linked to diabetes in women?",
@@ -246,7 +246,7 @@ export default {
     "blocks": [
       {
         "t": "p",
-        "text": "Про те, як часто людей із діабетом турбує свербіж, існує п’ять якісних досліджень. Огляд 2022 року, який їх шукав, [знайшов саме стільки](https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/), відкинувши все з поганою методологією; поширеність у них — від 18,4% до 27,5%. Здається, відповідь готова — поки не поглянути, що саме вимірювало кожне з них. Бо вимірювали вони різне — і найстаріше та найретельніше контрольоване з них знайшло те, чого ніхто не цитує."
+        "text": "Про те, як часто людей із діабетом турбує свербіж, якісних досліджень дуже мало. Огляд 2021 року, який їх шукав, [залишив лише п’ять оригінальних досліджень](https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/) саме про свербіж при діабеті, відкинувши все з поганою методологією; поширеність у них — від 18,4% до 27,5%. Здається, відповідь готова — поки не поглянути, що саме вимірювало кожне з них. Бо вимірювали вони різне — і найстаріше та найретельніше контрольоване з них знайшло те, чого ніхто не цитує."
       },
       {
         "t": "h",
@@ -270,15 +270,15 @@ export default {
       },
       {
         "t": "p",
-        "text": "Найбільше з них провели в Японії 2010 року; воно порівняло 2656 амбулаторних пацієнтів із діабетом із 499 людьми без нього. Свербіж тулуба нез’ясованого походження — коли свербить, а дивитися немає на що — виявили в 11,3% групи з діабетом проти 2,9% у контрольній групі того самого віку. Свербіж будь-якого типу загалом — 26,3% проти 14,6%. Але важлива деталь у дрібному шрифті: за всіма іншими формами свербежу, про які питали дослідники, різниці між групами не було взагалі."
+        "text": "Найбільше з них провели в Японії 2010 року; воно порівняло 2656 амбулаторних пацієнтів із діабетом із 499 людьми без нього. Свербіж тулуба нез’ясованого походження — коли свербить, а дивитися немає на що — виявили в 11,3% групи з діабетом проти 2,9% у контрольній групі того самого віку. Свербіж будь-якого типу загалом — 26,3% проти 14,6%. Але важлива деталь у дрібному шрифті: окрім невеликої різниці у свербежі через грибок стопи, за іншими формами свербежу, про які питали дослідники, різниці між групами не було."
       },
       {
         "t": "p",
-        "text": "Тайванське дослідження 2013 року за участю 385 осіб виявило генералізований свербіж у 27,5% і показало, що люди з діабетом 2 типу й вищою глюкозою після їжі мали його частіше — відношення шансів 1,41, тобто ефект реальний, але помірний."
+        "text": "Тайванське дослідження 2013 року за участю 385 людей із діабетом 2 типу виявило генералізований свербіж у 27,5% і показало, що ті, у кого глюкоза після їжі була вищою, мали його частіше — відношення шансів 1,41, тобто ефект реальний, але помірний."
       },
       {
         "t": "p",
-        "text": "Тож чесний підсумок — не «діабет спричиняє свербіж», а те, що частіше трапляються дві конкретні картини: свербіж статевих органів у жінок і свербіж тулуба без висипу, і обидві пов’язані з глюкозою, а не з самим діагнозом. Огляд називає два механізми, які пояснюють більшість випадків: сухість шкіри та ураження нервів."
+        "text": "Тож чесний підсумок — не «діабет спричиняє свербіж», а те, що частіше трапляються дві конкретні картини: свербіж статевих органів у жінок і свербіж тулуба без висипу, — перша пов’язана з глюкозою, друга з ураженням нервів, а не з глюкозою. Огляд називає два механізми, які пояснюють більшість випадків: сухість шкіри та ураження нервів."
       },
       {
         "t": "h",
@@ -322,11 +322,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Дуже мало — це коротка відповідь. Огляд 2022 року знайшов лише кілька досліджень лікування, і більшість стосувалася кремів."
+        "text": "Дуже мало — це коротка відповідь. Огляд 2021 року знайшов лише кілька досліджень лікування, і більшість стосувалася кремів."
       },
       {
         "t": "p",
-        "text": "Найкорисніше з них охопило 40 людей із діабетом, які місяць двічі на день наносили емолієнт із 5% сечовини — на одну руку й одну ногу, а протилежний бік без крему слугував для порівняння. Оцінка свербежу впала з 2,0 до 0,1 за стомілиметровою шкалою, зволоженість шкіри зросла, лущення зменшилося, втрата води через шкіру знизилася. Воно мале, відкрите, без плацебо-крему, тож розмір ефекту майже напевно перебільшений. І воно ж — найкращі докази, що існують, і вказують вони на щось дешеве, безпечне й доступне в будь-якій аптеці."
+        "text": "Найкорисніше з них охопило 40 людей із діабетом, які місяць двічі на день наносили емолієнт із 5% сечовини — на одну руку й одну ногу; дослідження вела лабораторія косметичної компанії. Оцінка свербежу впала з 2,0 до 0,1 за стомілиметровою шкалою, зволоженість шкіри зросла, лущення зменшилося, втрата води через шкіру знизилася. Воно мале, відкрите, без плацебо-крему, тож розмір ефекту майже напевно перебільшений. І воно ж — найкращі докази, що існують, і вказують вони на щось дешеве, безпечне й доступне в будь-якій аптеці."
       },
       {
         "t": "p",
@@ -368,27 +368,27 @@ export default {
         "t": "refs",
         "items": [
           {
-            "claim": "Надійних досліджень лише п’ять, і свербіж при діабеті зумовлений сухою шкірою та ураженням нервів.",
+            "claim": "Відбір пройшли лише п’ять оригінальних досліджень про свербіж при діабеті, і свербіж при діабеті зумовлений сухою шкірою та ураженням нервів.",
             "detail": "Огляд, який шукав у PubMed і Cochrane оригінальні роботи про свербіж при діабеті, виключивши дослідження з супутніми хворобами, поганою методологією чи лікуванням, що впливає на шкіру. Лишилося п’ять оригінальних статей із поширеністю від 18,4% до 27,5%. Автори називають сухість шкіри та діабетичну полінейропатію двома механізмами, зазначають, що лікування вибору не існує, і роблять висновок: хронічний свербіж без висипу — привід обстежитися на діабет.",
-            "cite": "Advances in Dermatology and Allergology · Огляд літератури, 2022",
+            "cite": "Advances in Dermatology and Allergology · Огляд літератури, 2021",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/"
           },
           {
             "claim": "Контрольоване дослідження: генералізований свербіж не частіший, свербіж вульви — утричі частіший.",
             "detail": "Neilly зі співавторами у 1986 році обстежили 300 пацієнтів із діабетом і 100 контрольних на генералізований і локалізований свербіж. Генералізований свербіж був у вісьмох пацієнтів (2,7%) і не був значущо частішим, ніж у групі без діабету. Pruritus vulvae був значущо частішим у жінок із діабетом — 18,4% проти 5,6% — і значущо пов’язаним із гіршим глікемічним контролем.",
-            "cite": "Дослідження «випадок-контроль», 1986 · наведено в огляді 2022 року",
+            "cite": "Дослідження «випадок-контроль», 1986 · наведено в огляді 2021 року",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/"
           },
           {
             "claim": "У найбільшому порівнянні групи розділив лише свербіж тулуба.",
-            "detail": "Yamaoka зі співавторами дослідили 2656 амбулаторних пацієнтів із діабетом проти 499 осіб без діабету в Японії. Свербіж тулуба нез’ясованого походження виявили в 11,3% групи з діабетом проти 2,9% контролю того самого віку, а свербіж загалом — у 26,3% проти 14,6%. За всіма іншими формами свербежу різниці між групами не було.",
-            "cite": "Багатоцентрове перехресне дослідження, 2010 · наведено в огляді 2022 року",
+            "detail": "Yamaoka зі співавторами дослідили 2656 амбулаторних пацієнтів із діабетом проти 499 осіб без діабету в Японії. Свербіж тулуба нез’ясованого походження виявили в 11,3% групи з діабетом проти 2,9% контролю того самого віку, а свербіж загалом — у 26,3% проти 14,6%. Окрім невеликої різниці у свербежі через грибок стопи, за іншими формами свербежу різниці між групами не було.",
+            "cite": "Багатоцентрове перехресне дослідження, 2010 · наведено в огляді 2021 року",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9880781/"
           },
           {
             "claim": "У шкірі після менопаузи менше церамідів, і вони коротші; у жінок на ЗГТ цієї зміни немає.",
             "detail": "Двадцять вісім білих європейок у трьох групах — сім до менопаузи, одинадцять після, десять після менопаузи на ЗГТ — здали зразки ліпідів рогового шару зі шкіри, захищеної від сонця, для мас-спектрометрії. У зразках після менопаузи було менше церамідів із коротшим середнім ланцюгом, і цих змін не було в групі на ЗГТ; рівень естрадіолу в сироватці корелював з обома показниками. Естрадіол, доданий до культивованих кератиноцитів людини, підвищував вироблення церамідів.",
-            "cite": "Scientific Reports · Контрольоване лабораторне й клінічне дослідження, 2022",
+            "cite": "Scientific Reports · Поперечне й лабораторне дослідження, 2022",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9755298/"
           },
           {
@@ -429,7 +429,7 @@ export default {
     "faq": [
       {
         "q": "Чи справді при діабеті свербить усе тіло?",
-        "a": "Менше, ніж обіцяють переліки ознак. Єдине належно контрольоване дослідження — 300 людей із діабетом і 100 без нього — виявило генералізований свербіж у 2,7% і без значущої різниці з контрольною групою. Більше японське порівняння таки знайшло частіший свербіж тулуба без висипу — 11,3% проти 2,9% — але за всіма іншими формами свербежу різниці не було."
+        "a": "Менше, ніж обіцяють переліки ознак. Єдине належно контрольоване дослідження — 300 людей із діабетом і 100 без нього — виявило генералізований свербіж у 2,7% і без значущої різниці з контрольною групою. Більше японське порівняння таки знайшло частіший свербіж тулуба без висипу — 11,3% проти 2,9% — але, окрім свербежу через грибок стопи, за іншими формами свербежу різниці не було."
       },
       {
         "q": "Який саме свербіж пов’язаний із діабетом у жінок?",

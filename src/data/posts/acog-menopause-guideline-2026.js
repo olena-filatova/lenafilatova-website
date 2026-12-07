@@ -34,7 +34,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Which is why \"first-line\" is worth pausing on. The phrase does not appear in ACOG's own account of the guideline, or in the osteopathic college's summary of it. It has come from the comparison being drawn with the American College of Physicians, a different body, which does use a tiered scheme — antidepressants as second-line, the newer drugs third. Against that, ACOG's flat \"strongly recommended\" for several options at once genuinely does read as putting hormones first. It is still a journalist's framing of what the guideline does, not a sentence in it."
+        "text": "Which is why \"first-line\" is worth pausing on. The phrase does not appear in ACOG's own account of the guideline, or in the osteopathic college's summary of it. It seems to have come from the comparison being drawn with the American College of Physicians, a different body, which does use a tiered scheme — SNRI antidepressants as second-line; SSRIs, gabapentin and the newer drugs third. Against that, ACOG's flat \"strongly recommended\" for several options at once genuinely does read as putting hormones first. It is still a journalist's framing of what the guideline does, not a sentence in it."
       },
       {
         "t": "p",
@@ -87,7 +87,7 @@ export default {
           },
           {
             "claim": "In the UK, hormone therapy is already the primary option for vasomotor symptoms, and the non-hormonal pill is explicitly second.",
-            "detail": "NICE guideline NG23, Menopause: identification and management, makes hormone replacement therapy the primary treatment option for vasomotor symptoms and offers menopause-specific cognitive behavioural therapy alongside it or where HRT is unsuitable; it was last reviewed in April 2026, when the change made concerned unscheduled bleeding on systemic HRT rather than treatment choice. NICE technology appraisal TA1143 (31 March 2026) recommends fezolinetant for moderate to severe vasomotor symptoms only when hormone replacement therapy is unsuitable. The ordering is therefore different from the American guideline's, from the same trial evidence.",
+            "detail": "NICE guideline NG23, Menopause: identification and management, makes hormone replacement therapy the primary treatment option for vasomotor symptoms and offers menopause-specific cognitive behavioural therapy alongside it or where HRT is unsuitable; it was last updated in April 2026, when the change made concerned unscheduled bleeding on systemic HRT rather than treatment choice. NICE technology appraisal TA1143 (31 March 2026) recommends fezolinetant for moderate to severe vasomotor symptoms only when hormone replacement therapy is unsuitable. The ordering is therefore different from the American guideline's, from the same trial evidence.",
             "cite": "NICE · NG23 and TA1143",
             "url": "https://www.nice.org.uk/guidance/ng23"
           }
@@ -145,7 +145,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Тому на словах «перша лінія» варто зупинитися. Їх немає ні у власному викладі ACOG, ні в зведенні остеопатичної колегії. Вони з’явилися з порівняння з Американською колегією лікарів — іншою організацією, яка справді використовує ступінчасту схему: антидепресанти як другу лінію, новіші препарати як третю. На цьому тлі однакове «наполегливо рекомендовано» одразу для кількох варіантів у ACOG справді виглядає так, ніби гормони поставили на перше місце. Але це все одно журналістське тлумачення документа, а не цитата з нього."
+        "text": "Тому на словах «перша лінія» варто зупинитися. Їх немає ні у власному викладі ACOG, ні в зведенні остеопатичної колегії. Схоже, вони з’явилися з порівняння з Американською колегією лікарів — іншою організацією, яка справді використовує ступінчасту схему: антидепресанти класу СІЗЗСН як другу лінію, а СІЗЗС, габапентин і новіші препарати як третю. На цьому тлі однакове «наполегливо рекомендовано» одразу для кількох варіантів у ACOG справді виглядає так, ніби гормони поставили на перше місце. Але це все одно журналістське тлумачення документа, а не цитата з нього."
       },
       {
         "t": "p",
@@ -198,7 +198,7 @@ export default {
           },
           {
             "claim": "У Великій Британії гормональна терапія вже є основним варіантом при вазомоторних симптомах, а негормональна таблетка прямо названа другою.",
-            "detail": "Рекомендації NICE NG23, «Menopause: identification and management», роблять гормональну замісну терапію основним варіантом лікування вазомоторних симптомів і пропонують специфічну для менопаузи когнітивно-поведінкову терапію поряд із нею або коли ГЗТ не підходить; останній перегляд — квітень 2026 року, і зміна тоді стосувалася незапланованих кровотеч на системній ГЗТ, а не вибору лікування. Оцінка технології NICE TA1143 (31 березня 2026) рекомендує фезолінетант при помірних і важких вазомоторних симптомах лише тоді, коли гормональна замісна терапія не підходить. Отже, порядок відрізняється від американського — за тих самих даних досліджень.",
+            "detail": "Рекомендації NICE NG23, «Menopause: identification and management», роблять гормональну замісну терапію основним варіантом лікування вазомоторних симптомів і пропонують специфічну для менопаузи когнітивно-поведінкову терапію поряд із нею або коли ГЗТ не підходить; останнє оновлення — квітень 2026 року, і зміна тоді стосувалася незапланованих кровотеч на системній ГЗТ, а не вибору лікування. Оцінка технології NICE TA1143 (31 березня 2026) рекомендує фезолінетант при помірних і важких вазомоторних симптомах лише тоді, коли гормональна замісна терапія не підходить. Отже, порядок відрізняється від американського — за тих самих даних досліджень.",
             "cite": "NICE · NG23 і TA1143",
             "url": "https://www.nice.org.uk/guidance/ng23"
           }
