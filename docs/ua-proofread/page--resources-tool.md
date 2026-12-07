@@ -1,5 +1,5 @@
 # page--resources-tool
 
-- Last checked: 2026-10-26
-- PR: (this PR)
-- Notes: First proofread. `src/pages/ua/resources/[tool].astro` (3 calculator pages) renders from `CALCULATORS[].ua` + `CALC_UI.ua` in `src/data/calculators.js` via `CalculatorBody.astro` (subject band and «Без реєстрації» badge come from `site.js`, covered by page--resources). 13 fixes: restored EN hedging «імовірно, вплине» (×3, UA stated the effect as fact); «Створено для діабету 1 типу» → «для людей із цукровим діабетом 1 типу» (×3, site term); dangling «силові» → «силові тренування»; calque «команда з догляду за діабетом» → «фахівці, які ведуть ваш діабет» (×3); straight apostrophe in «здоров'я» → ’ and «питаннями» → «запитаннями» (×2); pump seoDesc was missing "or starting a pump" and "no sign-up"; food seoTitle missing "blood sugar impact". Numbers, URLs, `en` untouched.
+- Last checked: 2026-12-07 (second pass; previous 2026-10-26)
+- PR: PRLINK
+- Notes: `CALCULATORS[].ua` + `CALC_UI.ua` in `src/data/calculators.js` (rendered by `src/pages/ua/resources/[tool].astro` via `CalculatorBody.astro`, which has no UA strings of its own). 5 fixes: non-standard «має лише загальноінформаційний характер» → «призначений лише для загального ознайомлення» (×2); exercise calculator title and seoTitle «на цукор» → «на цукор у крові» (EN "blood sugar", matches the food calculator); pump disclaimer «без свого лікаря» → «без участі свого лікаря». Kept «фактор корекції» — it is the term used across the site's posts. Pump seoDesc is still ~215 chars (EN 157); not trimmed, as cutting would drop "or starting a pump", restored in the first pass.
