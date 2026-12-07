@@ -1,6 +1,7 @@
 export default {
   "slug": "menopause-diet-patterns-weight-gain",
   "date": "2026-11-30",
+  "featured": true,
   "image": "/images/menopause-diet-patterns-weight-gain.jpg",
   "cats": [
     "nutrition",
