@@ -1,5 +1,5 @@
 # recipe--pear-courgette-salad
 
-- Last checked: 2026-10-24
+- Last checked: 2026-12-05
 - PR: (this PR)
-- Notes: First proofread. 13 fixes: title/seoTitle reworded to the natural «Салат із кабачка й груші з кунжутною заправкою»; restored «мало вуглеводів» (EN "low-carb") missing from metaDesc; step-photo alts aligned with EN and the ingredient list (овочечистка, not «ніж», for the julienne peeler; білокачанна капуста; коричневий, not «коричнюватий»); method steps rewritten into full imperative sentences (натріть, not «потріть»; бальзамічний оцет as in the ingredients); note's «“спагеті”-соломку» calque rephrased. No numbers, GI or nutrition changed.
+- Notes: Second pass (first was 2026-10-24). 3 fixes in `method`: step 1 «почистіть» → «обчистіть» (peel), and the stacked instrumentals «наріжте … соломкою овочечисткою» untangled to «Овочечисткою із зубчиками настругайте кабачок тонкою соломкою» (EN "shave"); step 4 «наріжте тонко» → «наріжте тонкими скибочками» (EN "slice thinly"). Title, alts, why, note, metaDesc checked — no issues. No numbers, GI or nutrition changed.
