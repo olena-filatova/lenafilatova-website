@@ -1,5 +1,5 @@
 # UA proofread: post--coffee-blood-sugar-type-1-diabetes
 
 - Last checked: 2026-12-07 (second cycle; previously 2026-10-27)
-- PR: (this PR)
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/682
 - Notes: 22 fixes. 14 calques/clumsy phrasing: impersonal «Інсуліну на неї не ставили» (subject restored, avoids «ставити» repeated with «ставлять запитання»); «на плацебо / на кофеїні» → «на тлі плацебо / кофеїну» (×3); EFSA genitive chain; «пробудженням…, про яке ви не просили» → «непроханим пробудженням»; «чи коштує мені сну»; NHS-source sentence; «Якщо у вашій каві щось є»; heading «Скільки — це в межах розумного»; others. 4 grammar/agreement («інсуліну — на 19% більше» → «більшою»; «до… не лише для» → «до… не лише до»; «помітиш» → «помітите» to match the «ви» register). 4 clarity/EN fidelity («денним тренуванням» → «у другій половині дня» for "afternoon"; ambiguous «діабеті 1 типу з безперервним моніторингом»; tautological evidence claim; «підштовхує адреналін» → «стимулює викид адреналіну» as in the body). Numbers, URLs, slugs, `en` untouched.
