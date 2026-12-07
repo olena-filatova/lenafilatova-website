@@ -1,0 +1,236 @@
+export default {
+  "slug": "muscle-glucose-uptake-without-insulin",
+  "date": "2026-12-06",
+  "image": "/images/muscle-glucose-uptake-without-insulin.jpg",
+  "cats": [
+    "diabetes"
+  ],
+  "en": {
+    "cat": "Diabetes",
+    "imageAlt": "A pair of trainers on a flight of grey concrete steps, photographed from behind and above as the wearer climbs.",
+    "title": "Muscle taking up glucose without insulin isn't the new part — skipping GLUT4 is",
+    "seoTitle": "Muscle Glucose Uptake Without Insulin: What mSGLT Found",
+    "metaDesc": "A University of Cincinnati team found a glucose uptake route in muscle that needs neither insulin nor GLUT4. What mSGLT is, and what it does not change yet.",
+    "excerpt": "The headline says scientists discovered muscle can absorb glucose without insulin. That has been textbook for decades. What they found bypasses GLUT4 as well.",
+    "meta": "6 December 2026 · 4 min read",
+    "lead": "A finding out of Cincinnati is going round as proof that muscle can take in glucose without insulin. Muscle has been known to do that for decades, and two articles on this site already explain how. The actual discovery is narrower than the headline, further from a drug, and more interesting than either.",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Researchers at the University of Cincinnati's College of Medicine, working with a laboratory at the Icahn School of Medicine at Mount Sinai, report a glucose uptake pathway in skeletal muscle that operates independently of insulin and also independently of GLUT4 — the transporter that does the insulin-driven work. They call the pathway mSGLT. It was published in Communications Biology, a Nature Portfolio journal, and announced by the university on 19 November 2026."
+      },
+      {
+        "t": "p",
+        "text": "Here is the part the coverage flattens. Muscle absorbing glucose without insulin is not news: it is why a walk after dinner lowers your reading, and it is the reason [lifting weights can send your blood sugar up and then leave it lower for a day and a half afterwards](/blog/does-weight-training-raise-blood-sugar/). Contracting muscle pulls glucose in by moving GLUT4 transporters to the cell surface in response to the contraction itself, no insulin required. That mechanism has been in physiology textbooks for over thirty years."
+      },
+      {
+        "t": "p",
+        "text": "What the Cincinnati team set out to measure was glucose going into muscle when both insulin and GLUT4 were taken out of the picture. They used isolated muscle from animal models, electrically stimulated it to contract, and fed it a glucose derivative that SGLT-type transporters will carry but GLUT4 will not. Glucose still went in. The uptake was not regulated by insulin, depended on the activity of a sodium pump subunit called Na,K-ATPase-α2, and sat in the t-tubules — the folds that run deep into a muscle fibre. Antibodies against the kidney's SGLT2 transporter recognised something there, which is where the name came from."
+      },
+      {
+        "t": "p",
+        "text": "Scale is the reason anyone cares. Skeletal muscle is roughly 40% of body mass and the body's largest store for glucose. After a meal, insulin drives muscle to take up and store as much as 90% of the glucose you have eaten, through GLUT4. During exercise, when insulin falls, working muscle can pull glucose in at rates the university puts at up to a hundred times the post-meal rate. A third route into that much tissue, one that does not wait for insulin, is worth chasing — which is the argument the study's first author makes when she says a therapy aimed at muscle glucose uptake could be as impactful as the SGLT2 inhibitors that lower blood sugar by making the kidneys pass it out in urine."
+      },
+      {
+        "t": "h",
+        "text": "How early this is"
+      },
+      {
+        "t": "p",
+        "text": "Early enough that the central object does not have a name yet. mSGLT is a set of properties, not an identified protein: the team has characterised what the pathway does and where it sits, and says studies are now under way to find the gene and the protein behind it. You cannot design a drug against an activity. Everything downstream of that — does targeting it improve blood sugar, in a living animal, then in a person — has not been attempted."
+      },
+      {
+        "t": "p",
+        "text": "The work is also in isolated muscle from animals, and the university's announcement does not say whether the animals were male, female or both. There is no human tissue in it, no clinical trial, and nothing about women specifically — worth saying plainly, because a result in stimulated mouse muscle tells you about a mechanism, not about a 48-year-old's HbA1c. Some coverage has reached for the idea of freeing people from insulin. No researcher quoted says that, and nothing in this work bears on type 1 diabetes, where the problem is that the insulin-producing cells are gone."
+      },
+      {
+        "t": "p",
+        "text": "So the honest reading: a credible, NIH-funded piece of basic physiology that found a third door into muscle and has not yet found the hinge. It changes nothing you will do this week. The insulin-independent route you can already use is the one your own legs provide — [ten minutes of walking after a meal measurably flattens the peak](/blog/walking-after-meals-blood-sugar/) — and that route works whether or not this new one turns out to matter."
+      },
+      {
+        "t": "h",
+        "text": "What the research says"
+      },
+      {
+        "t": "refs",
+        "items": [
+          {
+            "claim": "The pathway is independent of both insulin and GLUT4, and its protein has not been identified.",
+            "detail": "The University of Cincinnati describes mSGLT as a 'newly identified pathway' rather than a known transporter. Reported properties: uptake is not regulated by insulin, requires Na,K-ATPase-α2 activity, transports a glucose derivative handled by SGLTs but not by GLUT4, shares antigenicity with kidney SGLT2, and localises to muscle t-tubules. The release states that researchers 'will now work to identify the specific protein responsible', and quotes the senior author saying studies are under way to identify the gene and protein at the molecular level.",
+            "cite": "University of Cincinnati · News release, 19 November 2026",
+            "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
+          },
+          {
+            "claim": "The experiments used isolated muscle from animal models with electrically stimulated contractions. No human work is reported.",
+            "detail": "The team measured uptake in isolated muscles from animal models, using electrical stimulation to mimic working muscle and glucose derivatives carried by SGLT-type transporters but not GLUT4. A new measurement technique using inductively coupled plasma mass spectrometry was developed with the Mount Sinai laboratory. The species is not named in the release; secondary coverage describes mouse models. No human tissue, cells, participants or trial are mentioned, and the sex of the animals is not reported. Funding came from the National Institutes of Health, the UC College of Medicine and private philanthropy.",
+            "cite": "University of Cincinnati · News release, 19 November 2026",
+            "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
+          },
+          {
+            "claim": "The muscle figures: about 40% of body mass, up to 90% of ingested glucose after a meal, up to 100 times that rate during contraction.",
+            "detail": "The university states that skeletal muscle makes up about 40% of body mass and is the body's largest glucose depot; that after a meal rising insulin stimulates muscle to absorb and store up to 90% of ingested glucose via GLUT4; and that during exercise or stress, when insulin levels drop, working muscle can absorb glucose at rates up to 100 times higher than after a meal. Note that one secondary report renders the first figure as 40% of muscle tissue, which is not what the university says.",
+            "cite": "University of Cincinnati · News release, 19 November 2026",
+            "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
+          },
+          {
+            "claim": "Contraction-driven, insulin-independent glucose uptake was already well established — through GLUT4.",
+            "detail": "A review in the American Journal of Physiology — Endocrinology and Metabolism describes insulin-independent glucose uptake during exercise itself, reversing within roughly 2–3 hours, alongside enhanced insulin sensitivity detectable 1–4 hours after exercise and persisting up to 24–48 hours, sustained by greater GLUT4 translocation. The Cincinnati work is deliberately measuring uptake that is independent of GLUT4 as well, so it is a separate route rather than the mechanism behind the familiar exercise effect. Neither the university nor the secondary coverage claims mSGLT explains exercise-driven uptake.",
+            "cite": "American Journal of Physiology — Endocrinology and Metabolism · Review",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4816200/"
+          },
+          {
+            "claim": "The paper itself is behind a login.",
+            "detail": "The study is published in Communications Biology and linked from the university's release. The article page requires a Nature sign-in or institutional access, so the figures above are taken from the university's own announcement rather than from the paper's results. The release does not give the paper's title, volume or publication date.",
+            "cite": "Communications Biology · Nature Portfolio",
+            "url": "https://www.nature.com/articles/s42003-026-10848-y"
+          }
+        ]
+      },
+      {
+        "t": "links",
+        "title": "Related reading",
+        "items": [
+          {
+            "name": "The 10-minute walk after eating: how much it actually lowers your blood sugar",
+            "url": "/blog/walking-after-meals-blood-sugar/",
+            "desc": "The insulin-independent route you can use today, and the numbers behind it."
+          },
+          {
+            "name": "Why lifting weights sends your blood sugar up — and why that's not a failure",
+            "url": "/blog/does-weight-training-raise-blood-sugar/",
+            "desc": "What contraction does to glucose during a session, and for a day and a half afterwards."
+          },
+          {
+            "name": "Type 2 diabetes treatment has been rewritten — and this time it says something specific about women",
+            "url": "/blog/ada-easd-2026-type-2-diabetes-consensus/",
+            "desc": "Where the drugs that already exist, SGLT2 inhibitors included, sit in current guidance."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does this mean people with diabetes could stop taking insulin?",
+        "a": "No, and nobody involved in the study has suggested it. The work is in isolated animal muscle, the protein behind the pathway has not yet been identified, and no treatment has been tested in an animal let alone a person. It is also not relevant to type 1 diabetes, where the issue is that the cells that make insulin have been destroyed — a second way for muscle to take in glucose does not replace the insulin your liver, brain and fat tissue still need. If a drug ever comes out of this, it would most likely sit alongside existing treatment for type 2 diabetes and insulin resistance, in the way SGLT2 inhibitors do now."
+      },
+      {
+        "q": "If muscle can already take up glucose without insulin when I exercise, what is actually new here?",
+        "a": "The new part is the route, not the fact. The familiar exercise effect works through GLUT4 transporters moving to the muscle cell surface in response to contraction — no insulin needed, but still GLUT4. This study measured glucose going into muscle when GLUT4 was ruled out too, using a sugar that GLUT4 cannot carry, and found uptake anyway. That points to a third, separate route with properties resembling the SGLT transporters in the kidney. Whether it contributes much to real-world glucose control in a living body is exactly what has not been established."
+      }
+    ]
+  },
+  "ua": {
+    "cat": "Діабет",
+    "imageAlt": "Кросівки на сходовому марші з сірого бетону, зняті позаду й трохи згори, коли людина піднімається.",
+    "title": "Те, що м'яз поглинає глюкозу без інсуліну, — не новина. Новина в тому, що він обходить і GLUT4",
+    "seoTitle": "Поглинання глюкози м'язом без інсуліну: що знайшли",
+    "metaDesc": "Команда з Цинциннаті знайшла в м'язі шлях поглинання глюкози, якому не потрібні ні інсулін, ні GLUT4. Що таке mSGLT — і чого це поки не змінює.",
+    "excerpt": "Заголовки кажуть, що науковці відкрили поглинання глюкози м'язом без інсуліну. Це в підручниках десятиліттями. Насправді знайдене обходить ще й GLUT4.",
+    "meta": "6 грудня 2026 · 4 хв читання",
+    "lead": "Результат з Цинциннаті розходиться як доказ того, що м'яз може приймати глюкозу без інсуліну. Про це відомо десятиліттями, і дві статті на цьому сайті вже пояснюють, як саме це працює. Справжнє відкриття вужче за заголовок, далі від ліків — і цікавіше за обидва.",
+    "blocks": [
+      {
+        "t": "p",
+        "text": "Дослідники з Медичного коледжу Університету Цинциннаті разом із лабораторією Медичної школи Айкана при Mount Sinai описали в скелетному м'язі шлях поглинання глюкози, який працює незалежно від інсуліну — і незалежно від GLUT4, транспортера, що виконує інсулінозалежну роботу. Вони назвали цей шлях mSGLT. Роботу опубліковано в Communications Biology, журналі Nature Portfolio, а університет оголосив про неї 19 листопада 2026 року."
+      },
+      {
+        "t": "p",
+        "text": "Ось те, що в переказах стирається. Поглинання глюкози м'язом без інсуліну — не новина: саме тому прогулянка після вечері знижує показник, і саме тому [силове тренування спершу підіймає цукор, а потім на добу з гаком залишає його нижчим](/ua/blog/does-weight-training-raise-blood-sugar/). М'яз, що скорочується, забирає глюкозу, виводячи транспортери GLUT4 на поверхню клітини у відповідь на саме скорочення, без жодного інсуліну. Цей механізм у підручниках фізіології вже понад тридцять років."
+      },
+      {
+        "t": "p",
+        "text": "Команда з Цинциннаті взялася виміряти глюкозу, що входить у м'яз, коли з рівняння прибрано і інсулін, і GLUT4. Вони брали ізольований м'яз тварин, електрично стимулювали його до скорочення й давали похідну глюкози, яку транспортери типу SGLT переносять, а GLUT4 — ні. Глюкоза все одно входила. Це поглинання не регулювалося інсуліном, залежало від активності субодиниці натрієвого насоса Na,K-ATPази-α2 і містилося в T-трубочках — складках, що заходять глибоко в м'язове волокно. Антитіла проти ниркового транспортера SGLT2 щось там розпізнали — звідси й назва."
+      },
+      {
+        "t": "p",
+        "text": "Причина, чому це взагалі цікаво, — масштаб. Скелетний м'яз — це приблизно 40% маси тіла і найбільше в організмі депо глюкози. Після їжі інсулін змушує м'яз прийняти й запасти до 90% з'їденої глюкози через GLUT4. Під час вправ, коли інсулін падає, працюючий м'яз здатен втягувати глюкозу зі швидкістю, яку університет оцінює до ста разів вищою за післяобідню. Третій маршрут у таку кількість тканини — маршрут, який не чекає на інсулін, — варто шукати. Саме цей аргумент наводить перша авторка роботи, кажучи, що терапія, спрямована на поглинання глюкози м'язом, може мати такий самий вплив, як інгібітори SGLT2, що знижують цукор, змушуючи нирки виводити його з сечею."
+      },
+      {
+        "t": "h",
+        "text": "Наскільки це рання стадія"
+      },
+      {
+        "t": "p",
+        "text": "Настільки рання, що в головного об'єкта ще немає назви. mSGLT — це набір властивостей, а не визначений білок: команда описала, що шлях робить і де розташований, і повідомляє, що вже ведуться дослідження, аби знайти ген і білок за ним. Проти активності ліки не розробляють. Усе, що далі, — чи поліпшує вплив на цей шлях рівень цукру, спершу в живій тварині, потім у людини, — ще навіть не пробували."
+      },
+      {
+        "t": "p",
+        "text": "Робота також виконана на ізольованому м'язі тварин, і в оголошенні університету не сказано, були то самці, самиці чи і ті, й ті. Людської тканини в ній немає, клінічного дослідження немає, і про жінок окремо не йдеться — це варто сказати прямо, бо результат у стимульованому м'язі мишей розповідає про механізм, а не про HbA1c 48-річної жінки. У частині публікацій звучить думка про звільнення людей від інсуліну. Жоден із процитованих дослідників цього не каже, і до діабету 1 типу ця робота не має стосунку: там проблема в тому, що клітин, які виробляють інсулін, уже немає."
+      },
+      {
+        "t": "p",
+        "text": "Отже, чесне прочитання: достовірна фундаментальна фізіологія, фінансована NIH, яка знайшла в м'язі треті двері й поки не знайшла до них завіс. Цього тижня це не змінює нічого з того, що ви робите. Інсулінонезалежний шлях, яким ви можете скористатися вже, дають ваші власні ноги — [десять хвилин ходьби після їжі помірно, але вимірювано згладжують пік](/ua/blog/walking-after-meals-blood-sugar/) — і цей шлях працює незалежно від того, чи виявиться важливим новий."
+      },
+      {
+        "t": "h",
+        "text": "Що кажуть дослідження"
+      },
+      {
+        "t": "refs",
+        "items": [
+          {
+            "claim": "Шлях не залежить ні від інсуліну, ні від GLUT4, а його білок досі не визначено.",
+            "detail": "Університет Цинциннаті описує mSGLT саме як «новоописаний шлях», а не як відомий транспортер. Заявлені властивості: поглинання не регулюється інсуліном, потребує активності Na,K-ATPази-α2, переносить похідну глюкози, яку обслуговують SGLT, але не GLUT4, має спільну антигенність із нирковим SGLT2 і локалізується в T-трубочках м'яза. У релізі зазначено, що дослідники «тепер працюватимуть над визначенням конкретного білка», і наведено слова старшої авторки про те, що дослідження з пошуку гена й білка на молекулярному рівні вже тривають.",
+            "cite": "Університет Цинциннаті · Пресреліз, 19 листопада 2026",
+            "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
+          },
+          {
+            "claim": "Експерименти проводили на ізольованому м'язі тварин з електрично стимульованими скороченнями. Робіт на людях не описано.",
+            "detail": "Команда вимірювала поглинання в ізольованих м'язах тварин, застосовуючи електричну стимуляцію, щоб відтворити працюючий м'яз, і похідні глюкози, які переносять транспортери типу SGLT, але не GLUT4. Нову методику вимірювання на основі мас-спектрометрії з індуктивно-зв'язаною плазмою розробили разом із лабораторією Mount Sinai. Вид тварин у релізі не названо; у вторинних публікаціях ідеться про мишей. Людської тканини, клітин, учасників чи клінічного дослідження не згадано, стать тварин не повідомлено. Фінансування: Національні інститути здоров'я США, Медичний коледж UC і приватна філантропія.",
+            "cite": "Університет Цинциннаті · Пресреліз, 19 листопада 2026",
+            "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
+          },
+          {
+            "claim": "Цифри про м'яз: близько 40% маси тіла, до 90% з'їденої глюкози після їжі, до 100 разів вища швидкість при скороченні.",
+            "detail": "Університет зазначає, що скелетний м'яз становить близько 40% маси тіла і є найбільшим депо глюкози в організмі; що після їжі зростання інсуліну змушує м'яз прийняти й запасти до 90% з'їденої глюкози через GLUT4; і що під час вправ або стресу, коли рівень інсуліну падає, працюючий м'яз здатен поглинати глюкозу зі швидкістю до 100 разів вищою, ніж після їжі. Варто зауважити, що в одній із вторинних публікацій перша цифра подана як 40% м'язової тканини — університет цього не писав.",
+            "cite": "Університет Цинциннаті · Пресреліз, 19 листопада 2026",
+            "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
+          },
+          {
+            "claim": "Інсулінонезалежне поглинання глюкози при скороченні було добре відоме й раніше — через GLUT4.",
+            "detail": "Огляд в American Journal of Physiology — Endocrinology and Metabolism описує інсулінонезалежне поглинання глюкози під час самих вправ, яке минає приблизно за 2–3 години, а також посилену чутливість до інсуліну, що виявляється через 1–4 години після вправ і зберігається до 24–48 годин завдяки активнішій транслокації GLUT4. Робота з Цинциннаті свідомо міряє поглинання, незалежне ще й від GLUT4, тобто це окремий маршрут, а не механізм звичного ефекту вправ. Ні університет, ні вторинні публікації не твердять, що mSGLT пояснює поглинання під час вправ.",
+            "cite": "American Journal of Physiology — Endocrinology and Metabolism · Огляд",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4816200/"
+          },
+          {
+            "claim": "Сама стаття — за входом в акаунт.",
+            "detail": "Дослідження опубліковане в Communications Biology і має посилання з релізу університету. Сторінка статті вимагає входу в Nature або інституційного доступу, тому наведені вище цифри взято з оголошення університету, а не з розділу результатів статті. Назви статті, тому й дати публікації реліз не подає.",
+            "cite": "Communications Biology · Nature Portfolio",
+            "url": "https://www.nature.com/articles/s42003-026-10848-y"
+          }
+        ]
+      },
+      {
+        "t": "links",
+        "title": "Що читати далі",
+        "items": [
+          {
+            "name": "10 хвилин ходьби після їжі: наскільки це насправді знижує цукор",
+            "url": "/ua/blog/walking-after-meals-blood-sugar/",
+            "desc": "Інсулінонезалежний шлях, яким можна скористатися вже сьогодні, і цифри за ним."
+          },
+          {
+            "name": "Чому силові тренування підіймають цукор — і чому це не провал",
+            "url": "/ua/blog/does-weight-training-raise-blood-sugar/",
+            "desc": "Що скорочення робить із глюкозою під час заняття і впродовж доби з гаком після."
+          },
+          {
+            "name": "Лікування діабету 2 типу переписали — і цього разу там є конкретне про жінок",
+            "url": "/ua/blog/ada-easd-2026-type-2-diabetes-consensus/",
+            "desc": "Де в сучасних рекомендаціях стоять ліки, які вже існують, зокрема інгібітори SGLT2."
+          }
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Чи означає це, що люди з діабетом зможуть відмовитися від інсуліну?",
+        "a": "Ні, і ніхто з причетних до дослідження цього не припускав. Робота виконана на ізольованому м'язі тварин, білок за цим шляхом ще не визначено, і жодного лікування не перевіряли ні на тварині, ні тим паче на людині. До діабету 1 типу це також не стосується: там проблема в тому, що клітини, які виробляють інсулін, зруйновані, — а другий спосіб для м'яза приймати глюкозу не заміняє інсулін, потрібний печінці, мозку й жировій тканині. Якщо з цього колись і з'являться ліки, вони найімовірніше стоятимуть поряд із наявним лікуванням діабету 2 типу та інсулінорезистентності — так, як сьогодні стоять інгібітори SGLT2."
+      },
+      {
+        "q": "Якщо м'яз і так приймає глюкозу без інсуліну під час вправ, що тут нового?",
+        "a": "Нове — маршрут, а не сам факт. Звичний ефект вправ працює через транспортери GLUT4, які виходять на поверхню м'язової клітини у відповідь на скорочення: інсулін не потрібен, але GLUT4 — так. У цьому дослідженні міряли глюкозу, що входить у м'яз, коли й GLUT4 виключено, використавши цукор, який GLUT4 переносити не може, — і поглинання все одно було. Це вказує на третій, окремий маршрут із властивостями, схожими на транспортери SGLT у нирці. Чи робить він суттєвий внесок у контроль глюкози в живому організмі — саме те, чого не встановлено."
+      }
+    ]
+  }
+};

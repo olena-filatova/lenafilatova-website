@@ -1671,6 +1671,24 @@
       ]
     ]
   },
+  "/images/muscle-glucose-uptake-without-insulin.jpg": {
+    "w": 1600,
+    "h": 900,
+    "avif": [
+      [
+        480,
+        "/images/v/muscle-glucose-uptake-without-insulin-480.avif"
+      ],
+      [
+        800,
+        "/images/v/muscle-glucose-uptake-without-insulin-800.avif"
+      ],
+      [
+        1200,
+        "/images/v/muscle-glucose-uptake-without-insulin-1200.avif"
+      ]
+    ]
+  },
   "/images/nail-changes-after-40-diabetes.jpg": {
     "w": 1200,
     "h": 675,
