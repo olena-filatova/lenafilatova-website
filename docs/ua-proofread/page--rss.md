@@ -1,5 +1,5 @@
 # page--rss
 
-- Last checked: 2026-10-28
+- Last checked: 2026-12-09 (second cycle; previously 2026-10-28)
 - PR: (this PR)
-- Notes: First proofread of `/ua/rss.xml` (`src/pages/ua/rss.xml.js` → `META.ua` in `src/data/feed-lib.js`). Channel title and description fine — match EN and the blog hub wording. Item titles/excerpts come from posts (`post--*`); also audited the per-item `<category>` values (UA `cat` across all posts): 1 fix, `melasma-perimenopause` had «Шкіра та краса» where the other 19 «Skin & beauty» posts say «Краса та шкіра», so it showed as a separate category in feed readers and on its card.
+- Notes: No issues. Re-checked `/ua/rss.xml` (`src/pages/ua/rss.xml.js` → `META.ua` in `src/data/feed-lib.js`): channel title «Lena Filatova — Журнал» matches the UA blog hub crumb, description reads naturally and matches the «Науково обґрунтовані нотатки…» wording used on the hub. Re-audited UA `<category>` (`cat`) values across all 133 posts: every EN category maps to exactly one UA label (the 2026-10-28 «Шкіра та краса» fix has held). Item titles/excerpts come from posts (`post--*`).
