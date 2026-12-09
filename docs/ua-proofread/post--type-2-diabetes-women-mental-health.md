@@ -1,5 +1,5 @@
 # post--type-2-diabetes-women-mental-health
 
-- **Last checked:** 2026-10-29
-- **PR:** (this PR — see "UA proofread: post--hrt-skin-ageing-dermatologists, post--type-2-diabetes-women-mental-health")
-- **Notes:** 12 fixes (second cycle). Russianism «вражаючий» → «разючий». Terminology: leftover «психіатричних діагнозах» → «діагнозах психічних розладів» (article term), «перехідний період» → «менопаузальний перехід» (EN "menopause transition", site term), «Дотичне читання» → «Читайте також» (site standard, 52 posts). Grammar: «лікування … мають» (agreement), missing preposition «близько 56 років» → «приблизно в 56 років». Clumsy/calque: «у середньому (медіана)», «Воно використало записи», «стежили … і відстежували», repeated «саме … Саме», «розчарованою, переможеною» (EN "frustrated, defeated"), «пов’язаний розлад», image alt word order. No numbers, dates, URLs or medical meaning changed.
+- **Last checked:** 2026-12-09
+- **PR:** (this PR — see "UA proofread: post--type-2-diabetes-women-mental-health, post--hrt-timing-perimenopause-start")
+- **Notes:** 3rd cycle, 7 fixes. Grammar: «Дослідження … опубліковане» → «опубліковано». Style/calques: repeated «з’являються, … з’являються першими» in lead rewritten, «виявлялася в обох напрямках» → «виявилася у двох напрямках», doubled «у чоловіків — у 5,3%» → «серед чоловіків — 5,3%», FAQ «не може цього стверджувати» → «не дає підстав так стверджувати», «перевантаження від вимірювань» → «через постійні вимірювання», «психічну половину» (calque of "mental-health half") → «психологічний бік». No numbers, dates, URLs or medical meaning changed.
