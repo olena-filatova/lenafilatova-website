@@ -1,5 +1,5 @@
 # post--menopause-aesthetics-survey-2026
 
-- Last checked: 2026-10-29
-- PR: (this PR)
-- Notes: 2nd cycle, 17 fixes. Terminology: МГТ → ЗГТ ×3. The 1st pass switched these to МГТ saying that was the site's term, but 32 posts use ЗГТ and only 3 use МГТ. Calques: «звіт каже», «де стоїть доказова база», «розійшовся» (travelled), «при виборі» ×2, «те опитування», «Ті самі застереження чинні». Accuracy: metaDesc now mentions the planning gap (was missing vs EN); seoTitle now has the year; «Це не аргумент» → «Жоден із цих текстів не є аргументом», matching EN "Neither". Punctuation: double dash in lead, dash before predicate in block 2. No facts, numbers or links changed.
+- Last checked: 2026-12-09 (second cycle; previously 2026-10-29)
+- PR: PR_LINK
+- Notes: 8 fixes. 1 punctuation: closing dash of the «— лазерами й радіочастотним мікронідлінгом, —» apposition. 1 terminology: «вирішити проблему» → «розв’язати». 5 calque/word order: «тривога, що веде вас на консультацію щодо лазера» → «на консультацію щодо лазерної процедури вас веде… занепокоєння»; «відкриті до переконування» → «вас легко переконати»; refs «Майже рівний поділ на три. Разом із тим, що…» rewritten; «вибору процедури для менопаузальних змін» → «для корекції…»; link title «що може та чого не може» → «на що здатна…, а на що — ні». 1 style: excerpt word order. Numbers, URLs, slugs, `en` untouched; lengths still in budget.
