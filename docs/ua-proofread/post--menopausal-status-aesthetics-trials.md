@@ -1,5 +1,5 @@
 # UA proofread: post--menopausal-status-aesthetics-trials
 
-- Last checked: 2026-12-01 (seventh cycle; previously 2026-11-23, 2026-11-19, 2026-11-15, 2026-11-12, 2026-10-31, 2026-09-29)
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/651
-- Notes: 9 fixes. 3 apostrophe consistency: modifier-letter «ʼ» → typographic «’» in «ін’єкції», «м’язів», «з’явилися» (the only ʼ left in posts). 1 grammar: «зі Сан-Дієго» → «із Сан-Дієго». 1 redundancy/calque: «гормонального тла… гормональна оптимізація могла б, можливо, покращити» → «гормонального фону… корекція гормонального фону, можливо, покращила б їхні результати». 4 calque/word choice: «крутіша» → «стрімкіша» ("steeper"); «арифметика робить більше роботи, ніж витримують вимірювання» → «арифметика обіцяє більше, ніж підтверджують вимірювання»; link text «що гормональна терапія може і чого не може для шкіри» → «може дати шкірі, а чого — ні»; «фінансові відносини» → «фінансові зв’язки». EN excerpt (226) still over target — EN out of scope. Numbers, URLs, slugs, `en` untouched.
+- Last checked: 2026-12-10 (eighth cycle; previously 2026-12-01, 2026-11-23, 2026-11-19, 2026-11-15, 2026-11-12, 2026-10-31, 2026-09-29)
+- PR: PR_URL
+- Notes: 4 fixes, all calque/word choice; text otherwise clean (no apostrophe, quote or dash issues). «чесний розмір цих доказів» ("honest size of the evidence") → «чесний обсяг цих доказів»; «є версія цієї думки, яка вам справді корисна» ("there is a version of it that is useful to you") → «з цього є практичний висновок і для вас»; «Чого тут немає — це доказів, що МГТ є визнаним лікуванням» → «Чого тут немає, то це доказів, що МГТ — визнане лікування»; refs «коментарями, які вона дала йому напряму» → «…дала виданню особисто». Numbers, URLs, slugs, `en` untouched.
