@@ -17,6 +17,13 @@
  * surnames and distinctive figures itself and reports any post that shares
  * them, loudest match first.
  *
+ * It also checks the brief's own target keyword against every post's slug,
+ * title and SEO title. On 10 Dec 2026 every other test cleared OPS-667 while
+ * the post it duplicated was called "Protein for women over 40: how much do
+ * you actually need?" and the brief's target keyword was "how much protein do
+ * women over 40 need" — the same page, word for word, invisible to a test
+ * that only looked at sources and figures.
+ *
  * Exit code 1 means at least one strong match: treat the brief as a duplicate
  * and check the matching post before writing anything.
  */
@@ -42,6 +49,25 @@ const COMMON = new Set([
 ]);
 
 const STOP_HOSTS = /^(www\.)?(google|twitter|x|facebook|linkedin|github)\./i;
+
+// Words that carry no identity in a search phrase. Deliberately short: the
+// point is to compare "how much protein do women over 40 need" against
+// "Protein for women over 40: how much do you actually need", so "women" and
+// "40" must survive, unlike in the headline test above.
+const FILLER = new Set([
+  'the', 'a', 'an', 'and', 'or', 'of', 'for', 'to', 'in', 'on', 'at', 'is',
+  'are', 'do', 'does', 'did', 'you', 'your', 'how', 'what', 'why', 'when',
+  'much', 'many', 'need', 'needs', 'actually', 'really', 'guide', 'uk', 'per',
+]);
+
+function phraseWords(raw) {
+  return raw
+    .replace(/\(\d+\)/g, ' ')
+    .toLowerCase()
+    .replace(/[^a-z0-9\s-]/g, ' ')
+    .split(/[\s-]+/)
+    .filter((w) => w && w.length > 1 && !FILLER.has(w));
+}
 
 function marks(text) {
   const urls = new Set();
@@ -103,8 +129,39 @@ function marks(text) {
     .split(/\s+/)
     .filter((w) => w.length > 4 && !COMMON.has(w));
 
+  // The brief names the search phrase it is written to win. If a published
+  // post's own slug, title or SEO title already contains every word of it,
+  // that post IS this brief, whatever the sources say.
+  const keyphrases = [];
+  const lines = text.split('\n');
+  const addPhrase = (raw, weight) => {
+    const words = phraseWords(raw);
+    if (words.length >= 3) keyphrases.push({ phrase: words.join(' '), words, weight });
+  };
+  for (let i = 0; i < lines.length; i += 1) {
+    const line = lines[i];
+    // "## Target keyword" / "## Working title", value on a following line.
+    const heading = line.match(/^\s*#+\s*(target keyword|working title)\s*$/i);
+    if (heading) {
+      for (let j = i + 1; j < Math.min(i + 4, lines.length); j += 1) {
+        if (!lines[j].trim()) continue;
+        addPhrase(lines[j], /target/i.test(heading[1]) ? 10 : 6);
+        break;
+      }
+      continue;
+    }
+    // "Target keyword: ...", "Meta title (48): ...", "Working title: ..."
+    const inline = line.match(/^\s*[*\-\s]*\**\s*(target keyword|working title|meta title)\b[^:]*:\**\s*(.+)$/i);
+    if (inline) addPhrase(inline[2], /target/i.test(inline[1]) ? 10 : 6);
+    // "Secondary: a · b · c"
+    const secondary = line.match(/^\s*[*\-\s]*\**\s*secondary\b[^:]*:\**\s*(.+)$/i);
+    if (secondary) {
+      for (const part of secondary[1].split(/[\u00b7|;,]/)) addPhrase(part, 4);
+    }
+  }
+
   return { urls: [...urls], dois: [...dois], studies: [...studies],
-           figures: [...figures], names: [...names], headline };
+           figures: [...figures], names: [...names], headline, keyphrases };
 }
 
 // --- read every published post ---------------------------------------------
@@ -152,6 +209,22 @@ function run(text) {
         }
       }
     }
+    // Target-keyword overlap. A post whose own slug, title or SEO title
+    // contains every meaningful word of the phrase this brief is written to
+    // rank for is the page this brief would compete with.
+    const titles = [slug.replace(/-/g, ' ')]
+      .concat([...body.matchAll(/"(?:title|seoTitle)":\s*"([^"]+)"/g)].map((t) => t[1]))
+      .join(' ')
+      .toLowerCase();
+    const identity = new Set(phraseWords(titles));
+    for (const kp of m.keyphrases) {
+      if (kp.words.every((w) => identity.has(w))) {
+        score += kp.weight;
+        why.push(`target keyword: "${kp.phrase}" is already this post's own title`);
+        break;
+      }
+    }
+
     // Headline overlap: three or more uncommon words shared with the post's
     // title means the same subject even when every citation differs.
     const title = (body.match(/"title":\s*"([^"]{10,})"/) || [])[1] || slug.replace(/-/g, ' ');
@@ -174,7 +247,8 @@ function run(text) {
 
   console.log(`Looked for: ${m.dois.length} DOI(s), ${m.urls.length} source page(s), ` +
               `${m.studies.length} study name(s), ${m.names.length} author name(s), ` +
-              `${m.figures.length} figure(s), ${m.headline.length} headline word(s).\n`);
+              `${m.figures.length} figure(s), ${m.keyphrases.length} search phrase(s), ` +
+              `${m.headline.length} headline word(s).\n`);
 
   for (const h of hits.slice(0, 8)) {
     const verdict = h.score >= 6 ? 'ALREADY PUBLISHED' : 'possible overlap';
