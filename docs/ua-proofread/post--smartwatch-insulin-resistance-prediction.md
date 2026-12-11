@@ -1,5 +1,5 @@
 # post--smartwatch-insulin-resistance-prediction
 
-- Last checked: 2026-10-30
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/481
-- Notes: 20 fixes (second cycle). Meaning: "overrepresented" had been rendered as "дати перевагу"/"мати надлишок" (body + refs) — now "надмірно представлені"; ambiguous "відправили їх" (the data?) → participants sent for a blood draw; "попросити аналіз" → "аналіз крові"; "Two things, I think" restored. Calques: "Порівняно з… пульс мав кореляцію" (Against…), "такий, що може відрізнятися", "при порозі" → "за порогу", "усе в русі", "сон більший за показник", "рух і те, що ви їсте навколо нього", "новина жіночого здоров’я". Grammar: "згадати лікарю" → "обговорити з лікарем", "В незалежній" → "У", "ЛПВЩ-холестерин" → "холестерин ЛПВЩ". No numbers, links or structure changed.
+- Last checked: 2026-12-11
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/703
+- Notes: 16 fixes (third cycle). Omissions restored vs EN: seoTitle "What Nature Found", metaDesc "what the headlines left out", FAQ 3 "whether it performs as well in this group". Calques: "Дослідження … навчило модель" (metaDesc, excerpt), "мій смартгодинник сказати", "йшов поруч із", "вказують у передбачуваний бік", "намагалося замінити" (approximate → відтворити). Grammar: "не передбачає майбутнє" → "майбутнього", "той же" → "той самий", heading "Чого воно не робить" → "Чого модель не вміє", missing dash in excerpt. No numbers, links or structure changed.
