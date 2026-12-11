@@ -1,6 +1,6 @@
 # UA proofread: post--vitamin-c-serum-over-40
 
-- Last checked: 2026-10-31
+- Last checked: 2026-12-11
 - PR: (this PR)
-- Notes: Third pass (new cycle), 45 fixes. Real errors: "допийте/допити" (drink up) used three times for finishing a serum → "використати"; "кисле pH" → "кислий pH"; "нічиє обличчя" → "нічийого обличчя" (genitive after negation); "доказом чого це є: захисту" case error. EN↔UA parity: metaDesc ended "Що це означає для покупки" instead of "What to buy over 40"; "dermatologist's list" dropped; "139 учасниць" assumed all-female volunteers → "учасників"; "trace metal ions". Rest are calques ("тонша, ніж натякає полиця", "впевненість цієї категорії", "лежать гроші", "радикальне пошкодження", "Це каже…") and punctuation (quotes around the two questions, dashes/commas). Numbers, URLs and medical meaning unchanged.
-- Previous: 2026-09-28 (two earlier passes incl. PR #277).
+- Notes: Fourth pass (new cycle), 13 fixes, all small; the text was already clean after three passes. Calques and clumsy order: "дерматологічному переліку" → "у кожного дерматолога в списку"; "в одному зменшення оцінок… на 11%" → "в одному з них оцінки… зменшилися на 11%"; "Норма у 20%" → "Звична концентрація 20%"; refs claim "Єдине дослідження… використовувало/обробляло/вимірювало" → impersonal active; "усі дослідження застосовували вітамін С" → "в усіх дослідженнях вітамін С застосовували"; "порядку, яким на вас кричить маркетинг"; "набрали жінок" → "залучили до дослідження". Accuracy: "перестає" → "перестає зростати"; ambiguous "воно" → "він" (висновок); EN parity: added "dorsal upper forearm" (тильна поверхня верхньої частини передпліччя) in Nusgens ref. Euphony "піпетки і об’єм" → "й". Repeated "зовсім" in lead. Numbers, URLs and medical meaning unchanged.
+- Previous: 2026-10-31 (third pass), 2026-09-28 (two earlier passes incl. PR #277).
