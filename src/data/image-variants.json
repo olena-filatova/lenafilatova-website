@@ -2157,6 +2157,24 @@
       ]
     ]
   },
+  "/images/rosemary-oil-hair-loss-women.jpg": {
+    "w": 1600,
+    "h": 900,
+    "avif": [
+      [
+        480,
+        "/images/v/rosemary-oil-hair-loss-women-480.avif"
+      ],
+      [
+        800,
+        "/images/v/rosemary-oil-hair-loss-women-800.avif"
+      ],
+      [
+        1200,
+        "/images/v/rosemary-oil-hair-loss-women-1200.avif"
+      ]
+    ]
+  },
   "/images/semalean-semaglutide-muscle-women.jpg": {
     "w": 1200,
     "h": 675,
