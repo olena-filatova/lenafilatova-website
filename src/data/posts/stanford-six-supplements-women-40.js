@@ -39,7 +39,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Read as a whole, it is a strikingly unglamorous list. Four of the six are things you could get from a supermarket rather than a supplement company, and two of them — protein and fibre — are not supplements at all in any normal sense of the word. That is probably why the version of this list that has been going round all summer looks quite different from the original."
+        "text": "Read as a whole, it is a strikingly unglamorous list. Four of the six are things you could get from a supermarket rather than a supplement company, and two of them — protein and fibre — are not supplements at all in any normal sense of the word. That is probably why the version of this list that has been going round all summer looks quite different from the original. The glamorous end of that aisle is where the claims get loudest: berberine is sold as “nature’s Ozempic”, and [the pooled trials put a number on how far short of that it falls](/blog/berberine-insulin-resistance-evidence/)."
       },
       {
         "t": "h",
@@ -184,7 +184,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Якщо читати список цілком, він напрочуд негламурний. Чотири з шести пунктів можна купити в супермаркеті, а не в компанії, що продає добавки, а два з них — білок і клітковина — узагалі не є добавками в звичному значенні слова. Мабуть, саме тому версія цього списку, яка ходить мережею все літо, виглядає геть не так, як оригінал."
+        "text": "Якщо читати список цілком, він напрочуд негламурний. Чотири з шести пунктів можна купити в супермаркеті, а не в компанії, що продає добавки, а два з них — білок і клітковина — узагалі не є добавками в звичному значенні слова. Мабуть, саме тому версія цього списку, яка ходить мережею все літо, виглядає геть не так, як оригінал. Найгучніші обіцянки — на «глянцевому» боці цієї полиці: берберин продають як «природний Оземпік», а [об’єднані дані випробувань показують, наскільки це далеко від правди](/ua/blog/berberine-insulin-resistance-evidence/)."
       },
       {
         "t": "h",
