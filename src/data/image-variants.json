@@ -2315,6 +2315,24 @@
       ]
     ]
   },
+  "/images/turmeric-knee-osteoarthritis-cochrane.jpg": {
+    "w": 1600,
+    "h": 900,
+    "avif": [
+      [
+        480,
+        "/images/v/turmeric-knee-osteoarthritis-cochrane-480.avif"
+      ],
+      [
+        800,
+        "/images/v/turmeric-knee-osteoarthritis-cochrane-800.avif"
+      ],
+      [
+        1200,
+        "/images/v/turmeric-knee-osteoarthritis-cochrane-1200.avif"
+      ]
+    ]
+  },
   "/images/type-1-diabetes-bone-health-after-40.jpg": {
     "w": 1600,
     "h": 900,
