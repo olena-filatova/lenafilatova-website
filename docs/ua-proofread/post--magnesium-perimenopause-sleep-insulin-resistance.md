@@ -1,11 +1,5 @@
 # post--magnesium-perimenopause-sleep-insulin-resistance
 
-- Last checked: 2026-10-31
-- PR: (opened in this run — see PR description)
-- Notes: second-cycle check. ~60 fixes, mostly calques and clumsy phrasing
-  ("Помилка — у стрибку від цього далі", "улюблена добавка перименопаузи",
-  "доведено допомагає", "відповідь у вас є"), "покращувати інсулінорезистентність"
-  → "знижувати", "помірний-високий" / "низької до дуже низької" → "або",
-  "і і" euphony, "петля" → "замкнене коло". Restored one omission in the
-  first ref's `detail` (the deficiency trial's HOMA-IR result and "a
-  deficiency-correction finding rather than a general one").
+- Last checked: 2026-12-12 (third cycle; previously 2026-10-31)
+- PR: (this PR — `UA proofread: post--magnesium-perimenopause-sleep-insulin-resistance, post--glp1-pill-approved-uk`)
+- Notes: 15 fixes, all small — text was already in good shape. Euphony «ночей й не» → «і не»; «ледь» → «ледве»; missing comma before «і саме його» (two clauses); terminology «суттєво не вплинули» → «не мали значущого впливу» (statistical significance, as elsewhere in the post); calques «у цьому десятилітті» → «у цьому віці», «Кров несе» → «У крові міститься», «стоїть поруч із ними» → «може їх доповнити», «малоризиковано», «не вражають більше», «Поставте це поруч», doubled «тут», «з того самого питання» → «щодо». Excerpt reworded («не було про жінок» → «не стосувалося жінок») and kept at 169 chars. No numbers, doses, facts or URLs changed.
