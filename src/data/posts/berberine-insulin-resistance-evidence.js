@@ -20,13 +20,17 @@ export default {
     "title": "Berberine for insulin resistance: what the trials found, and what European regulators found next",
     "seoTitle": "Berberine for insulin resistance: what trials show",
     "metaDesc": "Berberine is sold as “nature’s Ozempic”. What the 2025 meta-analysis found, why the GLP-1 comparison fails, and the safety review that has changed the question.",
-    "excerpt": "Berberine does move blood sugar — about as much as a mild oral drug, in short trials. That is also why European regulators have spent the past year unable to agree a safe dose for it.",
+    "excerpt": "Berberine does move blood sugar — about as much as a mild oral drug, in short trials. It is also why regulators cannot agree a safe dose for it.",
     "meta": "21 November 2026 · 11 min read",
     "lead": "Berberine has been sold as “nature’s Ozempic” for three years now, and the evidence question people ask about it — does it actually lower blood sugar? — turns out to be the easy one. Yes, modestly. The harder question is the one that has been working its way through European food safety committees all year, and almost none of the pages selling you capsules will mention it.",
     "blocks": [
       {
         "t": "p",
         "text": "I want to be clear at the top about what this piece is and is not. It is not a recommendation, in either direction. It is not a dose. There are no product links here and there never will be. What follows is what the trials measured, what the regulators have said, and the questions I would want answered before putting a plant alkaloid on top of medication I was already taking. If you take anything at all for blood sugar — metformin, gliclazide, a GLP-1 drug, insulin — the single most useful sentence in this article is: ask your pharmacist or your diabetes team before you start, not after."
+      },
+      {
+        "t": "answer",
+        "text": "The trials show real but small effects. Pooled randomised trials put fasting glucose down 0.52 mmol/L, HbA1c down about 4.5 mmol/mol and HOMA-IR — the standard calculated measure of insulin resistance — down 0.85, with no significant change in blood pressure or HDL cholesterol. That is a genuine signal, and it is nowhere near the scale of the drugs berberine is marketed against; it also works through a different mechanism, closer to metformin than to a GLP-1. France's food safety agency now advises people with diabetes not to use berberine supplements at all, which makes this a question for your diabetes team before anything else."
       },
       {
         "t": "h",
@@ -223,6 +227,10 @@ export default {
       {
         "q": "Can I take berberine if I'm on metformin or insulin?",
         "a": "This is the question to put to your pharmacist or diabetes team rather than to the internet, and it is worth doing before you buy anything rather than after. The reason for caution is specific rather than vague: pooled trials found that berberine added on top of glucose-lowering drugs lowered glucose more than those drugs alone, which is the mechanism by which a hypo happens. The French food safety agency has gone further and advised people with diabetes not to use these supplements at all, partly for that reason and partly because berberine suppresses several of the liver enzymes that clear other medicines from the body. If you do take it, your insulin or tablet doses may need reviewing, and that is a conversation, not a thing to work out alone."
+      },
+      {
+        "q": "Does berberine work for insulin resistance?",
+        "a": "It moves the measures a little. Across 20 randomised trials in 1,761 people, berberine for insulin resistance lowered HOMA-IR by 0.85 and fasting insulin by 2.4 mU/L, alongside a fasting glucose fall of 0.52 mmol/L. Those are consistent, modest changes rather than a transformation, most of the trials were small and short, and the safety picture matters as much as the effect: France's food safety agency advises people with diabetes against these supplements, and the pooled trials found more to be cautious about when berberine is added on top of existing medication."
       }
     ]
   },
@@ -233,12 +241,16 @@ export default {
     "seoTitle": "Берберин та інсулінорезистентність: докази",
     "metaDesc": "Берберин продають як «природний Оземпік». Що показав метааналіз 2025 року, чому порівняння з GLP-1 хибне і яка перевірка безпеки змінила саме питання.",
     "excerpt": "Берберин справді знижує цукор — у коротких дослідженнях як слабкий пероральний препарат. Тому регулятори ЄС уже рік не можуть погодити для нього безпечну дозу.",
-    "meta": "21 листопада 2026 · 9 хв читання",
+    "meta": "21 листопада 2026 · 11 хв читання",
     "lead": "Берберин продають як «природний Оземпік» уже третій рік, і питання про докази, яке ставлять найчастіше — чи справді він знижує цукор у крові? — виявилося простим. Так, помірно. Складніше питання цілий рік проходило через європейські комітети з безпеки харчових продуктів, і майже жодна сторінка, яка продає вам капсули, про нього не згадає.",
     "blocks": [
       {
         "t": "p",
         "text": "Одразу скажу, чим цей текст є і чим не є. Це не рекомендація — ні «за», ні «проти». Це не схема дозування. Посилань на товари тут немає і ніколи не буде. Далі — те, що вимірювали дослідження, те, що сказали регулятори, і запитання, на які я хотіла б мати відповідь, перш ніж додавати рослинний алкалоїд до ліків, які вже приймаю. Якщо ви приймаєте будь-що для контролю цукру — метформін, гліклазид, препарат групи GLP-1, інсулін, — найкорисніше речення цієї статті таке: запитайте фармацевта або свою діабетичну команду до початку, а не після."
+      },
+      {
+        "t": "answer",
+        "text": "Дослідження показують справжній, але невеликий ефект. За об’єднаними даними рандомізованих випробувань, глюкоза натощак знижується на 0,52 ммоль/л, HbA1c — приблизно на 4,5 ммоль/моль, а HOMA-IR, стандартний розрахунковий показник інсулінорезистентності, — на 0,85, без значущих змін артеріального тиску чи ХС ЛПВЩ. Це реальний сигнал, але він і близько не того масштабу, що в препаратів, із якими берберин порівнюють у рекламі; до того ж він діє через інший механізм — ближчий до метформіну, ніж до GLP-1. Французьке агентство з безпечності харчових продуктів тепер радить людям із діабетом не вживати добавки з берберином узагалі, тож це передусім питання до вашої діабетичної команди."
       },
       {
         "t": "h",
@@ -435,6 +447,10 @@ export default {
       {
         "q": "Чи можна приймати берберин разом із метформіном або інсуліном?",
         "a": "Це питання до фармацевта або вашої діабетичної команди, а не до інтернету, і поставити його варто до покупки, а не після. Причина для обережності конкретна, а не загальна: об’єднані дані досліджень показали, що берберин, доданий до цукрознижувальних препаратів, знижував глюкозу сильніше, ніж самі препарати, — а саме так і виникає гіпоглікемія. Французьке агентство з безпеки харчових продуктів пішло далі й порадило людям із діабетом узагалі не вживати ці добавки, почасти через це, почасти тому, що берберин пригнічує кілька печінкових ферментів, які виводять інші ліки з організму. Якщо ви все ж приймаєте його, дози інсуліну чи таблеток, можливо, доведеться переглянути — і це розмова з лікарем, а не те, що варто вирішувати самотужки."
+      },
+      {
+        "q": "Чи допомагає берберин при інсулінорезистентності?",
+        "a": "Він трохи змінює показники. За даними 20 рандомізованих випробувань із 1 761 учасником, берберин при інсулінорезистентності знижував HOMA-IR на 0,85 та інсулін натощак на 2,4 мОд/л, а глюкозу натощак — на 0,52 ммоль/л. Це стабільні, але помірні зміни, а не перетворення; більшість випробувань були малими й короткими. Питання безпеки тут важить не менше за ефект: французьке агентство з безпечності харчових продуктів не радить ці добавки людям із діабетом, а об’єднані дані виявили більше причин для осторожності, коли берберин додають до вже призначених ліків."
       }
     ]
   }

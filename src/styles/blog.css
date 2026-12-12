@@ -339,6 +339,17 @@
 }
 .post .prose h2:first-child { margin-top: 8px; }
 
+/* --- answer box ---
+   A direct answer to the title question, at the top of the post, for readers
+   who want the short version and for search result snippets. Body type, not
+   the italic pull-quote face: this is the answer, not an aside. */
+.post .answer-box {
+  margin: var(--sp-block) 0 var(--sp-break);
+  background: var(--paper2); border-left: 2px solid var(--accent);
+  padding: 18px 20px;
+}
+.post .answer-box p { margin: 0; font-weight: 500; }
+
 /* --- pull quote --- */
 /* Rules top and bottom with an accent tick, instead of the old left bar:
    at this size the quote is a break in the column, not a marginal note. */
