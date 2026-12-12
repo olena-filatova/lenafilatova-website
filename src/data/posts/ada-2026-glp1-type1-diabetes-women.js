@@ -26,7 +26,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "The evidence behind it is real but still modest. The largest trials in T1D used liraglutide 1.8 mg and found only small average effects — roughly a 0.4% drop in HbA1c, about 5 kg of weight loss, and slightly lower insulin doses. Data for the newer, stronger drugs (semaglutide, tirzepatide) in type 1 diabetes so far come from small retrospective series and pilot studies rather than large randomised trials. The guideline also flags the real risks of adding a GLP-1 to insulin — low blood sugar, and a form of diabetic ketoacidosis that can occur even when glucose looks near-normal. Remember, too, that Standards of Care are expert consensus built on pooled evidence, not a single clinical trial."
+        "text": "The evidence behind it is real but still modest. The largest trials in T1D used liraglutide 1.8 mg and found only small average effects — HbA1c about 0.2–0.35 percentage points lower than with placebo, about 5 kg of weight loss, and slightly lower insulin doses. Data for the newer, stronger drugs in type 1 diabetes come from small, short randomised trials rather than large ones: a 26-week semaglutide trial in 72 adults with obesity using closed-loop systems (about 8.8 kg more weight lost than on placebo) and a 12-week tirzepatide trial in 24 adults (about 8.7 kg more). The guideline also flags the real risks of adding a GLP-1 to insulin — low blood sugar and diabetic ketoacidosis. Remember, too, that Standards of Care are expert consensus built on pooled evidence, not a single clinical trial."
       },
       {
         "t": "p",
@@ -50,8 +50,8 @@ export default {
             "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S166/163915/8-Obesity-and-Weight-Management-for-the-Prevention"
           },
           {
-            "claim": "GLP-1 evidence in type 1 diabetes is still modest and mostly from liraglutide.",
-            "detail": "The largest randomised trials of GLP-1 receptor agonists in type 1 diabetes used liraglutide 1.8 mg daily and showed modest effects — about a 0.4% reduction in HbA1c, roughly 5 kg of weight loss, and small reductions in insulin dose. Evidence for semaglutide and tirzepatide in type 1 diabetes so far comes mainly from small retrospective case series and pilot studies. Adding a GLP-1 to insulin raises the risk of hypoglycaemia and of euglycaemic diabetic ketoacidosis.",
+            "claim": "GLP-1 evidence in type 1 diabetes is still modest, and the largest trials used liraglutide.",
+            "detail": "The largest randomised trials of GLP-1 receptor agonists in type 1 diabetes used liraglutide 1.8 mg daily and showed modest effects — HbA1c about 0.2–0.35 percentage points lower than placebo, roughly 5 kg of weight loss, and insulin doses about 10–12% lower. Evidence for semaglutide and tirzepatide in type 1 diabetes comes from small, short randomised trials — ADJUST-T1D (semaglutide, 72 adults, 26 weeks; NEJM Evidence, 2025) and a phase 2 tirzepatide trial (24 adults, 12 weeks; Diabetes Care, 2026) — plus retrospective case series. Adding a GLP-1 to insulin raises the risk of hypoglycaemia and of euglycaemic diabetic ketoacidosis.",
             "cite": "diaTribe · Your Guide to the 2026 ADA Standards of Care",
             "url": "https://diatribe.org/diabetes-management/your-guide-2026-ada-standards-care"
           },
@@ -131,7 +131,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Доказова база є, але поки скромна. Найбільші дослідження при ЦД1 використовували ліраглутид 1,8 мг і виявили лише невеликі середні ефекти — приблизно зниження HbA1c на 0,4%, близько 5 кг втрати ваги та трохи нижчі дози інсуліну. Дані щодо новіших, потужніших препаратів (семаглутид, тирзепатид) при діабеті 1 типу наразі походять радше з невеликих ретроспективних серій і пілотних досліджень, ніж із великих рандомізованих випробувань. Настанови також прямо вказують на реальні ризики додавання GLP-1 до інсуліну — гіпоглікемію і різновид діабетичного кетоацидозу, що може виникнути навіть за майже нормального рівня глюкози. Пам’ятайте й те, що Стандарти медичної допомоги — це експертний консенсус на основі узагальнених даних, а не окреме клінічне дослідження."
+        "text": "Доказова база є, але поки скромна. Найбільші дослідження при ЦД1 використовували ліраглутид 1,8 мг і виявили лише невеликі середні ефекти — HbA1c приблизно на 0,2–0,35 процентного пункту нижчий, ніж із плацебо, близько 5 кг втрати ваги та трохи нижчі дози інсуліну. Дані щодо новіших, потужніших препаратів при діабеті 1 типу походять із невеликих і коротких рандомізованих досліджень, а не з великих: 26-тижневого дослідження семаглутиду за участю 72 дорослих з ожирінням, які користуються системами замкненого контуру (приблизно на 8,8 кг більша втрата ваги, ніж із плацебо), і 12-тижневого дослідження тирзепатиду за участю 24 дорослих (приблизно на 8,7 кг більша). Настанови також прямо вказують на реальні ризики додавання GLP-1 до інсуліну — гіпоглікемію і діабетичний кетоацидоз. Пам’ятайте й те, що Стандарти медичної допомоги — це експертний консенсус на основі узагальнених даних, а не окреме клінічне дослідження."
       },
       {
         "t": "p",
@@ -155,8 +155,8 @@ export default {
             "url": "https://diabetesjournals.org/care/article/49/Supplement_1/S166/163915/8-Obesity-and-Weight-Management-for-the-Prevention"
           },
           {
-            "claim": "Докази щодо GLP-1 при діабеті 1 типу поки скромні й стосуються переважно ліраглутиду.",
-            "detail": "Найбільші рандомізовані дослідження агоністів рецепторів GLP-1 при діабеті 1 типу використовували ліраглутид 1,8 мг на добу й показали помірні ефекти — приблизно зниження HbA1c на 0,4%, близько 5 кг втрати ваги та невелике зниження дози інсуліну. Докази щодо семаглутиду й тирзепатиду при діабеті 1 типу наразі походять переважно з невеликих ретроспективних серій випадків і пілотних досліджень. Додавання GLP-1 до інсуліну підвищує ризик гіпоглікемії та еуглікемічного діабетичного кетоацидозу.",
+            "claim": "Докази щодо GLP-1 при діабеті 1 типу поки скромні: найбільші дослідження стосуються ліраглутиду.",
+            "detail": "Найбільші рандомізовані дослідження агоністів рецепторів GLP-1 при діабеті 1 типу використовували ліраглутид 1,8 мг на добу й показали помірні ефекти — HbA1c приблизно на 0,2–0,35 процентного пункту нижчий, ніж із плацебо, близько 5 кг втрати ваги та дози інсуліну приблизно на 10–12% нижчі. Докази щодо семаглутиду й тирзепатиду при діабеті 1 типу походять із невеликих і коротких рандомізованих досліджень — ADJUST-T1D (семаглутид, 72 дорослих, 26 тижнів; NEJM Evidence, 2025) і дослідження тирзепатиду 2-ї фази (24 дорослих, 12 тижнів; Diabetes Care, 2026) — а також із ретроспективних серій випадків. Додавання GLP-1 до інсуліну підвищує ризик гіпоглікемії та еуглікемічного діабетичного кетоацидозу.",
             "cite": "diaTribe · Your Guide to the 2026 ADA Standards of Care",
             "url": "https://diatribe.org/diabetes-management/your-guide-2026-ada-standards-care"
           },
