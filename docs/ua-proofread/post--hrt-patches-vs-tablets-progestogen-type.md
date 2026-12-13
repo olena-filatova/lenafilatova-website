@@ -1,13 +1,5 @@
 # post--hrt-patches-vs-tablets-progestogen-type
 
-- Last checked: 2026-10-28
-- PR: (opened in this run — see PR description)
-- Notes: second-cycle pass. 29 fixes: 3 meaning restorations vs EN (NICE named
-  in the first body paragraph and FAQ 3, "patches and gels" restored in
-  metaDesc, "nested" case-control restored, "the decision to take HRT"
-  completed), 5 grammar/case fixes («по 80 396 жінках», genitive after
-  negation, «на двох наслідках»), 4 medical-register fixes (сімейна історія →
-  обтяжений сімейний анамнез, «на тлі» ЗГТ), and ~17 calques/clumsy phrasing
-  (трансдермальний проти перорального, налаштування за замовчуванням, краще
-  використання десяти хвилин, продає → подає, NICE вимагає → радить, etc.).
-  Numbers, ratios, CIs, URLs and the `en` object untouched.
+- Last checked: 2026-12-08
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/685
+- Notes: Second cycle; UA text was already in good shape. 9 fixes: seoTitle made specific (≤60 chars, build enforces it); metaDesc restored the missing "and progestogen" from EN (155 chars); «краще доведений» rephrased; hedge "does not appear to exceed" restored in ref 4; awkward "Keep reading" desc; two small style fixes. No numbers or study facts changed.
