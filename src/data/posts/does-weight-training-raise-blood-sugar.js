@@ -24,6 +24,10 @@ export default {
         "text": "This article is educational and describes my own experience. It contains no insulin, carbohydrate-ratio or medication guidance — any change to how you manage exercise is a conversation with your diabetes team."
       },
       {
+        "t": "answer",
+        "text": "Yes — hard, near-maximal lifting usually pushes glucose up while you are still training, and that is a normal hormonal response rather than a sign that anything has gone wrong. Adrenaline and cortisol tell the liver to release glucose while the working muscle runs largely on its own stored glycogen, so more arrives in the blood than leaves it. Lighter, higher-rep, circuit-style work often does the opposite, and for 24 to 48 hours after any session the same amount of insulin does more work than usual."
+      },
+      {
         "t": "p",
         "text": "For years I had two kinds of movement in my life that behaved like opposites. A steady half-hour walk would pull my glucose gently down, so reliably I could use it. A hard session in the squat rack would push it up — sometimes several mmol/l — while I was still on the gym floor, doing nothing but lifting."
       },
@@ -270,6 +274,10 @@ export default {
       {
         "q": "Is cardio better than weights for blood sugar?",
         "a": "Neither is better — they do different jobs. Cardio lowers glucose during the session, which is useful and also carries more hypoglycaemia risk. Weights protect glucose during the session and build the muscle mass that handles glucose for the rest of your life. The international consensus guidance on exercise in type 1 diabetes recommends both, not one instead of the other."
+      },
+      {
+        "q": "Is strength training good or bad for blood sugar?",
+        "a": "Good, once you judge it over days rather than minutes. Strength training and blood sugar look like a bad combination if you only read the screen mid-session, because heavy sets push the number up. But the rise is short-lived and hormonal, and it is followed by up to 24 to 48 hours of improved insulin sensitivity, so the day after a session is often the easier day. Train two or three times a week and those windows begin to overlap."
       }
     ]
   },
@@ -286,6 +294,10 @@ export default {
       {
         "t": "p",
         "text": "Ця стаття має освітній характер і описує мій власний досвід. У ній немає жодних рекомендацій щодо інсуліну, вуглеводних коефіцієнтів чи ліків — будь-які зміни в тому, як ви керуєте діабетом під час тренувань, — це розмова з вашою діабетичною командою."
+      },
+      {
+        "t": "answer",
+        "text": "Так — важкі, майже максимальні силові зазвичай піднімають глюкозу ще під час тренування, і це нормальна гормональна реакція, а не ознака того, що щось пішло не так. Адреналін і кортизол змушують печінку випускати глюкозу, тоді як працюючий м’яз живиться переважно власним запасеним глікогеном, тож у кров надходить більше, ніж витрачається. Легші, багатоповторні, колові тренування часто дають протилежний результат, а протягом 24–48 годин після будь-якого заняття та сама кількість інсуліну працює краще, ніж звичайно."
       },
       {
         "t": "p",
@@ -534,6 +546,10 @@ export default {
       {
         "q": "Що краще для цукру — кардіо чи силові?",
         "a": "Жодне не краще: вони виконують різні завдання. Кардіо знижує глюкозу під час заняття, що корисно, але й несе більший ризик гіпоглікемії. Силові захищають глюкозу під час заняття й будують м’язову масу, яка керуватиме глюкозою решту вашого життя. Міжнародні консенсусні рекомендації щодо вправ при діабеті 1 типу радять і те, і те — а не одне замість іншого."
+      },
+      {
+        "q": "Силові тренування корисні чи шкідливі для цукру в крові?",
+        "a": "Корисні — якщо оцінювати їх по днях, а не по хвилинах. Силові тренування і цукор у крові виглядають поганим поєднанням, якщо дивитися лише на екран під час заняття, адже важкі підходи піднімають показник. Але цей підйом короткий і гормональний, а після нього настає до 24–48 годин підвищеної чутливості до інсуліну, тож наступний день після тренування часто легший. Якщо тренуватися двічі-тричі на тиждень, ці вікна починають накладатися."
       }
     ]
   }

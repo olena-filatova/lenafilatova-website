@@ -1,5 +1,5 @@
 # recipe--lemon-thyme-cookies
 
-- Last checked: 2026-11-10
-- PR: (opened in this run — branch `claude/ua-proofread-20261110-0000`)
-- Notes: 8 fixes (2nd cycle). `imgAlt` dropped the non-standard plural «печив» and restored "domed"; `why` replaced «виключно» (calque of «исключительно») with «лише» and restored "naturally" from EN; ingredients restored "(or to taste)" and «насіння льону»; method restored "until combined" / "each" and replaced the clumsy «до легкого золотистого краю»; `note` reworded to match EN's "keep portions to…" instruction.
+- Last checked: 2026-12-12 (third pass; previous 2026-11-10)
+- PR: (this PR — branch `claude/ua-proofread-20261212-0301`)
+- Notes: 1 fix. `imgAlt`: «з тріщинками й вкрапленнями» → «з тріщинками та вкрапленнями» (avoids the «й в» cluster). All other fields checked against EN and found clean; «Безборошняне» in the title kept (attested, and short enough for the card).

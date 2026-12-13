@@ -19,6 +19,10 @@ export default {
     "lead": "Kefir is in every supermarket, kimchi has moved from speciality shop to fridge door, and something is usually bubbling on somebody’s counter. A review published in June in Nature Reviews Microbiology is the first place I have seen the whole question laid out plainly: what fermented foods plausibly do inside you, and how much of that has actually been demonstrated in people rather than inferred.",
     "blocks": [
       {
+        "t": "answer",
+        "text": "Modestly, and less than the enthusiasm around them suggests. The best recent data — 303 adults eating 200 g of fermented yoghurt a day for 12 weeks — found average glucose about 0.23 mmol/L lower, in a study with no control group run by the yoghurt's manufacturer; and of 23 systematic reviews on targeting the gut microbiome in type 2 diabetes, only one was rated high quality. Fermented foods are cheap, low-risk and give your resident bacteria something to work with in a way a capsule does not, which is a reasonable basis for keeping kefir in the fridge rather than for expecting a number to move."
+      },
+      {
         "t": "p",
         "text": "The review’s useful move is to separate what a fermented food delivers into three things, because they behave differently. There are the live microbes themselves — probiotics. There are prebiotic substrates: material your resident bacteria can feed on. And there are postbiotic metabolites — compounds the fermentation has already produced before the food reaches you, which need no live organism to survive the journey. A jar of sauerkraut is all three at once, which is part of why studying it is so awkward."
       },
@@ -104,6 +108,10 @@ export default {
       {
         "q": "Kefir or kimchi — does it matter which?",
         "a": "On the review’s reasoning, the food matrix does make a difference: fibre-rich, plant-based ferments such as kimchi, sauerkraut and miso hold their live microbes, prebiotic material and postbiotic compounds within structured matrices that help the microbes survive and interact with the gut lining more consistently than dairy ferments do. But that is not a ranking you should organise your shopping around, because the same review says strain variability and inconsistent microbial composition across products are precisely why the human evidence is muddled — the jar in front of you may not resemble the jar that was studied. Variety is the more defensible approach than picking a winner. One practical note if you are new to it: start with a few spoonfuls rather than a full portion, and build up, since a sudden increase commonly causes bloating and wind."
+      },
+      {
+        "q": "Do fermented foods help the gut microbiome?",
+        "a": "The human evidence points that way but is thinner than it sounds. Fermented-food consumption has been shown to increase microbiota diversity and lower inflammatory markers, and the review's reasoning is that fibre-rich plant ferments such as kimchi, sauerkraut and miso deliver live microbes, prebiotic material and postbiotic compounds more reliably than dairy ferments do. The honest limit is quality: across 23 systematic reviews covering 142 studies, 16 were rated very low quality, and none of this work was done in women over 40 specifically."
       }
     ]
   },
@@ -117,6 +125,10 @@ export default {
     "meta": "18 серпня 2026 · 5 хв читання",
     "lead": "Кефір є в кожному супермаркеті, кімчі перебралося зі спеціалізованих крамниць на дверцята холодильника, а на чиємусь столі майже завжди щось бродить. Огляд, опублікований у червні в Nature Reviews Microbiology, — перший текст, де я побачила, як усе питання викладено чітко й послідовно: що ферментована їжа, ймовірно, робить усередині вас і яка частина цього справді показана на людях, а не виведена з припущень.",
     "blocks": [
+      {
+        "t": "answer",
+        "text": "Помірно — і менше, ніж обіцяє захоплення ними. Найкращі свіжі дані (303 дорослих, які 12 тижнів щодня їли 200 г ферментованого йогурту) показали середню глюкозу приблизно на 0,23 ммоль/л нижчою, причому в дослідженні без контрольної групи, проведеному виробником йогурту; а з 23 систематичних оглядів щодо впливу на мікробіом кишківника при діабеті 2 типу лише один отримав оцінку високої якості. Ферментовані продукти дешеві, малоризиковані й дають вашим власним бактеріям матеріал для роботи так, як капсула не дає, — це розумна підстава тримати кефір у холодильнику, але не підстава очікувати, що зміниться якийсь показник."
+      },
       {
         "t": "p",
         "text": "Корисний хід цього огляду — розділити те, що дає ферментований продукт, на три речі, бо вони поводяться по-різному. Є самі живі мікроби — пробіотики. Є пребіотичні субстрати: матеріал, яким можуть живитися ваші власні бактерії. І є постбіотичні метаболіти — сполуки, які ферментація вже виробила до того, як їжа дійшла до вас, і яким не потрібен живий організм, щоб пережити дорогу. Банка квашеної капусти — це всі три водночас, і це одна з причин, чому її так складно досліджувати."
@@ -203,6 +215,10 @@ export default {
       {
         "q": "Кефір чи кімчі — чи є різниця?",
         "a": "За логікою огляду, матриця продукту таки має значення: багаті на клітковину рослинні ферментовані продукти на кшталт кімчі, квашеної капусти й місо втримують живі мікроби, пребіотичний матеріал і постбіотичні сполуки в структурованих матрицях, які стабільніше, ніж молочні, допомагають мікробам виживати й взаємодіяти зі слизовою кишківника. Але це не той рейтинг, за яким варто вибудовувати покупки, бо той самий огляд каже: варіабельність штамів і непослідовний мікробний склад різних продуктів — саме те, через що дані на людях такі неоднозначні; банка перед вами може зовсім не нагадувати ту, яку досліджували. Різноманіття тут обґрунтованіше, ніж вибір «переможця». Одне практичне зауваження, якщо ви починаєте: беріть кілька ложок, а не повну порцію, і збільшуйте поступово — різке збільшення часто спричиняє здуття і гази."
+      },
+      {
+        "q": "Чи допомагають ферментовані продукти мікробіому кишківника?",
+        "a": "Дані на людях вказують у цьому напрямку, але вони слабші, ніж звучать. Показано, що споживання ферментованих продуктів підвищує різноманіття мікробіоти та знижує маркери запалення, а логіка огляду така: багаті на клітковину рослинні ферменти — кімчі, сауеркраут, місо — доносять живі мікроби, пребіотичний матеріал і постбіотичні сполуки надійніше, ніж молочні. Чесне обмеження — якість: із 23 систематичних оглядів, що охоплювали 142 дослідження, 16 оцінено як дуже низькоякісні, і жодна з цих робіт не проводилася саме на жінках після 40."
       }
     ]
   }
