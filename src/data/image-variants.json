@@ -1383,6 +1383,24 @@
       ]
     ]
   },
+  "/images/lipohypertrophy-insulin-injection-lumps.jpg": {
+    "w": 1600,
+    "h": 900,
+    "avif": [
+      [
+        480,
+        "/images/v/lipohypertrophy-insulin-injection-lumps-480.avif"
+      ],
+      [
+        800,
+        "/images/v/lipohypertrophy-insulin-injection-lumps-800.avif"
+      ],
+      [
+        1200,
+        "/images/v/lipohypertrophy-insulin-injection-lumps-1200.avif"
+      ]
+    ]
+  },
   "/images/magnesium-perimenopause-sleep-insulin-resistance.jpg": {
     "w": 1200,
     "h": 675,
