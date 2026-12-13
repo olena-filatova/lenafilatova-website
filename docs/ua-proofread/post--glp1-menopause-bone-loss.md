@@ -1,5 +1,8 @@
 # post--glp1-menopause-bone-loss
 
-- Last checked: 2026-11-01
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/491
-- Notes: Second pass, 24 fixes, all stylistic/calque — no factual, numeric or structural changes. Rewrote English-shaped constructions: "Експертне прочитання даних" (expert reading) → "експертний погляд на наявні дані" (also restores EN "existing"); "частина походить із дослідження" (comes from); "Команда Корт провела жінок через програму, що спалювала калорії" (put women through / programme burning); "За таким прочитанням"; "ускладнює картину в незручний бік"; "набрали назад" → "знову набрали" (×3); "Препарат, який мав прийматися невизначено довго… за замовчуванням створює ефект йо-йо". metaDesc now says "з Університету Колорадо" as in EN. USPSTF rendered as "Робоча група профілактичних служб США". Removed a "висновку… висновків" repetition, "картографує" → "систематизує", "самозвітні… рецептурні записи" rephrased, title subclause made a natural Ukrainian clause.
+- Last checked: 2026-12-13
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/714
+- Notes: Second pass, 19 fixes. metaDesc restored EN's "and what it doesn't yet" (UA had dropped it);
+  calques/anglicisms («контрінтуїтивне», «знахідка», «кардіоваскулярні», «зняти GLP-1», «набрали 1%
+  щільності»); «кістки» → «кісткової маси» where bone mass is meant; clumsier phrasing in the quote
+  «Коли справа дійшла до остеопорозу», «Ніщо з цього не є аргументом». No numbers, doses, facts or URLs changed.
