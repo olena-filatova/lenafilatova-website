@@ -1,6 +1,7 @@
 export default {
   "slug": "muscle-glucose-uptake-without-insulin",
   "date": "2026-12-06",
+  "featured": true,
   "image": "/images/muscle-glucose-uptake-without-insulin.jpg",
   "cats": [
     "diabetes"

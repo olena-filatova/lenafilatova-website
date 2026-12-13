@@ -1,6 +1,7 @@
 export default {
   "slug": "protein-for-women-over-40",
   "date": "2026-07-04",
+  "featured": true,
   "updated": "2026-12-09",
   "image": "/images/protein-for-women-over-40.jpg",
   "cats": [
