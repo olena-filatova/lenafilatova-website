@@ -114,7 +114,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "If the result lands in that in-between range, ask about the NHS Diabetes Prevention Programme by name. It is a nine-month behavioural programme, referral runs through your GP practice, and it needs a qualifying blood result from within the last twelve months — so it is worth asking while the number is fresh rather than a year later. And if the result is entirely normal but you still feel wrong, that is not the end of the conversation either. Thyroid function, ferritin and B12 are the ordinary next questions, and none of them are exotic requests."
+        "text": "If the result lands in that in-between range, ask about the NHS Diabetes Prevention Programme by name. It is a nine-month behavioural programme, referral runs through your GP practice, and it needs a qualifying blood result from within the last twelve months — so it is worth asking while the number is fresh rather than a year later. And if the result is entirely normal but you still feel wrong, that is not the end of the conversation either. Thyroid function, ferritin and B12 are the ordinary next questions, and none of them are exotic requests. A prediabetes result is also the point at which the supplement aisle starts to look appealing, so it is worth knowing [what the berberine evidence does and does not show](/blog/berberine-insulin-resistance-evidence/) before spending anything."
       },
       {
         "t": "h",
@@ -312,7 +312,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Якщо результат потрапляє в проміжний діапазон, запитайте про NHS Diabetes Prevention Programme, назвавши її. Це дев’ятимісячна поведінкова програма, скерування оформлює ваш сімейний лікар, і для цього потрібен придатний результат аналізу за останні дванадцять місяців — тож питати варто, поки цифра свіжа, а не через рік. А якщо результат цілком нормальний, але ви все одно почуваєтеся не так, розмова на цьому теж не закінчується. Функція щитоподібної залози, феритин і B12 — звичайні наступні питання, і жодне з них не є екзотичним проханням."
+        "text": "Якщо результат потрапляє в проміжний діапазон, запитайте про NHS Diabetes Prevention Programme, назвавши її. Це дев’ятимісячна поведінкова програма, скерування оформлює ваш сімейний лікар, і для цього потрібен придатний результат аналізу за останні дванадцять місяців — тож питати варто, поки цифра свіжа, а не через рік. А якщо результат цілком нормальний, але ви все одно почуваєтеся не так, розмова на цьому теж не закінчується. Функція щитоподібної залози, феритин і B12 — звичайні наступні питання, і жодне з них не є екзотичним проханням. Результат на межі предіабету — це ще й момент, коли полиця з добавками починає виглядати привабливо, тож варто знати, [що показують і чого не показують дані про берберин](/ua/blog/berberine-insulin-resistance-evidence/), перш ніж щось купувати."
       },
       {
         "t": "h",
