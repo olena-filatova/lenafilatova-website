@@ -1,5 +1,5 @@
 # post--zone-2-or-hiit-after-40
 
-- Last checked: 2026-11-01
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/491
-- Notes: Second pass (first: #283), 22 fixes, all stylistic/calque — no factual, numeric or structural changes. Calques of "stops you from doing" ("зупиняє вас від…", ×2) → "втримує вас від…"; "the reporting was too poor" ("дані звітували надто погано", ×2) → "дані подали надто неповно"; "drives fat to the middle" ("жене жир до центру") → "зганяє жир на живіт"; "the research they are gesturing at" ("кивають") → "посилаються"; "Те, що популярна версія випускає, — це те, що…", "Де занепокоєння виправдане — це…", "Причина, чому… — не…", "пройшла шлях від… до…", "розумне місце для більшості жінок", "Це не оптимізовано. Воно виживає…" rewritten as natural Ukrainian. Lead's tangled "справжня відповідь на яке — пропорція" simplified. "витривалісна" (neologism) → "аеробна" in refs. Euphony "вам, ймовірно" → "вам, імовірно".
+- Last checked: 2026-12-13
+- PR: (see the `UA proofread: post--zone-2-or-hiit-after-40, post--night-sweats-or-hypo` PR)
+- Notes: Third pass (earlier: #283, #491), 15 fixes, no factual/numeric/structural changes. Grammar 3 (missing subject «і вона майже повністю захопила», «Цю версію», «невелике й коротке»). Calques 8 («комфорт — це причина, чому…», «ви дивитеся на двох людей», «у тижні, який пішов не так», «80% легкого… від часу кардіо», «кращий для VO2peak із невеликою перевагою» ×2, «ви зазнаєте невдачі», «найстійкіша форма Зони 2, що існує»). Terminology 3 («витривалі спортсмени» → «спортсмени на витривалість» ×2, «час прийому» інсуліну → «час його введення»). Punctuation 1 («Шість–вісім» → «Шість-вісім»). Excerpt/metaDesc unchanged and in range.
