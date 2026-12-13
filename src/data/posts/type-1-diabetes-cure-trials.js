@@ -4,7 +4,7 @@ export const seq = 1;
 export default {
   "slug": "type-1-diabetes-cure-trials",
   "date": "2026-07-19",
-  "updated": "2026-12-04",
+  "updated": "2026-12-12",
   "filedUnder": "tools",
   "image": "/images/type-1-diabetes-cure-trials.jpg",
   "cats": [
@@ -57,7 +57,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "The furthest-advanced programme is Vertex’s zimislecel (VX-880), tested in a combined Phase 1/2/3 study called FORWARD that has now moved into its larger, pivotal stage. It infuses lab-grown, insulin-making islet cells into the liver’s blood supply. The early results are the kind we have waited decades for: in the study’s Phase 1/2 stage, published in the New England Journal of Medicine in June 2025, 10 of the 12 patients given a full dose and followed for a year came off insulin completely, and all 12 reached healthy blood-sugar targets and stopped having severe hypos. The larger stage has already had one delay: in January 2026 Vertex temporarily postponed the remaining dosing while it ran an internal manufacturing analysis, then reported in May that the analysis was complete and dosing had resumed. It says it will give updated timelines later in 2026. It builds on the same principle as the [donor islet cell transplants that have quietly restored insulin independence](/blog/islet-transplant-insulin-independence/) in a small number of people."
+        "text": "The furthest-advanced programme is Vertex’s zimislecel (VX-880), tested in a combined Phase 1/2/3 study called FORWARD that has now moved into its larger, pivotal stage. It infuses lab-grown, insulin-making islet cells into the liver’s blood supply. The early results are the kind we have waited decades for: in the study’s Phase 1/2 stage, published in the New England Journal of Medicine in June 2025, 10 of the 12 patients given a full dose and followed for a year came off insulin completely, and all 12 reached healthy blood-sugar targets and stopped having severe hypos. The larger stage has already had one delay: in January 2026 Vertex temporarily postponed the remaining dosing while it ran an internal manufacturing analysis, then reported in May that the analysis was complete and dosing had resumed. Then, in November 2026, Vertex said it would focus on speeding up a newer version, VX-017, designed for patients of any blood type (zimislecel suits only blood types A or AB), and expects to move it into pivotal testing in 2027; the zimislecel study is still listed as recruiting, but no filing date has been given. It builds on the same principle as the [donor islet cell transplants that have quietly restored insulin independence](/blog/islet-transplant-insulin-independence/) in a small number of people."
       },
       {
         "t": "p",
@@ -77,11 +77,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "The other half of the field tries to stop the immune system attacking beta cells in the first place. This is where the only approved disease-modifying treatment lives: teplizumab (TZIELD). In people at high risk — found through antibody screening, often relatives of someone with type 1 — a two-week course delayed the onset of full diabetes in the TN-10 trial by a median of about two years. With longer follow-up that gap grew to about 32 months, which is why NICE describes the delay as nearly three years. As of April 2026 it is approved in the US from age 1, and in July 2026 NICE recommended it on the NHS in England and Wales for people aged 8 and over with stage 2 type 1. It does not cure or prevent, but it is the first drug ever shown to change the course of type 1, and it is available now."
+        "text": "The other half of the field tries to stop the immune system attacking beta cells in the first place. This is where the only approved disease-modifying treatment lives: teplizumab (TZIELD). In people at high risk — found through antibody screening, often relatives of someone with type 1 — a two-week course delayed the onset of full diabetes in the TN-10 trial by a median of about two years. With longer follow-up that gap grew to about 32 months, which is why NICE describes the delay as nearly three years. As of April 2026 it is approved in the US from age 1 (and since June 2026, under accelerated approval, also to slow the loss of insulin production in 8- to 17-year-olds newly diagnosed with stage 3), and in July 2026 NICE recommended it on the NHS in England and Wales for people aged 8 and over with stage 2 type 1. It does not cure or prevent, but it is the first drug ever shown to change the course of type 1, and it is available now."
       },
       {
         "t": "p",
-        "text": "Several others are following. Sanofi’s frexalimab and, notably, an existing arthritis tablet called baricitinib both aim to protect the insulin a newly-diagnosed person still has. Baricitinib is especially interesting because it is a cheap, daily pill rather than an infusion, and its Phase 2 results were strong enough to publish in the New England Journal of Medicine; a Phase 3 is now recruiting. Sweden’s Diamyd takes a precision route — a lymph-node “vaccine” that only works in people with a particular gene type. And in Poland, PolTREG is testing whether a child’s own calming immune cells can prevent type 1 before it ever starts."
+        "text": "Several others are following. Sanofi’s frexalimab and, notably, an existing arthritis tablet called baricitinib both aim to protect the insulin a newly-diagnosed person still has. Baricitinib is especially interesting because it is a cheap, daily pill rather than an infusion, and its Phase 2 results were strong enough to publish in the New England Journal of Medicine; a Phase 3 is now recruiting. And in Poland, PolTREG is testing whether a child’s own calming immune cells can prevent type 1 before it ever starts."
       },
       {
         "t": "h",
@@ -89,7 +89,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Trust matters more than hype, so here is the other side. In 2025, Vertex’s VX-264 — an encapsulated cell therapy designed to avoid immunosuppression — was discontinued after it didn’t produce enough insulin. The immunotherapy IMCY-0098 was stopped for lack of effect. And the definitive adult trial of verapamil, a blood-pressure drug once hoped to preserve beta cells, came back negative (an earlier study in children had shown a modest signal, so the idea isn’t fully dead — but the big adult trial did not work)."
+        "text": "Trust matters more than hype, so here is the other side. In 2025, Vertex’s VX-264 — an encapsulated cell therapy designed to avoid immunosuppression — was discontinued after it didn’t produce enough insulin. The immunotherapy IMCY-0098 was stopped for lack of effect. In April 2026 Sweden’s Diamyd stopped its Phase 3 trial of a lymph-node “vaccine” meant for people with a particular gene type, after an interim analysis found no effect on their own insulin production. And the main adult trial of verapamil, a blood-pressure drug once hoped to preserve beta cells, came back negative (an earlier study in children had shown a modest signal, so the idea isn’t fully dead — but the big adult trial did not work)."
       },
       {
         "t": "p",
@@ -105,7 +105,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Five more were recruiting in the UK when I last checked the registry: the [zimislecel cell-replacement study](https://clinicaltrials.gov/study/NCT04786262), which runs about 28 sites including British ones; the [baricitinib tablet](https://clinicaltrials.gov/study/NCT07222137) in people recently diagnosed; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), which also tests teplizumab in the newly diagnosed; [TrialNet](https://clinicaltrials.gov/study/NCT00097292), the free screening programme for relatives of someone with type 1, whose UK site is in Bristol; and [ELSA](https://www.isrctn.com/ISRCTN97974414), free childhood screening that runs only in the UK. The seventh, the frexalimab FABULINUS study, is still running but has closed to new participants."
+        "text": "Five more were recruiting in the UK when I last checked the registry: the [zimislecel cell-replacement study](https://clinicaltrials.gov/study/NCT04786262), which runs about 28 sites including British ones; the [baricitinib tablet](https://clinicaltrials.gov/study/NCT07222332) in people recently diagnosed; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), which also tests teplizumab in the newly diagnosed; [TrialNet](https://clinicaltrials.gov/study/NCT00097292), the free screening programme for relatives of someone with type 1, whose UK site is in Bristol; and [ELSA](https://www.isrctn.com/ISRCTN97974414), free childhood screening that runs only in the UK. The seventh, the frexalimab FABULINUS study, is still running but has closed to new participants."
       },
       {
         "t": "p",
@@ -121,7 +121,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "A few practical notes. Many prevention and early-intervention trials (including the path to teplizumab) start with autoantibody screening, which relatives of people with type 1 can often get free through research programmes like TrialNet and, in Europe, ELSA. Trials have strict criteria — age, how long you’ve had diabetes, how much of your own insulin is left — so don’t be discouraged if one doesn’t fit; another may. And never stop or change your current treatment for a trial without your diabetes team; bring the study’s page to your appointment and decide together."
+        "text": "A few practical notes. Many prevention and early-intervention trials (including the path to teplizumab) start with autoantibody screening, which relatives of people with type 1 can often get free through research programmes like TrialNet and, in the UK, ELSA. Trials have strict criteria — age, how long you’ve had diabetes, how much of your own insulin is left — so don’t be discouraged if one doesn’t fit; another may. And never stop or change your current treatment for a trial without your diabetes team; bring the study’s page to your appointment and decide together."
       },
       {
         "t": "p",
@@ -140,13 +140,13 @@ export default {
         "items": [
           {
             "claim": "Lab-grown islet cells (zimislecel) freed most early patients from insulin.",
-            "detail": "In the Phase 1/2 stage of Vertex’s FORWARD study, presented and published in the New England Journal of Medicine in June 2025, all 12 patients given a full dose and followed for at least a year reached target HbA1c and time-in-range and had no severe hypoglycaemia, with 10 of 12 fully insulin-independent at day 365. The analyses were interim and the study is Vertex-funded; this is not yet an approved therapy. The study (NCT04786262) is now in its Phase 3 stage: Vertex postponed the remaining dosing in January 2026 pending an internal manufacturing analysis, reported in May 2026 that the analysis was complete and dosing had resumed, and expects to update its timelines later in 2026.",
-            "cite": "New England Journal of Medicine · Phase 1/2 results, June 2025; Vertex updates, 2026",
+            "detail": "In the Phase 1/2 stage of Vertex’s FORWARD study, presented and published in the New England Journal of Medicine in June 2025, all 12 patients given a full dose and followed for at least a year reached target HbA1c and time-in-range and had no severe hypoglycaemia, with 10 of 12 fully insulin-independent at day 365. The analyses were interim and the study is Vertex-funded; this is not yet an approved therapy. The study (NCT04786262) is now in its Phase 3 stage: Vertex postponed the remaining dosing in January 2026 pending an internal manufacturing analysis, reported in May 2026 that the analysis was complete and dosing had resumed; in November 2026 it said it would prioritise VX-017, a version designed for any blood type (zimislecel is for blood types A or AB only), with pivotal development expected in 2027.",
+            "cite": "New England Journal of Medicine · Phase 1/2 results, June 2025; Vertex updates incl. Q3 2026 results, November 2026",
             "url": "https://doi.org/10.1056/NEJMoa2506549"
           },
           {
             "claim": "Teplizumab is the first and only approved treatment that changes the course of type 1 diabetes.",
-            "detail": "In at-risk (stage 2) people the TN-10 trial found it delays clinical onset by roughly two years — a median of about four years versus two on placebo in the primary analysis (49.5 versus 24.9 months); in extended follow-up the difference was 32.5 months, the basis for NICE’s “nearly three years”. The PROTECT trial cited here also showed it preserves insulin production in the newly diagnosed. US approval was expanded to age 1 and older in April 2026.",
+            "detail": "In at-risk (stage 2) people the TN-10 trial found it delays clinical onset by roughly two years — a median of about four years versus two on placebo in the primary analysis (49.5 versus 24.9 months); in extended follow-up the difference was 32.5 months, the basis for NICE’s “nearly three years”. The PROTECT trial cited here also showed it preserves insulin production in the newly diagnosed. US approval was expanded to age 1 and older in April 2026, and in June 2026 the FDA granted accelerated approval to slow insulin-production decline in 8- to 17-year-olds recently diagnosed with stage 3.",
             "cite": "ClinicalTrials.gov · PROTECT (NCT03875729)",
             "url": "https://clinicaltrials.gov/study/NCT03875729"
           },
@@ -210,7 +210,7 @@ export default {
       },
       {
         "q": "Which trial is closest to becoming available?",
-        "a": "Vertex’s zimislecel (VX-880) is the furthest along — its FORWARD study is in its Phase 3 stage, after early patients came off insulin in the Phase 1/2 stage. Dosing was postponed in early 2026 for a manufacturing check and had resumed by May; Vertex now says it will give updated timelines later in 2026, and no filing has been announced, so a realistic best case is around 2027 or later if the bigger trial succeeds. Teplizumab, which delays rather than cures, is already approved and available in the US."
+        "a": "Vertex’s zimislecel (VX-880) is the furthest along — its FORWARD study is in its Phase 3 stage, after early patients came off insulin in the Phase 1/2 stage. But dosing was postponed in early 2026 for a manufacturing check (it had resumed by May), and in November 2026 Vertex said it would prioritise VX-017, a newer version for any blood type, which it expects to take into pivotal trials in 2027. No filing date has been given, so an approved cell therapy is still years rather than months away. Teplizumab, which delays rather than cures, is already approved in the US and recommended on the NHS."
       },
       {
         "q": "Can I join a type 1 diabetes trial?",
@@ -281,7 +281,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Найпросунутіша програма — зиміслецел (VX-880) від Vertex, який перевіряють у комбінованому дослідженні фази 1/2/3 під назвою FORWARD; тепер воно перейшло до більшого, ключового етапу. Вирощені в лабораторії острівцеві клітини, що виробляють інсулін, вводять у кровоносні судини печінки. Ранні результати — саме такі, на які ми чекали десятиліттями: на етапі фази 1/2 (опубліковано в New England Journal of Medicine у червні 2025 року) 10 із 12 пацієнтів, які отримали повну дозу й за якими спостерігали рік, повністю відмовилися від інсуліну, а всі 12 досягли цільових показників цукру, і тяжкі гіпоглікемії в них припинилися. Більший етап уже мав одну затримку: у січні 2026 року Vertex тимчасово відклала завершення введення препарату, поки тривав внутрішній аналіз виробництва, а в травні повідомила, що аналіз завершено й введення відновлено. Оновлені строки компанія обіцяє назвати пізніше у 2026 році. Метод ґрунтується на тому самому принципі, що й [трансплантація донорських острівцевих клітин, яка тихо повернула інсулінонезалежність](/ua/blog/islet-transplant-insulin-independence/) невеликій кількості людей."
+        "text": "Найпросунутіша програма — зиміслецел (VX-880) від Vertex, який перевіряють у комбінованому дослідженні фази 1/2/3 під назвою FORWARD; тепер воно перейшло до більшого, ключового етапу. Вирощені в лабораторії острівцеві клітини, що виробляють інсулін, вводять у кровоносні судини печінки. Ранні результати — саме такі, на які ми чекали десятиліттями: на етапі фази 1/2 (опубліковано в New England Journal of Medicine у червні 2025 року) 10 із 12 пацієнтів, які отримали повну дозу й за якими спостерігали рік, повністю відмовилися від інсуліну, а всі 12 досягли цільових показників цукру, і тяжкі гіпоглікемії в них припинилися. Більший етап уже мав одну затримку: у січні 2026 року Vertex тимчасово відклала завершення введення препарату, поки тривав внутрішній аналіз виробництва, а в травні повідомила, що аналіз завершено й введення відновлено. Потім, у листопаді 2026 року, Vertex заявила, що зосередиться на прискоренні новішої версії, VX-017, розробленої для пацієнтів з будь-якою групою крові (зиміслецел підходить лише людям із групами крові A або AB), і планує перевести її до ключового етапу випробувань у 2027 році; дослідження зиміслецелу досі значиться як таке, що набирає учасників, але дату подання заявки не названо. Метод ґрунтується на тому самому принципі, що й [трансплантація донорських острівцевих клітин, яка тихо повернула інсулінонезалежність](/ua/blog/islet-transplant-insulin-independence/) невеликій кількості людей."
       },
       {
         "t": "p",
@@ -301,11 +301,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Інша половина галузі намагається взагалі зупинити атаку імунної системи на бета-клітини. Саме тут — єдина схвалена терапія, що змінює перебіг хвороби: теплізумаб (TZIELD). У людей із високим ризиком — яких виявляють через скринінг на антитіла, часто це родичі людини з діабетом 1 типу, — у дослідженні TN-10 двотижневий курс відклав початок повного діабету приблизно на два роки (за медіаною). За довшого спостереження цей розрив зріс приблизно до 32 місяців — тому NICE говорить про відстрочку майже на три роки. З квітня 2026 року у США його дозволено застосовувати з 1 року, а в липні 2026 року NICE рекомендував його для NHS в Англії та Уельсі людям від 8 років із 2-ю стадією діабету 1 типу. Він не виліковує діабет і не запобігає йому, але це перший препарат, для якого доведено, що він змінює перебіг діабету 1 типу, і він доступний уже зараз."
+        "text": "Інша половина галузі намагається взагалі зупинити атаку імунної системи на бета-клітини. Саме тут — єдина схвалена терапія, що змінює перебіг хвороби: теплізумаб (TZIELD). У людей із високим ризиком — яких виявляють через скринінг на антитіла, часто це родичі людини з діабетом 1 типу, — у дослідженні TN-10 двотижневий курс відклав початок повного діабету приблизно на два роки (за медіаною). За довшого спостереження цей розрив зріс приблизно до 32 місяців — тому NICE говорить про відстрочку майже на три роки. З квітня 2026 року у США його дозволено застосовувати з 1 року (а з червня 2026 року, у межах прискореного схвалення, ще й для сповільнення втрати власного інсуліну в дітей і підлітків 8–17 років із нещодавно діагностованою 3-ю стадією), а в липні 2026 року NICE рекомендував його для NHS в Англії та Уельсі людям від 8 років із 2-ю стадією діабету 1 типу. Він не виліковує діабет і не запобігає йому, але це перший препарат, для якого доведено, що він змінює перебіг діабету 1 типу, і він доступний уже зараз."
       },
       {
         "t": "p",
-        "text": "За ним ідуть інші. Фрексалімаб від Sanofi і, що примітно, давно відома таблетка від артриту під назвою барицитиніб — обидва мають на меті захистити той інсулін, який людина з нещодавнім діагнозом ще має. Барицитиніб особливо цікавий, бо це дешева щоденна таблетка, а не інфузія, і його результати фази 2 виявилися достатньо вагомими, щоб опублікувати їх у New England Journal of Medicine; зараз триває набір на фазу 3. Шведська Diamyd обрала прецизійний підхід — «вакцину», яку вводять у лімфовузол і яка діє лише в людей з певним генотипом. А в Польщі PolTREG перевіряє, чи можуть власні заспокійливі імунні клітини дитини запобігти діабету 1 типу ще до його початку."
+        "text": "За ним ідуть інші. Фрексалімаб від Sanofi і, що примітно, давно відома таблетка від артриту під назвою барицитиніб — обидва мають на меті захистити той інсулін, який людина з нещодавнім діагнозом ще має. Барицитиніб особливо цікавий, бо це дешева щоденна таблетка, а не інфузія, і його результати фази 2 виявилися достатньо вагомими, щоб опублікувати їх у New England Journal of Medicine; зараз триває набір на фазу 3. А в Польщі PolTREG перевіряє, чи можуть власні заспокійливі імунні клітини дитини запобігти діабету 1 типу ще до його початку."
       },
       {
         "t": "h",
@@ -313,7 +313,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Довіра важливіша за галас, тож ось інша сторона. У 2025 році VX-264 від Vertex — інкапсульовану клітинну терапію, розроблену, щоб уникнути пригнічення імунітету — припинили після того, як вона не дала достатньо інсуліну. Імунотерапію IMCY-0098 зупинили через відсутність ефекту. А вирішальне дослідження верапамілу серед дорослих, препарату від тиску, на який колись покладали надію щодо збереження бета-клітин, дало негативний результат (попереднє дослідження серед дітей показало скромний сигнал, тож ідею не поховано остаточно, — але велике дослідження серед дорослих не підтвердило ефекту)."
+        "text": "Довіра важливіша за галас, тож ось інша сторона. У 2025 році VX-264 від Vertex — інкапсульовану клітинну терапію, розроблену, щоб уникнути пригнічення імунітету — припинили після того, як вона не дала достатньо інсуліну. Імунотерапію IMCY-0098 зупинили через відсутність ефекту. У квітні 2026 року шведська Diamyd припинила дослідження фази 3 «вакцини», яку вводять у лімфовузол і яка призначена для людей з певним генотипом, після того як проміжний аналіз не виявив впливу на власне вироблення інсуліну. А основне дослідження верапамілу серед дорослих, препарату від тиску, на який колись покладали надію щодо збереження бета-клітин, дало негативний результат (попереднє дослідження серед дітей показало скромний сигнал, тож ідею не поховано остаточно, — але велике дослідження серед дорослих не підтвердило ефекту)."
       },
       {
         "t": "p",
@@ -329,7 +329,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Ще п’ять набирали учасників у Британії на момент останньої перевірки реєстру: [дослідження заміщення клітин зіміслецелом](https://clinicaltrials.gov/study/NCT04786262), яке працює приблизно в 28 центрах, зокрема британських; [таблетка барицитинібу](https://clinicaltrials.gov/study/NCT07222137) для недавно діагностованих; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), де теплізумаб тестують у недавно діагностованих; [TrialNet](https://clinicaltrials.gov/study/NCT00097292), безкоштовна програма скринінгу для родичів людей із типом 1, британський центр якої — у Бристолі; та [ELSA](https://www.isrctn.com/ISRCTN97974414), безкоштовний скринінг дітей, який проводять лише у Британії. Сьоме, дослідження фрексалімабу FABULINUS, триває, але вже не набирає нових учасників."
+        "text": "Ще п’ять набирали учасників у Британії на момент останньої перевірки реєстру: [дослідження заміщення клітин зиміслецелом](https://clinicaltrials.gov/study/NCT04786262), яке працює приблизно в 28 центрах, зокрема британських; [таблетка барицитинібу](https://clinicaltrials.gov/study/NCT07222332) для недавно діагностованих; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), де теплізумаб тестують у недавно діагностованих; [TrialNet](https://clinicaltrials.gov/study/NCT00097292), безкоштовна програма скринінгу для родичів людей із типом 1, британський центр якої — у Бристолі; та [ELSA](https://www.isrctn.com/ISRCTN97974414), безкоштовний скринінг дітей, який проводять лише у Британії. Сьоме, дослідження фрексалімабу FABULINUS, триває, але вже не набирає нових учасників."
       },
       {
         "t": "p",
@@ -345,7 +345,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Кілька практичних порад. Багато профілактичних досліджень і досліджень раннього втручання (зокрема шлях до теплізумабу) починаються зі скринінгу на автоантитіла, який родичі людей із діабетом 1 типу часто можуть пройти безкоштовно через дослідницькі програми на кшталт TrialNet, а в Європі — ELSA. У досліджень суворі критерії — вік, скільки років ви живете з діабетом, скільки власного інсуліну залишилося — тож не варто втрачати надію, якщо одне не підходить; може підійти інше. І ніколи не припиняйте й не змінюйте поточне лікування заради дослідження, не порадившись із лікарями, які ведуть ваш діабет; покажіть їм сторінку дослідження на прийомі й ухваліть рішення разом."
+        "text": "Кілька практичних порад. Багато профілактичних досліджень і досліджень раннього втручання (зокрема шлях до теплізумабу) починаються зі скринінгу на автоантитіла, який родичі людей із діабетом 1 типу часто можуть пройти безкоштовно через дослідницькі програми на кшталт TrialNet, а у Британії — ELSA. У досліджень суворі критерії — вік, скільки років ви живете з діабетом, скільки власного інсуліну залишилося — тож не варто втрачати надію, якщо одне не підходить; може підійти інше. І ніколи не припиняйте й не змінюйте поточне лікування заради дослідження, не порадившись із лікарями, які ведуть ваш діабет; покажіть їм сторінку дослідження на прийомі й ухваліть рішення разом."
       },
       {
         "t": "p",
@@ -364,13 +364,13 @@ export default {
         "items": [
           {
             "claim": "Вирощені в лабораторії острівцеві клітини (зиміслецел) звільнили більшість перших пацієнтів від інсуліну.",
-            "detail": "На етапі фази 1/2 дослідження FORWARD від Vertex, результати якого представили й опублікували в New England Journal of Medicine у червні 2025 року, усі 12 пацієнтів, які отримали повну дозу й за якими спостерігали щонайменше рік, досягли цільового HbA1c і часу в цільовому діапазоні та не мали тяжких гіпоглікемій, а 10 із 12 були повністю інсулінонезалежні на 365-й день. Аналізи проміжні, дослідження фінансує Vertex, і це ще не схвалена терапія. Тепер дослідження (NCT04786262) на етапі фази 3: у січні 2026 року Vertex відклала завершення введення препарату через внутрішній аналіз виробництва, у травні 2026 року повідомила, що аналіз завершено й введення відновлено, і обіцяє оновити строки пізніше у 2026 році.",
-            "cite": "New England Journal of Medicine · результати фази 1/2, червень 2025; оновлення Vertex, 2026",
+            "detail": "На етапі фази 1/2 дослідження FORWARD від Vertex, результати якого представили й опублікували в New England Journal of Medicine у червні 2025 року, усі 12 пацієнтів, які отримали повну дозу й за якими спостерігали щонайменше рік, досягли цільового HbA1c і часу в цільовому діапазоні та не мали тяжких гіпоглікемій, а 10 із 12 були повністю інсулінонезалежні на 365-й день. Аналізи проміжні, дослідження фінансує Vertex, і це ще не схвалена терапія. Тепер дослідження (NCT04786262) на етапі фази 3: у січні 2026 року Vertex відклала завершення введення препарату через внутрішній аналіз виробництва, у травні 2026 року повідомила, що аналіз завершено й введення відновлено, а в листопаді 2026 року заявила, що надасть пріоритет VX-017 — версії для будь-якої групи крові (зиміслецел призначений лише для груп крові A або AB), ключовий етап для якої очікується у 2027 році.",
+            "cite": "New England Journal of Medicine · результати фази 1/2, червень 2025; оновлення Vertex, зокрема результати III кварталу 2026, листопад 2026",
             "url": "https://doi.org/10.1056/NEJMoa2506549"
           },
           {
             "claim": "Теплізумаб — перша й єдина схвалена терапія, що змінює перебіг діабету 1 типу.",
-            "detail": "У людей із ризиком (стадія 2) дослідження TN-10 показало, що він відтерміновує клінічний початок хвороби приблизно на два роки — медіана близько чотирьох років проти двох у групі плацебо в первинному аналізі (49,5 проти 24,9 місяця); за подовженого спостереження різниця становила 32,5 місяця — звідси «майже три роки» в NICE. Наведене тут дослідження PROTECT також показало, що він зберігає вироблення інсуліну в людей із нещодавнім діагнозом. У квітні 2026 року схвалення у США розширили до віку від 1 року.",
+            "detail": "У людей із ризиком (стадія 2) дослідження TN-10 показало, що він відтерміновує клінічний початок хвороби приблизно на два роки — медіана близько чотирьох років проти двох у групі плацебо в первинному аналізі (49,5 проти 24,9 місяця); за подовженого спостереження різниця становила 32,5 місяця — звідси «майже три роки» в NICE. Наведене тут дослідження PROTECT також показало, що він зберігає вироблення інсуліну в людей із нещодавнім діагнозом. У квітні 2026 року схвалення у США розширили до віку від 1 року, а в червні 2026 року FDA надало прискорене схвалення для сповільнення втрати вироблення інсуліну в людей 8–17 років із нещодавно діагностованою 3-ю стадією.",
             "cite": "ClinicalTrials.gov · PROTECT (NCT03875729)",
             "url": "https://clinicaltrials.gov/study/NCT03875729"
           },
@@ -434,7 +434,7 @@ export default {
       },
       {
         "q": "Яке дослідження найближче до того, щоб стати доступним?",
-        "a": "Зиміслецел (VX-880) від Vertex — найбільш просунутий: дослідження FORWARD уже на етапі фази 3, після того як на етапі фази 1/2 перші пацієнти відмовилися від інсуліну. На початку 2026 року введення препарату відклали через перевірку виробництва, а до травня відновили; оновлені строки Vertex обіцяє пізніше у 2026 році, і про подання заявки не повідомлялося, тож за найкращого сценарію реалістично очікувати приблизно 2027 рік або пізніше — якщо більше дослідження буде успішним. Теплізумаб, який відкладає, а не виліковує, уже схвалений і доступний у США."
+        "a": "Зиміслецел (VX-880) від Vertex — найбільш просунутий: дослідження FORWARD уже на етапі фази 3, після того як на етапі фази 1/2 перші пацієнти відмовилися від інсуліну. Але на початку 2026 року введення препарату відклали через перевірку виробництва (до травня його відновили), а в листопаді 2026 року Vertex заявила, що надасть пріоритет VX-017 — новішій версії для будь-якої групи крові, ключові випробування якої планує почати у 2027 році. Дату подання заявки не названо, тож до схваленої клітинної терапії ще роки, а не місяці. Теплізумаб, який відкладає, а не виліковує, уже схвалений у США й рекомендований для NHS."
       },
       {
         "q": "Чи можу я долучитися до дослідження діабету 1 типу?",
@@ -446,7 +446,7 @@ export default {
       },
       {
         "q": "Чи доступні ці дослідження у Великій Британії?",
-        "a": "Так. Сім із двадцяти програм у трекері мають британські центри. Теплізумаб уже не дослідження: NICE рекомендував його для NHS в Англії та Вельсі в липні 2026 року для людей віком від 8 років із 2-ю стадією типу 1. Ще п’ять набирали учасників у Британії на момент останньої перевірки: дослідження зіміслецелу, таблетка барицитинібу, βETA PRESERVE, скринінг TrialNet (британський центр у Бристолі) та ELSA — скринінг дітей, який проводять лише у Британії. У трекері оберіть фільтр країни «Велика Британія» і перевірте статус на сторінці кажного дослідження."
+        "a": "Так. Сім із двадцяти програм у трекері мають британські центри. Теплізумаб уже не дослідження: NICE рекомендував його для NHS в Англії та Вельсі в липні 2026 року для людей віком від 8 років із 2-ю стадією типу 1. Ще п’ять набирали учасників у Британії на момент останньої перевірки: дослідження зиміслецелу, таблетка барицитинібу, βETA PRESERVE, скринінг TrialNet (британський центр у Бристолі) та ELSA — скринінг дітей, який проводять лише у Британії. У трекері оберіть фільтр країни «Велика Британія» і перевірте статус на сторінці кожного дослідження."
       },
       {
         "q": "А теплізумаб — як його отримати?",

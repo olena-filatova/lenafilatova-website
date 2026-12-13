@@ -25,7 +25,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "What the Cincinnati team set out to measure was glucose going into muscle when both insulin and GLUT4 were taken out of the picture. They used isolated muscle from animal models, electrically stimulated it to contract, and fed it a glucose derivative that SGLT-type transporters will carry but GLUT4 will not. Glucose still went in. The uptake was not regulated by insulin, depended on the activity of a sodium pump subunit called Na,K-ATPase-α2, and sat in the t-tubules — the folds that run deep into a muscle fibre. Antibodies against the kidney's SGLT2 transporter recognised something there, which is where the name came from."
+        "text": "What the Cincinnati team set out to measure was glucose going into muscle when both insulin and GLUT4 were taken out of the picture. They used isolated muscle from animal models, electrically stimulated it to contract, and fed it a glucose derivative that SGLT-type transporters will carry but GLUT4 will not. Glucose still went in. The uptake was not regulated by insulin, depended on the activity of a sodium pump subunit called Na,K-ATPase-α2, and sat in the t-tubules — the folds that run deep into a muscle fibre. Antibodies against the kidney's SGLT2 transporter recognised something there — one of several SGLT-like properties that gave the pathway its name."
       },
       {
         "t": "p",
@@ -41,7 +41,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "The work is also in isolated muscle from animals, and the university's announcement does not say whether the animals were male, female or both. There is no human tissue in it, no clinical trial, and nothing about women specifically — worth saying plainly, because a result in stimulated mouse muscle tells you about a mechanism, not about a 48-year-old's HbA1c. Some coverage has reached for the idea of freeing people from insulin. No researcher quoted says that, and nothing in this work bears on type 1 diabetes, where the problem is that the insulin-producing cells are gone."
+        "text": "The work is also in isolated muscle from male and female mice. The only human material is a few stained sections of thigh muscle, which the authors say do not show that the pathway carries glucose in people. There is no clinical trial and nothing about women specifically — worth saying plainly, because a result in stimulated mouse muscle tells you about a mechanism, not about a 48-year-old's HbA1c. Some coverage has reached for the idea of freeing people from insulin. No researcher quoted says that, and nothing in this work bears on type 1 diabetes, where the problem is that the insulin-producing cells are gone."
       },
       {
         "t": "p",
@@ -56,15 +56,15 @@ export default {
         "items": [
           {
             "claim": "The pathway is independent of both insulin and GLUT4, and its protein has not been identified.",
-            "detail": "The University of Cincinnati describes mSGLT as a 'newly identified pathway' rather than a known transporter. Reported properties: uptake is not regulated by insulin, requires Na,K-ATPase-α2 activity, transports a glucose derivative handled by SGLTs but not by GLUT4, shares antigenicity with kidney SGLT2, and localises to muscle t-tubules. The release states that researchers 'will now work to identify the specific protein responsible', and quotes the senior author saying studies are under way to identify the gene and protein at the molecular level.",
-            "cite": "University of Cincinnati · News release, 19 November 2026",
+            "detail": "The University of Cincinnati describes mSGLT as a 'newly identified pathway' rather than a known transporter. The paper's abstract lists its properties: uptake is not regulated by insulin, requires Na,K-ATPase-α2 activity, transports a glucose derivative handled by SGLTs but not by GLUT4, shares antigenicity with kidney SGLT2, and localises to muscle t-tubules. The release states that researchers 'will now work to identify the specific protein responsible', and quotes the senior author saying studies are under way to identify the gene and protein at the molecular level.",
+            "cite": "University of Cincinnati · News release, 19 November 2026; Norman et al., Communications Biology, 2026",
             "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
           },
           {
-            "claim": "The experiments used isolated muscle from animal models with electrically stimulated contractions. No human work is reported.",
-            "detail": "The team measured uptake in isolated muscles from animal models, using electrical stimulation to mimic working muscle and glucose derivatives carried by SGLT-type transporters but not GLUT4. A new measurement technique using inductively coupled plasma mass spectrometry was developed with the Mount Sinai laboratory. The species is not named in the release; secondary coverage describes mouse models. No human tissue, cells, participants or trial are mentioned, and the sex of the animals is not reported. Funding came from the National Institutes of Health, the UC College of Medicine and private philanthropy.",
-            "cite": "University of Cincinnati · News release, 19 November 2026",
-            "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
+            "claim": "The experiments used isolated mouse muscle with electrically stimulated contractions. Human muscle appears only as stained tissue sections.",
+            "detail": "The team measured uptake in isolated muscles from animal models, using electrical stimulation to mimic working muscle and glucose derivatives carried by SGLT-type transporters but not GLUT4. A new measurement technique using inductively coupled plasma mass spectrometry was developed with the Mount Sinai laboratory. The release says only 'animal models'; the paper names adult male and female C57BL/6 mice. The paper also stained sections of human thigh muscle (vastus lateralis) with the same antibodies, and its authors state that this does not show functional glucose transport in human muscle. There are no human participants and no trial. Funding came from the National Institutes of Health, the UC College of Medicine and private philanthropy.",
+            "cite": "Norman et al. · Communications Biology, 19 November 2026; University of Cincinnati news release",
+            "url": "https://www.nature.com/articles/s42003-026-10848-y"
           },
           {
             "claim": "The muscle figures: about 40% of body mass, up to 90% of ingested glucose after a meal, up to 100 times that rate during contraction.",
@@ -79,8 +79,8 @@ export default {
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4816200/"
           },
           {
-            "claim": "The paper itself is behind a login.",
-            "detail": "The study is published in Communications Biology and linked from the university's release. The article page requires a Nature sign-in or institutional access, so the figures above are taken from the university's own announcement rather than from the paper's results. The release does not give the paper's title, volume or publication date.",
+            "claim": "The paper is open access.",
+            "detail": "The study, 'Insulin-independent glucose uptake into mouse skeletal muscle by a sodium/glucose linked transporter' by Norman and colleagues, was published in Communications Biology (volume 9, article 1547) on 19 November 2026 and is free to read. The muscle figures above (40%, 90%, 100 times) come from the university's announcement, not from the paper. The abstract adds that muscle does not express a full-length SGLT2 gene transcript and that mSGLT responds only weakly to SGLT2-specific inhibitors, so it is not simply kidney SGLT2 turning up in muscle.",
             "cite": "Communications Biology · Nature Portfolio",
             "url": "https://www.nature.com/articles/s42003-026-10848-y"
           }
@@ -139,7 +139,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Команда з Цинциннаті поставила собі за мету виміряти, скільки глюкози надходить у м’яз, коли виключено й інсулін, і GLUT4. Вони брали ізольований м’яз тварин, електрично стимулювали його до скорочення й давали похідну глюкози, яку транспортери типу SGLT переносять, а GLUT4 — ні. Глюкоза все одно надходила. Це поглинання не регулювалося інсуліном, залежало від активності субодиниці натрієвого насоса Na,K-АТФази α2 і було зосереджене в Т-трубочках — складках, що заходять глибоко в м’язове волокно. Антитіла проти ниркового транспортера SGLT2 щось там розпізнали — звідси й назва."
+        "text": "Команда з Цинциннаті поставила собі за мету виміряти, скільки глюкози надходить у м’яз, коли виключено й інсулін, і GLUT4. Вони брали ізольований м’яз тварин, електрично стимулювали його до скорочення й давали похідну глюкози, яку транспортери типу SGLT переносять, а GLUT4 — ні. Глюкоза все одно надходила. Це поглинання не регулювалося інсуліном, залежало від активності субодиниці натрієвого насоса Na,K-АТФази α2 і було зосереджене в Т-трубочках — складках, що заходять глибоко в м’язове волокно. Антитіла проти ниркового транспортера SGLT2 щось там розпізнали — це одна з кількох SGLT-подібних властивостей, що дали шляху назву."
       },
       {
         "t": "p",
@@ -155,7 +155,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "До того ж роботу виконано на ізольованому м’язі тварин, і в оголошенні університету не сказано, були то самці, самиці чи і ті, й ті. Людської тканини в ній немає, клінічного дослідження немає, і про жінок окремо не йдеться — це варто сказати прямо, бо результат у стимульованому м’язі мишей розповідає про механізм, а не про HbA1c 48-річної жінки. Деякі медіа вже заговорили про звільнення людей від інсуліну. Жоден із процитованих дослідників цього не каже, і до діабету 1 типу ця робота не має стосунку: там проблема в тому, що клітин, які виробляють інсулін, уже немає."
+        "text": "До того ж роботу виконано на ізольованому м’язі мишей обох статей. Єдиний людський матеріал у ній — кілька забарвлених зрізів м’яза стегна, і автори прямо пишуть, що це не доводить, ніби цей шлях переносить глюкозу в людському м’язі. Клінічного дослідження немає, і про жінок окремо не йдеться — це варто сказати прямо, бо результат у стимульованому м’язі мишей розповідає про механізм, а не про HbA1c 48-річної жінки. Деякі медіа вже заговорили про звільнення людей від інсуліну. Жоден із процитованих дослідників цього не каже, і до діабету 1 типу ця робота не має стосунку: там проблема в тому, що клітин, які виробляють інсулін, уже немає."
       },
       {
         "t": "p",
@@ -170,15 +170,15 @@ export default {
         "items": [
           {
             "claim": "Шлях не залежить ні від інсуліну, ні від GLUT4, а його білок досі не визначено.",
-            "detail": "Університет Цинциннаті описує mSGLT саме як «нещодавно виявлений шлях», а не як відомий транспортер. Заявлені властивості: поглинання не регулюється інсуліном, потребує активності Na,K-АТФази α2, переносить похідну глюкози, яку обслуговують SGLT, але не GLUT4, має спільну антигенність із нирковим SGLT2 і локалізується в T-трубочках м’яза. У релізі зазначено, що дослідники «тепер працюватимуть над визначенням конкретного білка», і наведено слова старшої авторки про те, що дослідження з пошуку гена й білка на молекулярному рівні вже тривають.",
-            "cite": "Університет Цинциннаті · Пресреліз, 19 листопада 2026",
+            "detail": "Університет Цинциннаті описує mSGLT саме як «нещодавно виявлений шлях», а не як відомий транспортер. Властивості за анотацією статті: поглинання не регулюється інсуліном, потребує активності Na,K-АТФази α2, переносить похідну глюкози, яку обслуговують SGLT, але не GLUT4, має спільну антигенність із нирковим SGLT2 і локалізується в T-трубочках м’яза. У релізі зазначено, що дослідники «тепер працюватимуть над визначенням конкретного білка», і наведено слова старшої авторки про те, що дослідження з пошуку гена й білка на молекулярному рівні вже тривають.",
+            "cite": "Університет Цинциннаті · Пресреліз, 19 листопада 2026; Norman et al., Communications Biology, 2026",
             "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
           },
           {
-            "claim": "Експерименти проводили на ізольованому м’язі тварин з електрично стимульованими скороченнями. Робіт на людях не описано.",
-            "detail": "Команда вимірювала поглинання в ізольованих м’язах тварин, застосовуючи електричну стимуляцію, щоб відтворити працюючий м’яз, і похідні глюкози, які переносять транспортери типу SGLT, але не GLUT4. Нову методику вимірювання на основі мас-спектрометрії з індуктивно зв’язаною плазмою розробили разом із лабораторією Mount Sinai. Вид тварин у релізі не названо; у вторинних публікаціях ідеться про мишей. Людської тканини, клітин, учасників чи клінічного дослідження не згадано, стать тварин не повідомлено. Фінансування: Національні інститути здоров’я США, Медичний коледж UC і приватна філантропія.",
-            "cite": "Університет Цинциннаті · Пресреліз, 19 листопада 2026",
-            "url": "https://www.uc.edu/news/articles/2026/11/uc-insulin-independent-glucose-uptake-muscle.html"
+            "claim": "Експерименти проводили на ізольованому м’язі мишей з електрично стимульованими скороченнями. Людський м’яз з’являється лише у вигляді забарвлених зрізів тканини.",
+            "detail": "Команда вимірювала поглинання в ізольованих м’язах тварин, застосовуючи електричну стимуляцію, щоб відтворити працюючий м’яз, і похідні глюкози, які переносять транспортери типу SGLT, але не GLUT4. Нову методику вимірювання на основі мас-спектрометрії з індуктивно зв’язаною плазмою розробили разом із лабораторією Mount Sinai. У релізі сказано лише «тваринні моделі»; у статті названо дорослих мишей C57BL/6 обох статей. Також у статті забарвили тими самими антитілами зрізи людського м’яза стегна (vastus lateralis), і автори прямо зазначають, що це не доводить функціонального транспорту глюкози в людському м’язі. Учасників-людей і клінічного дослідження немає. Фінансування: Національні інститути здоров’я США, Медичний коледж UC і приватна філантропія.",
+            "cite": "Norman et al. · Communications Biology, 19 листопада 2026; пресреліз Університету Цинциннаті",
+            "url": "https://www.nature.com/articles/s42003-026-10848-y"
           },
           {
             "claim": "Цифри про м’яз: близько 40% маси тіла, до 90% з’їденої глюкози після їжі, до 100 разів вища швидкість під час скорочення.",
@@ -193,8 +193,8 @@ export default {
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4816200/"
           },
           {
-            "claim": "Сама стаття доступна лише після входу в акаунт.",
-            "detail": "Дослідження опубліковане в Communications Biology, і на неї є посилання в релізі університету. Сторінка статті вимагає входу в Nature або інституційного доступу, тому наведені вище цифри взято з оголошення університету, а не з розділу результатів статті. Реліз не наводить ні назви статті, ні номера тому, ні дати публікації.",
+            "claim": "Стаття у відкритому доступі.",
+            "detail": "Дослідження «Insulin-independent glucose uptake into mouse skeletal muscle by a sodium/glucose linked transporter» (Норман і співавтори) опубліковане в Communications Biology (том 9, стаття 1547) 19 листопада 2026 року, і його можна прочитати безкоштовно. Наведені вище цифри про м’яз (40%, 90%, у 100 разів) взято з оголошення університету, а не зі статті. В анотації також сказано, що в м’язі немає повноцінного транскрипту гена SGLT2 і що mSGLT лише слабко реагує на специфічні інгібітори SGLT2, тож це не просто нирковий SGLT2, що опинився в м’язі.",
             "cite": "Communications Biology · Nature Portfolio",
             "url": "https://www.nature.com/articles/s42003-026-10848-y"
           }

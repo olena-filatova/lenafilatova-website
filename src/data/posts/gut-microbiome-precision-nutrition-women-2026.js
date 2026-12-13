@@ -25,11 +25,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "What’s newer is the “precision” angle. Researchers are combining multi-omics data (reading the genes, proteins and metabolites of the microbiome) with AI to map how one person’s gut community differs from another’s, and why the same diet can produce different results in different people. The review also points to a measure called the Dietary Index for Gut Microbiota (DI-GM) — essentially a score for how gut-friendly your eating pattern is — which, in observational data, higher-scoring diets have been associated with lower rates of some women’s health conditions, including female infertility and pelvic inflammatory disease."
+        "text": "What’s newer is the “precision” angle. Researchers are combining multi-omics data (reading the genes, proteins and metabolites of the microbiome) with AI to map how one person’s gut community differs from another’s, and why the same diet can produce different results in different people. Separately from the review, researchers have been testing a measure called the Dietary Index for Gut Microbiota (DI-GM) — essentially a score for how gut-friendly your eating pattern is. In cross-sectional studies of US survey data, women with higher scores were less likely to report some women’s health conditions, including infertility and pelvic inflammatory disease."
       },
       {
         "t": "p",
-        "text": "A note on how firmly to hold all this: this is a narrative review, not a clinical trial. It synthesises existing research and explains mechanisms rather than testing a diet head-to-head, and several of the human links (like the DI-GM associations) come from observational studies, which can show a pattern but not prove cause. The sensible takeaway isn’t a supplement or a test — it’s the least surprising advice in nutrition: eat a wide range of plants, lean into fibre and a Mediterranean-style pattern, and go easy on ultra-processed food. For women in perimenopause, when weight and inflammation often shift, that’s a foundation worth having regardless of what the microbiome science settles on next."
+        "text": "A note on how firmly to hold all this: this is a narrative review, not a clinical trial. It synthesises existing research and explains mechanisms rather than testing a diet head-to-head, and several of the human links it draws on, like the separate DI-GM findings, come from observational studies, which can show a pattern but not prove cause. The authors themselves conclude that current evidence does not support routine clinical use of microbiome-based precision nutrition. The sensible takeaway isn’t a supplement or a test — it’s the least surprising advice in nutrition: eat a wide range of plants, lean into fibre and a Mediterranean-style pattern, and go easy on ultra-processed food. For women in perimenopause, when weight and inflammation often shift, that’s a foundation worth having regardless of what the microbiome science settles on next."
       },
       {
         "t": "h",
@@ -40,9 +40,21 @@ export default {
         "items": [
           {
             "claim": "Fibre-rich, Mediterranean-style diets support a healthier gut microbiome and SCFA production.",
-            "detail": "A 2026 narrative review in Frontiers in Microbiology (“Precision nutrition targeting the gut microbiota for weight management: mechanisms and applications”) concludes that diets high in fibre or resembling the Mediterranean pattern favourably modulate gut microbiota composition, promote beneficial bacteria and enhance short-chain fatty acid production — supporting weight regulation and lower inflammation — whereas Western ultra-processed diets reduce microbial diversity. It also describes emerging use of multi-omics and AI to personalise nutrition, and notes that a higher Dietary Index for Gut Microbiota (DI-GM) score has been associated with reduced risk of some conditions, including female infertility and pelvic inflammatory disease. As a review, it summarises mechanisms and existing (often observational) evidence rather than reporting a new randomised trial.",
+            "detail": "A 2026 narrative review in Frontiers in Microbiology (“Precision nutrition targeting the gut microbiota for weight management: mechanisms and applications”) concludes that diets high in fibre or resembling the Mediterranean pattern favourably modulate gut microbiota composition, promote beneficial bacteria and enhance short-chain fatty acid production — supporting weight regulation and lower inflammation — whereas Western ultra-processed diets reduce microbial diversity. It also describes emerging use of multi-omics and AI to personalise nutrition, while concluding that current evidence does not yet support routine clinical application. As a review, it summarises mechanisms and existing (often observational) evidence rather than reporting a new randomised trial.",
             "cite": "Frontiers in Microbiology · Narrative review, 2026",
             "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1806152/full"
+          },
+          {
+            "claim": "Higher DI-GM scores were linked to lower odds of self-reported infertility.",
+            "detail": "A cross-sectional analysis of 8,910 US women aged 20–45 in the NHANES 2013–2018 survey found each one-point higher Dietary Index for Gut Microbiota (DI-GM) score was associated with lower odds of self-reported infertility (adjusted OR 0.89). Being a one-off snapshot, it cannot show that the diet caused the difference.",
+            "cite": "Cheng et al. · Frontiers in Nutrition, 2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40256166/"
+          },
+          {
+            "claim": "Higher DI-GM scores were linked to lower odds of pelvic inflammatory disease.",
+            "detail": "A cross-sectional analysis of 4,539 US women aged 18–59 in NHANES 2013–2018 found higher DI-GM scores were associated with lower odds of reported pelvic inflammatory disease (adjusted OR 0.87 per point). Like the infertility study, it shows an association, not cause.",
+            "cite": "Bao et al. · Food Science & Nutrition, 2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41728037/"
           }
         ]
       },
@@ -108,11 +120,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Новим є акцент на «точності». Дослідники поєднують дані мультиоміки (читання генів, білків і метаболітів мікробіому) зі штучним інтелектом, щоб зрозуміти, чим мікробна спільнота кишківника однієї людини відрізняється від спільноти іншої та чому та сама дієта дає різні результати в різних людей. Огляд також згадує показник під назвою Дієтичний індекс для мікробіоти кишківника (DI-GM) — по суті, оцінку того, наскільки ваш раціон корисний для кишківника. У спостережних даних вищі його значення пов’язували з нижчою частотою деяких жіночих захворювань, зокрема безпліддя та запальних захворювань органів малого таза."
+        "text": "Новим є акцент на «точності». Дослідники поєднують дані мультиоміки (читання генів, білків і метаболітів мікробіому) зі штучним інтелектом, щоб зрозуміти, чим мікробна спільнота кишківника однієї людини відрізняється від спільноти іншої та чому та сама дієта дає різні результати в різних людей. Окремо від цього огляду дослідники вивчають показник під назвою Дієтичний індекс для мікробіоти кишківника (DI-GM) — по суті, оцінку того, наскільки ваш раціон корисний для кишківника. У поперечних дослідженнях на основі даних американського національного опитування жінки з вищими балами рідше повідомляли про деякі жіночі захворювання, зокрема безпліддя та запальні захворювання органів малого таза."
       },
       {
         "t": "p",
-        "text": "Кілька слів про те, наскільки впевнено на це можна спиратися: це наративний огляд, а не клінічне дослідження. Він узагальнює наявні дані й пояснює механізми, а не порівнює дієти безпосередньо, і чимало зв’язків у людей (як-от асоціації DI-GM) походять зі спостережних досліджень, які показують закономірність, але не доводять причинно-наслідкового зв’язку. Розумний висновок — не добавка й не тест, а найменш несподівана порада в харчуванні: споживайте якомога різноманітнішу рослинну їжу, робіть ставку на клітковину й середземноморський тип харчування, а ультраоброблених продуктів їжте менше. Для жінок у перименопаузі, коли вага й запалення часто змінюються, це надійна основа незалежно від того, до яких висновків наука про мікробіом дійде далі."
+        "text": "Кілька слів про те, наскільки впевнено на це можна спиратися: це наративний огляд, а не клінічне дослідження. Він узагальнює наявні дані й пояснює механізми, а не порівнює дієти безпосередньо, і чимало зв’язків у людей, на які він спирається, як і окремі дані про DI-GM, походять зі спостережних досліджень, які показують закономірність, але не доводять причинно-наслідкового зв’язку. Самі автори доходять висновку, що наявні докази поки не підтримують рутинного клінічного застосування точного харчування на основі мікробіому. Розумний висновок — не добавка й не тест, а найменш несподівана порада в харчуванні: споживайте якомога різноманітнішу рослинну їжу, робіть ставку на клітковину й середземноморський тип харчування, а ультраоброблених продуктів їжте менше. Для жінок у перименопаузі, коли вага й запалення часто змінюються, це надійна основа незалежно від того, до яких висновків наука про мікробіом дійде далі."
       },
       {
         "t": "h",
@@ -123,9 +135,21 @@ export default {
         "items": [
           {
             "claim": "Багаті на клітковину дієти середземноморського типу підтримують здоровіший мікробіом і вироблення КЛЖК.",
-            "detail": "Наративний огляд 2026 року у Frontiers in Microbiology («Точне харчування, спрямоване на мікробіоту кишківника для контролю ваги: механізми та застосування») робить висновок, що раціони з високим вмістом клітковини або схожі на середземноморський тип сприятливо змінюють склад мікробіоти кишківника, сприяють корисним бактеріям і посилюють вироблення коротколанцюгових жирних кислот, що сприяє регуляції ваги та зменшенню запалення, тоді як західні ультраоброблені дієти знижують мікробне різноманіття. Він також описує застосування мультиоміки та ШІ для персоналізації харчування й зазначає, що вищий бал Дієтичного індексу для мікробіоти кишківника (DI-GM) пов’язували зі зниженим ризиком деяких станів, зокрема жіночого безпліддя та запальних захворювань органів малого таза. Оскільки це огляд, він узагальнює механізми та наявні (часто спостережні) докази, а не повідомляє про нове рандомізоване дослідження.",
+            "detail": "Наративний огляд 2026 року у Frontiers in Microbiology («Точне харчування, спрямоване на мікробіоту кишківника для контролю ваги: механізми та застосування») робить висновок, що раціони з високим вмістом клітковини або схожі на середземноморський тип сприятливо змінюють склад мікробіоти кишківника, сприяють корисним бактеріям і посилюють вироблення коротколанцюгових жирних кислот, що сприяє регуляції ваги та зменшенню запалення, тоді як західні ультраоброблені дієти знижують мікробне різноманіття. Він також описує застосування мультиоміки та ШІ для персоналізації харчування, водночас доходячи висновку, що наявні докази поки не підтримують рутинного клінічного застосування. Оскільки це огляд, він узагальнює механізми та наявні (часто спостережні) докази, а не повідомляє про нове рандомізоване дослідження.",
             "cite": "Frontiers in Microbiology · Наративний огляд, 2026",
             "url": "https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2026.1806152/full"
+          },
+          {
+            "claim": "Вищі бали DI-GM пов’язували з меншою ймовірністю безпліддя за самозвітом.",
+            "detail": "Поперечний аналіз даних 8 910 американських жінок віком 20–45 років з опитування NHANES 2013–2018 показав, що кожен додатковий бал Дієтичного індексу для мікробіоти кишківника (DI-GM) асоціювався з меншими шансами повідомити про безпліддя (скориговане ВШ 0,89). Це одномоментний зріз, тож він не доводить, що різницю спричинило харчування.",
+            "cite": "Cheng et al. · Frontiers in Nutrition, 2025",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/40256166/"
+          },
+          {
+            "claim": "Вищі бали DI-GM пов’язували з меншою ймовірністю запальних захворювань органів малого таза.",
+            "detail": "Поперечний аналіз даних 4 539 американських жінок віком 18–59 років з NHANES 2013–2018 показав, що вищі бали DI-GM асоціювалися з меншими шансами мати запальні захворювання органів малого таза (скориговане ВШ 0,87 на бал). Як і дослідження про безпліддя, воно показує зв’язок, а не причину.",
+            "cite": "Bao et al. · Food Science & Nutrition, 2026",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/41728037/"
           }
         ]
       },
