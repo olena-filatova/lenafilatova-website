@@ -297,6 +297,24 @@
       ]
     ]
   },
+  "/images/cbt-for-insomnia-perimenopause.jpg": {
+    "w": 1600,
+    "h": 900,
+    "avif": [
+      [
+        480,
+        "/images/v/cbt-for-insomnia-perimenopause-480.avif"
+      ],
+      [
+        800,
+        "/images/v/cbt-for-insomnia-perimenopause-800.avif"
+      ],
+      [
+        1200,
+        "/images/v/cbt-for-insomnia-perimenopause-1200.avif"
+      ]
+    ]
+  },
   "/images/cgm-sensor-skin-reactions.jpg": {
     "w": 1600,
     "h": 900,
