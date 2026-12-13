@@ -127,6 +127,7 @@ export const TAGS = [
     key: 'cortisol', group: 'hormones',
     en: 'Cortisol', ua: 'Кортизол',
     posts: [
+      'hidden-high-cortisol-type-2-diabetes',
       'zone-2-or-hiit-after-40',
       'does-weight-training-raise-blood-sugar',
       'cortisol-belly-perimenopause',
@@ -198,6 +199,7 @@ export const TAGS = [
     key: 'type-2-diabetes', group: 'diabetes',
     en: 'Type 2 diabetes', ua: 'Цукровий діабет 2 типу',
     posts: [
+      'hidden-high-cortisol-type-2-diabetes',
       'creatine-women-over-40',
       'frozen-shoulder-diabetes',
       'endometriosis-type-2-diabetes-risk',
@@ -233,6 +235,7 @@ export const TAGS = [
     key: 'insulin-resistance', group: 'diabetes',
     en: 'Insulin resistance', ua: 'Інсулінорезистентність',
     posts: [
+      'hidden-high-cortisol-type-2-diabetes',
       'alcohol-and-blood-sugar',
       'zone-2-or-hiit-after-40',
       'night-sweats-or-hypo',
@@ -302,6 +305,7 @@ export const TAGS = [
     key: 'medication', group: 'treatment',
     en: 'Medication & side effects', ua: 'Ліки та побічні ефекти',
     posts: [
+      'hidden-high-cortisol-type-2-diabetes',
       'oral-minoxidil-for-womens-hair-loss',
       'hrt-type-1-diabetes-evidence',
       'extended-release-minoxidil-female-hair-loss',
@@ -574,6 +578,7 @@ export const TAGS = [
     key: 'women-in-research', group: 'research',
     en: 'Women in research', ua: 'Жінки в дослідженнях',
     posts: [
+      'hidden-high-cortisol-type-2-diabetes',
       'glp1-what-we-know',
       'endometriosis-type-2-diabetes-risk',
       'type2-diabetes-women-under-40-sex-bias',

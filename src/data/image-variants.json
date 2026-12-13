@@ -999,6 +999,24 @@
       ]
     ]
   },
+  "/images/hidden-high-cortisol-type-2-diabetes.jpg": {
+    "w": 1600,
+    "h": 900,
+    "avif": [
+      [
+        480,
+        "/images/v/hidden-high-cortisol-type-2-diabetes-480.avif"
+      ],
+      [
+        800,
+        "/images/v/hidden-high-cortisol-type-2-diabetes-800.avif"
+      ],
+      [
+        1200,
+        "/images/v/hidden-high-cortisol-type-2-diabetes-1200.avif"
+      ]
+    ]
+  },
   "/images/higher-protein-postmenopausal-bone-muscle.jpg": {
     "w": 1200,
     "h": 676,
