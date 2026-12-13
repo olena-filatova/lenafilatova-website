@@ -1,7 +1,6 @@
 export default {
   "slug": "acog-menopause-guideline-2026",
   "date": "2026-11-28",
-  "featured": true,
   "image": "/images/acog-menopause-guideline-2026.jpg",
   "cats": [
     "perimenopause"
