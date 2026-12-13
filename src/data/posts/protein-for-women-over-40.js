@@ -1,7 +1,7 @@
 export default {
   "slug": "protein-for-women-over-40",
   "date": "2026-07-04",
-  "updated": "2026-11-28",
+  "updated": "2026-12-09",
   "image": "/images/protein-for-women-over-40.jpg",
   "cats": [
     "nutrition"
@@ -11,7 +11,7 @@ export default {
     "imageAlt": "A woman lifting a scoop of protein powder out of a shaker bottle.",
     "title": "Protein for women over 40: how much do you actually need?",
     "excerpt": "Why the UK guideline of 0.75g/kg falls short after 40 — and the protein targets that actually protect muscle, energy and blood sugar.",
-    "meta": "4 July 2026 · updated 28 November 2026 · 13 min read",
+    "meta": "4 July 2026 · updated 9 December 2026 · 15 min read",
     "lead": "Getting enough protein after 40 is one of the most consistent things I hear women struggle with — and one of the things that made the biggest difference to my own energy and blood sugar stability. Here’s what the evidence says, and what works in practice.",
     "seoTitle": "How Much Protein Do Women Over 40 Need? A UK Guide",
     "metaDesc": "The UK RNI is 0.75g/kg — about 45g a day. Why that is a floor and not a target after 40, and the protein numbers that protect muscle, energy and blood sugar.",
@@ -261,6 +261,22 @@ export default {
       },
       {
         "t": "h",
+        "text": "If you're on a GLP-1"
+      },
+      {
+        "t": "p",
+        "text": "Everything above applies to you too, and it applies harder. The weight-loss injections work by making you eat less, and when anyone loses weight quickly some of what goes is muscle as well as fat. In trials of the general adult population [most of what comes off a GLP-1 is fat rather than muscle](/blog/glp1-weight-loss-drugs-fat-not-muscle/), which is more reassuring than the headlines — but those trials were not designed around women in their forties and fifties, who are already losing muscle to age and falling oestrogen before any drug is involved. [Three trials are now testing whether lifting weights protects it](/blog/glp1-muscle-loss-midlife-women-trials/), which tells you how much of the standard advice is still assumption."
+      },
+      {
+        "t": "p",
+        "text": "The practical problem is that the medication removes the appetite you would need to hit a protein target. Nausea and early fullness make solid, protein-dense food — chicken, steak, eggs — the hardest thing on the plate, at exactly the point you need more of it. A survey of 213 UK adults using these medications, published in November 2026, found two in three said they had been given no dietary protein advice at all when their prescription started, and two in three struggled to eat solid protein foods. Treat those percentages lightly: the survey was commissioned by a company that sells protein powder, the only expert quoted in it works for that company, and no method or questionnaire was published. But the direction is hard to argue with, and it matches what the trials quietly assume someone is telling you."
+      },
+      {
+        "t": "p",
+        "text": "So the target does not change — the same 1.2 to 1.6g per kg, spread across the day — but how you get there probably does. This is the one situation where a shake is not a shortcut but the sensible answer, and the next section is about choosing one. Spread the protein rather than trying to eat it all at dinner, when fullness is worst. And treat the strength training as part of the prescription rather than an optional extra: protein is the material, but resistance work is what decides whether your body puts it into muscle or burns it. If nobody discussed any of this when you were prescribed, that is worth raising at your next review — it is a gap in the pathway, not something you have missed."
+      },
+      {
+        "t": "h",
         "text": "A note on protein shakes"
       },
       {
@@ -349,6 +365,12 @@ export default {
             "detail": "A three-arm randomised controlled trial in Nutrients (29 July 2026) assigned 100 postmenopausal women to Nordic walking with high protein and time-restricted eating (n=36), Nordic walking with time-restricted eating alone (n=33), or a control group (n=31), for twelve weeks; 96 completed. The primary outcome was handgrip strength, with gait speed, five-times chair-stand and lean-mass measures secondary. Grip strength improved in both intervention groups and most in the group that also had the protein, and the group without the protein showed less favourable lean-mass changes. The authors state the findings should be read as differences between intervention packages rather than as evidence for the isolated effect of any single component, and the abstract reports the pattern without effect sizes.",
             "cite": "Nutrients · Three-arm randomised controlled trial, July 2026",
             "url": "https://pubmed.ncbi.nlm.nih.gov/42588093/"
+          },
+          {
+            "claim": "Two in three UK GLP-1 users surveyed said they were given no dietary protein advice when prescribed, and two in three struggle to eat solid protein foods.",
+            "detail": "Survey of 213 UK adults confirmed as active or recent users of prescription GLP-1/GIP medications (Wegovy, Mounjaro, Ozempic), commissioned by the sports nutrition brand Applied Nutrition and issued as a press release on 26 November 2026. Reported findings: 76.5% did not know how much protein they need to maintain lean muscle, 66.2% received no dietary protein advice when prescribed, 11.7% were given specific daily gram targets, 66.7% struggled to eat solid protein-dense foods, 28.6% reported visible loss of muscle tone and 45.1% said their overall daily physical activity had fallen. Read it as a signal about the prescribing pathway rather than as evidence: it is a commercial consumer survey with no published methodology, sampling frame, age or sex breakdown and no peer review; the company sells protein powders and ready-to-drink shakes and reported its own sales of them rising 237% and 88% year-on-year in the same release; and the only expert quoted is its research and development manager.",
+            "cite": "Applied Nutrition · Commissioned consumer survey, press release 26 November 2026",
+            "url": "https://www.prnewswire.co.uk/news-releases/the-muscle-loss-generation-over-75-of-surveyed-uk-glp-1-users-dont-know-how-much-protein-they-need---survey-commissioned-by-applied-nutrition-302955179.html"
           }
         ]
       },
@@ -434,7 +456,7 @@ export default {
     "imageAlt": "Жінка дістає мірну ложку протеїнового порошку з шейкера.",
     "title": "Білок для жінок після 40: скільки насправді потрібно?",
     "excerpt": "Чому британська норма 0,75 г/кг замала після 40 — і які орієнтири білка справді захищають м’язи, енергію та цукор у крові.",
-    "meta": "4 липня 2026 · оновлено 28 листопада 2026 · 13 хв читання",
+    "meta": "4 липня 2026 · оновлено 9 грудня 2026 · 15 хв читання",
     "lead": "Як їсти достатньо білка після 40 — одна з проблем, на які жінки скаржаться мені найчастіше. І одна з речей, що найбільше вплинули на мою власну енергію та стабільність цукру в крові. Ось що каже наука і що працює на практиці.",
     "seoTitle": "Скільки білка потрібно жінкам після 40? Британські норми",
     "metaDesc": "Британська норма — 0,75 г/кг, близько 45 г на добу. Чому це нижня межа, а не орієнтир після 40, і які цифри справді захищають м’язи, енергію та цукор у крові.",
@@ -684,6 +706,22 @@ export default {
       },
       {
         "t": "h",
+        "text": "Якщо ви приймаєте GLP-1"
+      },
+      {
+        "t": "p",
+        "text": "Усе написане вище стосується і вас — і навіть більшою мірою. Ін’єкції для схуднення працюють через те, що ви їсте менше, а коли вага спадає швидко, разом із жиром іде й частина м’язів. У дослідженнях на загальній дорослій популяції [більша частина втраченого на GLP-1 — це жир, а не м’язи](/ua/blog/glp1-weight-loss-drugs-fat-not-muscle/), і це заспокійливіше за заголовки. Але ті дослідження не планували навколо жінок за сорок і за п’ятдесят, які й так втрачають м’язи через вік і спад естрогену ще до будь-яких ліків. [Зараз три дослідження перевіряють, чи захищають їх силові тренування](/ua/blog/glp1-muscle-loss-midlife-women-trials/), — і це показує, скільки у стандартних порадах досі припущень."
+      },
+      {
+        "t": "p",
+        "text": "Практична складність у тому, що ліки прибирають саме той апетит, який потрібен, щоб набрати норму білка. Нудота й раннє відчуття ситості роблять щільну білкову їжу — курку, стейк, яйця — найважчим, що є на тарілці, рівно тоді, коли її треба більше. Опитування 213 дорослих у Британії, які приймають ці препарати, оприлюднене в листопаді 2026 року, показало: двоє з трьох не отримали жодних порад щодо білка, коли їм виписували рецепт, і двоє з трьох мають труднощі з твердою білковою їжею. До цих відсотків варто ставитися обережно: опитування замовила компанія, яка продає протеїнові порошки, єдиний експерт у ньому — її ж співробітник, а методику й анкету ніде не оприлюднили. Але напрям важко заперечити, і він збігається з тим, що дослідження мовчки припускають: ніби вам це хтось пояснив."
+      },
+      {
+        "t": "p",
+        "text": "Отже, ціль не змінюється — ті самі 1,2–1,6 г на кілограм, розподілені протягом дня, — а от спосіб її досягти, найпевніше, зміниться. Це той випадок, коли шейк не є лінивим обхідним шляхом, а є розумною відповіддю, і наступний розділ — саме про те, як його обрати. Розподіляйте білок протягом дня, а не намагайтеся з’їсти все за вечерею, коли ситість найсильніша. І сприймайте силові тренування як частину призначення, а не як необов’язкове доповнення: білок — це матеріал, але саме силова робота вирішує, піде він у м’язи чи згорить. Якщо під час призначення з вами нічого з цього не обговорювали, це варто підняти на наступному прийомі: це прогалина в маршруті лікування, а не ваш недогляд."
+      },
+      {
+        "t": "h",
         "text": "Кілька слів про протеїнові шейки"
       },
       {
@@ -772,6 +810,12 @@ export default {
             "detail": "Трираменне рандомізоване контрольоване дослідження в Nutrients (29 липня 2026) розподілило 100 жінок у постменопаузі на скандинавську ходьбу з високим рівнем білка й обмеженим у часі харчуванням (n=36), скандинавську ходьбу лише з обмеженим у часі харчуванням (n=33) і контрольну групу (n=31) на дванадцять тижнів; завершили 96. Первинним результатом була сила кисті, вторинними — швидкість ходьби на 6 м, час п’яти підйомів зі стільця та показники знежиреної маси. Сила кисті зросла в обох групах втручання і найбільше там, де був білок, а група без білка мала менш сприятливі зміни знежиреної маси. Автори зазначають, що результати слід читати як різницю між цілими комплексами втручань, а не як доказ ізольованого ефекту окремого компонента; розміри ефекту в анотації не наведені.",
             "cite": "Nutrients · Трираменне рандомізоване контрольоване дослідження, липень 2026",
             "url": "https://pubmed.ncbi.nlm.nih.gov/42588093/"
+          },
+          {
+            "claim": "Двоє з трьох опитаних користувачів GLP-1 у Британії не отримали порад щодо білка під час призначення, і двоє з трьох мають труднощі з твердою білковою їжею.",
+            "detail": "Опитування 213 дорослих у Британії, підтверджених як активні або нещодавні користувачі рецептурних препаратів GLP-1/GIP (Wegovy, Mounjaro, Ozempic), замовлене брендом спортивного харчування Applied Nutrition і оприлюднене як пресреліз 26 листопада 2026 року. Наведені результати: 76,5% не знали, скільки білка потрібно для збереження м’язової маси, 66,2% не отримали жодних порад щодо білка під час призначення, 11,7% отримали конкретну денну норму в грамах, 66,7% мають труднощі з твердою білковою їжею, 28,6% помітили втрату м’язового тонусу, а 45,1% — зниження щоденної фізичної активності. Це варто читати як сигнал про прогалину в маршруті призначення, а не як доказ: це комерційне споживче опитування без оприлюдненої методики, вибірки, розподілу за віком і статтю та без рецензування; компанія продає протеїнові порошки й готові шейки і в тому самому релізі повідомила про зростання власних продажів на 237% і 88% за рік; а єдиний експерт, якого цитують, — її ж керівник із досліджень і розробок.",
+            "cite": "Applied Nutrition · Замовлене споживче опитування, пресреліз 26 листопада 2026",
+            "url": "https://www.prnewswire.co.uk/news-releases/the-muscle-loss-generation-over-75-of-surveyed-uk-glp-1-users-dont-know-how-much-protein-they-need---survey-commissioned-by-applied-nutrition-302955179.html"
           }
         ]
       },
