@@ -76,7 +76,7 @@ const gymAt = (() => {
   const blocks = a.blocks || [];
   if (!post.cats?.some((c) => GYM_CATS.includes(c)) || blocks.length < 6) return -1;
   const weight = (b) =>
-    b.t === 'p' || b.t === 'quote' ? (b.text || '').length
+    b.t === 'p' || b.t === 'quote' || b.t === 'answer' ? (b.text || '').length
     : b.t === 'h' ? 60
     : ['img', 'graph', 'table', 'embed'].includes(b.t) ? 500
     : 0;
@@ -249,6 +249,8 @@ const railGuides = (BLOG_RAIL.guides || []).flatMap((x) => {
       if (b.t === 'gym') return <GymbileInline lang={lang} />;
       if (b.t === 'p') return <p set:html={renderInline(b.text, B)} />;
       if (b.t === 'h') return <h2 id={toc.ids.get(i)}>{b.text}</h2>;
+      if (b.t === 'answer')
+        return <div class="answer-box"><p set:html={renderInline(b.text, B)} /></div>;
       if (b.t === 'quote') return <blockquote>{b.text}</blockquote>;
       if (b.t === 'img' || b.t === 'graph')
         return <figure><Picture src={b.src} alt={b.alt} sizes={FIGURE_SIZES} loading="lazy" width={dim(b.src).w} height={dim(b.src).h} />{b.cap && <figcaption>{b.cap}</figcaption>}</figure>;

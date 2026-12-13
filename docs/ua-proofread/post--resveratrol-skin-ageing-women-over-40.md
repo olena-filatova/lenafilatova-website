@@ -1,5 +1,5 @@
 # post--resveratrol-skin-ageing-women-over-40
 
-- Last checked: 2026-10-29
-- PR: (this PR)
-- Notes: Second cycle, 17 fixes. Replaced the sports calque «переграла плацебо» (EN "beat placebo", 4×) with «кращий за плацебо результат» / «перевагу над плацебо»; «рандомізувало … на чотири групи» → «випадковим чином розподілило»; «антиейдж-інгредієнт» → «інгредієнт проти старіння»; «Статистично реально» → «Статистично значуще»; «послужний список» (track record) → «мають кращі результати»; «працюють на спонсора» → «у спонсора»; «показати невдачу» rewritten; «склала» → «становила»; «ледь-ледь» → «майже ні»; one sentence fragment and one ambiguous word order (moisture/elasticity list) fixed; restored "independently" (peer-reviewed) dropped from UA. No numbers, doses or study facts changed.
+- Last checked: 2026-12-10 (third pass; previous 2026-10-29)
+- PR: (this PR — branch `claude/ua-proofread-20261210-0301`)
+- Notes: 8 fixes. Case error «працюють у спонсора або його компанію-наступницю» → «…або в його компанії-наступниці»; «приймали … крем» / «вживала … крем» (you don't take/consume a cream) → «отримували» / «застосовувала»; excerpt restored EN's "— and barely" and kept at 163 chars; «і те, і те» → «і те, й інше»; calques «вкладається в ту саму картину», «прочитання цього дослідження» rewritten; «Приблизно те саме, що й…» → «Приблизно там само, де й…» to match EN. No numbers, links or study facts changed.

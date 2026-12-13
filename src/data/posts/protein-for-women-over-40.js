@@ -2,7 +2,7 @@ export default {
   "slug": "protein-for-women-over-40",
   "date": "2026-07-04",
   "featured": true,
-  "updated": "2026-11-28",
+  "updated": "2026-12-09",
   "image": "/images/protein-for-women-over-40.jpg",
   "cats": [
     "nutrition"
@@ -12,7 +12,7 @@ export default {
     "imageAlt": "A woman lifting a scoop of protein powder out of a shaker bottle.",
     "title": "Protein for women over 40: how much do you actually need?",
     "excerpt": "Why the UK guideline of 0.75g/kg falls short after 40 — and the protein targets that actually protect muscle, energy and blood sugar.",
-    "meta": "4 July 2026 · updated 28 November 2026 · 13 min read",
+    "meta": "4 July 2026 · updated 9 December 2026 · 15 min read",
     "lead": "Getting enough protein after 40 is one of the most consistent things I hear women struggle with — and one of the things that made the biggest difference to my own energy and blood sugar stability. Here’s what the evidence says, and what works in practice.",
     "seoTitle": "How Much Protein Do Women Over 40 Need? A UK Guide",
     "metaDesc": "The UK RNI is 0.75g/kg — about 45g a day. Why that is a floor and not a target after 40, and the protein numbers that protect muscle, energy and blood sugar.",
@@ -158,6 +158,10 @@ export default {
         "text": "What happens if you actually hit it is less certain than the advice implies. The clearest signal in postmenopausal women comes from a Women’s Health Initiative analysis of 3,789 women, where those holding above 1.2g/kg a day had more favourable muscle and bone changes over three years — I’ve gone through [what that analysis can and cannot show](/blog/higher-protein-postmenopausal-bone-muscle/) separately, and it is observational. The most recent randomised evidence, a twelve-week trial in 100 postmenopausal women published in July 2026, added high protein and time-restricted eating to a Nordic walking programme; the group that got the protein did better on lean mass than the group that did not, and the authors still caution that this compares whole packages rather than isolating protein. Which is the honest summary of this entire field: the case for eating more protein after 50 is good, the case for protein instead of lifting is not."
       },
       {
+        "t": "p",
+        "text": "The most direct attempt to answer this for post-menopausal women specifically is a 2024 review in Physiologia, and it is uncomfortable reading for anyone quoting confident numbers. Of the four intervention trials it tabulates that set the guideline figure against something in the 1.2–1.6g/kg range, not one produced a clear advantage for the higher intake: two found no difference at all, one found no effect on lean mass although strength may have been preserved, and one found only minor additional gains in functional capacity. The authors concluded that the evidence in this group is limited and not of high quality, and that what it reliably supports is the 0.8g/kg floor rather than anything above it. It is a narrative review rather than a systematic one, and the trials in it are small and short — but it is the most honest account available of what we know about protein after menopause, as opposed to what we know about older adults in general. I still think the higher range is the better bet, for the reasons above. I just do not think it is settled, and I would rather you heard that from me than from a comments section."
+      },
+      {
         "t": "h",
         "text": "How to actually eat more protein"
       },
@@ -262,6 +266,22 @@ export default {
       },
       {
         "t": "h",
+        "text": "If you're on a GLP-1"
+      },
+      {
+        "t": "p",
+        "text": "Everything above applies to you too, and it applies harder. The weight-loss injections work by making you eat less, and when anyone loses weight quickly some of what goes is muscle as well as fat. In trials of the general adult population [most of what comes off a GLP-1 is fat rather than muscle](/blog/glp1-weight-loss-drugs-fat-not-muscle/), which is more reassuring than the headlines — but those trials were not designed around women in their forties and fifties, who are already losing muscle to age and falling oestrogen before any drug is involved. [Three trials are now testing whether lifting weights protects it](/blog/glp1-muscle-loss-midlife-women-trials/), which tells you how much of the standard advice is still assumption."
+      },
+      {
+        "t": "p",
+        "text": "The practical problem is that the medication removes the appetite you would need to hit a protein target. Nausea and early fullness make solid, protein-dense food — chicken, steak, eggs — the hardest thing on the plate, at exactly the point you need more of it. A survey of 213 UK adults using these medications, published in November 2026, found two in three said they had been given no dietary protein advice at all when their prescription started, and two in three struggled to eat solid protein foods. Treat those percentages lightly: the survey was commissioned by a company that sells protein powder, the only expert quoted in it works for that company, and no method or questionnaire was published. But the direction is hard to argue with, and it matches what the trials quietly assume someone is telling you."
+      },
+      {
+        "t": "p",
+        "text": "So the target does not change — the same 1.2 to 1.6g per kg, spread across the day — but how you get there probably does. This is the one situation where a shake is not a shortcut but the sensible answer, and the next section is about choosing one. Spread the protein rather than trying to eat it all at dinner, when fullness is worst. And treat the strength training as part of the prescription rather than an optional extra: protein is the material, but resistance work is what decides whether your body puts it into muscle or burns it. If nobody discussed any of this when you were prescribed, that is worth raising at your next review — it is a gap in the pathway, not something you have missed."
+      },
+      {
+        "t": "h",
         "text": "A note on protein shakes"
       },
       {
@@ -283,6 +303,22 @@ export default {
       {
         "t": "p",
         "text": "One thing to watch: collagen is often marketed alongside protein powders, but — as [Diatribe’s guide on protein for blood sugar management](https://diatribe.org/diet-and-nutrition/best-proteins-blood-sugar-management) and the broader sports-nutrition literature note — collagen is not a complete protein. It’s missing tryptophan and low in leucine. It has other potential uses, but it can’t replace a proper protein supplement for muscle support."
+      },
+      {
+        "t": "h",
+        "text": "Protein and blood sugar if you have type 1"
+      },
+      {
+        "t": "p",
+        "text": "Protein on its own has to arrive in a fairly large amount before it moves glucose at all. In a study where 27 people with type 1 diabetes drank whey isolate on its own, with no insulin, four hours after their evening meal, loads of 12.5g and 50g produced no significant glucose excursion across five hours of monitoring. At 75g and 100g the pattern changed: glucose sat lower than the water control for the first two hours, then rose from three hours onwards and stayed up to five. That is the shape worth knowing — not a spike, but a slow lift that arrives once you have stopped watching."
+      },
+      {
+        "t": "p",
+        "text": "Protein eaten with carbohydrate is a different matter, and the threshold drops a long way. A systematic review of fourteen studies found that as little as 12.5g of protein in a carbohydrate-containing meal changed the glucose that followed, with the effect landing somewhere between ninety minutes and four hours afterwards, and fat in the same meal making it larger. One trial held carbohydrate constant and added 0 to 75g of protein: glucose ran lower than control in the first hour, which looks like a win, and then ran higher from two and a half hours on — at the 75g end, by about 5mmol/l. A high-protein dinner can read beautifully at the one-hour mark and catch you at hour three."
+      },
+      {
+        "t": "p",
+        "text": "None of this is a reason to eat less protein. It is a reason to know the timing, and to look at the three-to-five-hour window after a big protein meal rather than only at the usual one. There is research on adjusting insulin for high-protein meals, including how to spread it out — but in the trial that found an amount that worked, pushing beyond it caused hypoglycaemia in most of the participants, which is exactly why this belongs with your own diabetes team rather than in an article. If you want the training side of the same question, I have written separately about [eating around training and blood sugar](/blog/eating-around-training-blood-sugar/). Two limits worth stating plainly: these studies ran in people aged seven to forty, so none of them is specifically about women over forty, and they used liquid whey rather than a plate of food."
       },
       {
         "t": "h",
@@ -308,6 +344,30 @@ export default {
             "detail": "A 2025 trial in Frontiers in Nutrition randomised 126 elderly women with sarcopenia to a normal protein intake (0.8g/kg a day) or a moderately high one (1.2g/kg a day) for twelve weeks, tracking them by MRI along with handgrip and knee flexion tests. The higher-protein group came out ahead on both muscle mass composition and function — a direct test of the guideline figure against something nearer the target in this article.",
             "cite": "Frontiers in Nutrition · Randomised trial, 2025",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12104658/"
+          },
+          {
+            "claim": "The evidence for higher protein intakes in post-menopausal women specifically is limited and not of high quality.",
+            "detail": "A narrative review in Physiologia (September 2024) by Black and Matkin-Hussey gathered the observational and intervention evidence on protein, muscle mass and strength in post-menopausal women. Of the four intervention trials it tabulates comparing roughly 0.8g/kg against 1.2–1.6g/kg, two found no significant difference, one found no effect on lean-mass loss with a possible preservation of strength, and one found minor additional improvements in functional capacity. The authors conclude that post-menopausal women should take in at least the RDA of 0.8g/kg, that the dose at each meal may be important, that whey and soy may both offer some benefit to strength, and that overall the evidence is limited and not of high quality. It is a narrative rather than systematic review and the trials in it are small and short, but it is the only synthesis restricted to this group — and its floor sits below the range recommended in this article.",
+            "cite": "Physiologia · Narrative review, 2024",
+            "url": "https://www.mdpi.com/2673-9488/4/3/16"
+          },
+          {
+            "claim": "Protein alone has to reach about 75g before it raises glucose in type 1 diabetes, and the rise then arrives three to five hours later.",
+            "detail": "A randomised study in Diabetic Medicine (2016) gave 27 people with type 1 diabetes on intensive insulin therapy, aged 7–40, six whey isolate drinks containing 0, 12.5, 25, 50, 75 and 100g of protein, plus two glucose drinks, without insulin, four hours after the evening meal, with five hours of continuous glucose monitoring. The 12.5g and 50g loads produced no significant excursion against water. The 75g and 100g loads produced lower excursions than control between 60 and 120 minutes and higher ones between 180 and 300 minutes; against 20g of glucose they produced significantly delayed and sustained rises beginning at three hours. The age range includes adults but is not specific to women over 40, and the protein was liquid whey rather than food.",
+            "cite": "Diabetic Medicine · Randomised crossover study, 2016",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26499756/"
+          },
+          {
+            "claim": "With carbohydrate in the meal, as little as 12.5g of protein changes the glucose that follows.",
+            "detail": "A systematic review in Diabetic Medicine (2019) of 14 studies published between 1992 and 2018. Protein eaten alone produced no glycaemic effect until 75g or more; in a carbohydrate-containing meal, 12.5g or more affected postprandial glucose. Adding fat to a high-protein meal enhanced the response and further increased insulin requirements. The timing of the effect ranged from 90 to 240 minutes after eating. The authors call for better insulin dosing strategies for mixed meals rather than offering a single rule, which is why this article points readers to their own team instead of quoting one.",
+            "cite": "Diabetic Medicine · Systematic review, 2019",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31454430/"
+          },
+          {
+            "claim": "Adding protein to a fixed amount of carbohydrate lowers glucose in the first hour and raises it later, in proportion to the dose.",
+            "detail": "A randomised study in Diabetic Medicine (2017) gave 27 people with type 1 diabetes aged 10–40 a 30g carbohydrate drink daily over five days with 0, 12.5, 25, 50 or 75g of whey protein added, with insulin dosed for the carbohydrate only. Excursions fell significantly as protein rose at the 30- and 60-minute points, showed no relationship at 90 and 120 minutes, and then inverted: from 150 to 300 minutes every protein-added drink produced significantly greater excursions than control, the 75g load averaging around 5mmol/l higher. This is the study behind the warning in this article that a high-protein meal can look fine at one hour.",
+            "cite": "Diabetic Medicine · Randomised crossover study, 2017",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28257160/"
           },
           {
             "claim": "Older adults need roughly 40% more protein than current recommendations allow.",
@@ -350,6 +410,12 @@ export default {
             "detail": "A three-arm randomised controlled trial in Nutrients (29 July 2026) assigned 100 postmenopausal women to Nordic walking with high protein and time-restricted eating (n=36), Nordic walking with time-restricted eating alone (n=33), or a control group (n=31), for twelve weeks; 96 completed. The primary outcome was handgrip strength, with gait speed, five-times chair-stand and lean-mass measures secondary. Grip strength improved in both intervention groups and most in the group that also had the protein, and the group without the protein showed less favourable lean-mass changes. The authors state the findings should be read as differences between intervention packages rather than as evidence for the isolated effect of any single component, and the abstract reports the pattern without effect sizes.",
             "cite": "Nutrients · Three-arm randomised controlled trial, July 2026",
             "url": "https://pubmed.ncbi.nlm.nih.gov/42588093/"
+          },
+          {
+            "claim": "Two in three UK GLP-1 users surveyed said they were given no dietary protein advice when prescribed, and two in three struggle to eat solid protein foods.",
+            "detail": "Survey of 213 UK adults confirmed as active or recent users of prescription GLP-1/GIP medications (Wegovy, Mounjaro, Ozempic), commissioned by the sports nutrition brand Applied Nutrition and issued as a press release on 26 November 2026. Reported findings: 76.5% did not know how much protein they need to maintain lean muscle, 66.2% received no dietary protein advice when prescribed, 11.7% were given specific daily gram targets, 66.7% struggled to eat solid protein-dense foods, 28.6% reported visible loss of muscle tone and 45.1% said their overall daily physical activity had fallen. Read it as a signal about the prescribing pathway rather than as evidence: it is a commercial consumer survey with no published methodology, sampling frame, age or sex breakdown and no peer review; the company sells protein powders and ready-to-drink shakes and reported its own sales of them rising 237% and 88% year-on-year in the same release; and the only expert quoted is its research and development manager.",
+            "cite": "Applied Nutrition · Commissioned consumer survey, press release 26 November 2026",
+            "url": "https://www.prnewswire.co.uk/news-releases/the-muscle-loss-generation-over-75-of-surveyed-uk-glp-1-users-dont-know-how-much-protein-they-need---survey-commissioned-by-applied-nutrition-302955179.html"
           }
         ]
       },
@@ -422,7 +488,7 @@ export default {
       },
       {
         "q": "Does protein affect blood sugar?",
-        "a": "Protein has a much smaller effect on blood glucose than carbohydrates, and it helps slow digestion — which can actually improve blood sugar stability. For people with type 1 diabetes, large amounts of protein without fat can cause a gradual, delayed glucose rise, so monitoring your individual response is sensible."
+        "a": "Protein has a much smaller and slower effect on blood glucose than carbohydrate, and it helps slow digestion — which can actually improve stability. In type 1 diabetes the detail matters: protein on its own has to reach around 75g before it shifts glucose, and the rise then lands three to five hours later rather than straight away. In a meal that also contains carbohydrate, as little as 12.5g of protein changes the curve, and fat makes the effect larger. Watching the three-to-five-hour window after a big protein meal tells you more than the first hour does. Any change to insulin for high-protein meals is one to work out with your diabetes team."
       },
       {
         "q": "What should I look for in a protein powder?",
@@ -435,7 +501,7 @@ export default {
     "imageAlt": "Жінка дістає мірну ложку протеїнового порошку з шейкера.",
     "title": "Білок для жінок після 40: скільки насправді потрібно?",
     "excerpt": "Чому британська норма 0,75 г/кг замала після 40 — і які орієнтири білка справді захищають м’язи, енергію та цукор у крові.",
-    "meta": "4 липня 2026 · оновлено 28 листопада 2026 · 13 хв читання",
+    "meta": "4 липня 2026 · оновлено 9 грудня 2026 · 15 хв читання",
     "lead": "Як їсти достатньо білка після 40 — одна з проблем, на які жінки скаржаться мені найчастіше. І одна з речей, що найбільше вплинули на мою власну енергію та стабільність цукру в крові. Ось що каже наука і що працює на практиці.",
     "seoTitle": "Скільки білка потрібно жінкам після 40? Британські норми",
     "metaDesc": "Британська норма — 0,75 г/кг, близько 45 г на добу. Чому це нижня межа, а не орієнтир після 40, і які цифри справді захищають м’язи, енергію та цукор у крові.",
@@ -581,6 +647,10 @@ export default {
         "text": "Що саме дає досягнення цієї цифри — менш певно, ніж випливає з порад. Найчіткіший сигнал у жінок у постменопаузі дає аналіз Women’s Health Initiative за участю 3 789 жінок: ті, хто тримався вище 1,2 г/кг на добу, мали сприятливіші зміни м’язів і кісток за три роки. Я окремо розбирала, [що цей аналіз може і чого не може показати](/ua/blog/higher-protein-postmenopausal-bone-muscle/) — він обсерваційний. Найсвіжіші рандомізовані дані — дванадцятитижневе дослідження за участю 100 жінок у постменопаузі, опубліковане в липні 2026 року, — додавали високий рівень білка й обмежене в часі харчування до програми скандинавської ходьби; група, яка отримувала білок, мала кращі показники знежиреної маси, ніж група без нього, і автори все одно застерігають, що порівнюються цілі комплекси, а не ефект білка окремо. Це і є чесний підсумок усієї цієї галузі: аргументи за більше білка після 50 добрі, аргументів за білок замість силових — немає."
       },
       {
+        "t": "p",
+        "text": "Найпряміша спроба відповісти на це саме щодо жінок у постменопаузі — огляд 2024 року в журналі Physiologia, і читати його незатишно всім, хто впевнено наводить цифри. Із чотирьох інтервенційних досліджень, які він зводить у таблицю й у яких нормативну цифру порівнювали з чимось у діапазоні 1,2–1,6 г/кг, жодне не дало чіткої переваги вищому споживанню: два не знайшли різниці взагалі, одне не побачило впливу на втрату м’язової маси, хоч сила, можливо, збереглася, а ще одне знайшло лише незначні додаткові покращення функціональної спроможності. Автори дійшли висновку, що доказів у цій групі мало і вони невисокої якості, а надійно підтверджена ними лишається нижня межа 0,8 г/кг, а не щось вище. Це наративний огляд, а не систематичний, і дослідження в ньому малі та короткі — але це найчесніший опис того, що ми знаємо про білок після менопаузи, а не про людей старшого віку загалом. Я все одно вважаю вищий діапазон кращим вибором — з причин, викладених вище. Просто не вважаю питання закритим і хочу, щоб ви почули це від мене, а не з коментарів."
+      },
+      {
         "t": "h",
         "text": "Як насправді їсти більше білка"
       },
@@ -685,6 +755,22 @@ export default {
       },
       {
         "t": "h",
+        "text": "Якщо ви приймаєте GLP-1"
+      },
+      {
+        "t": "p",
+        "text": "Усе написане вище стосується і вас — і навіть більшою мірою. Ін’єкції для схуднення працюють через те, що ви їсте менше, а коли вага спадає швидко, разом із жиром іде й частина м’язів. У дослідженнях на загальній дорослій популяції [більша частина втраченого на GLP-1 — це жир, а не м’язи](/ua/blog/glp1-weight-loss-drugs-fat-not-muscle/), і це заспокійливіше за заголовки. Але ті дослідження не планували навколо жінок за сорок і за п’ятдесят, які й так втрачають м’язи через вік і спад естрогену ще до будь-яких ліків. [Зараз три дослідження перевіряють, чи захищають їх силові тренування](/ua/blog/glp1-muscle-loss-midlife-women-trials/), — і це показує, скільки у стандартних порадах досі припущень."
+      },
+      {
+        "t": "p",
+        "text": "Практична складність у тому, що ліки прибирають саме той апетит, який потрібен, щоб набрати норму білка. Нудота й раннє відчуття ситості роблять щільну білкову їжу — курку, стейк, яйця — найважчим, що є на тарілці, рівно тоді, коли її треба більше. Опитування 213 дорослих у Британії, які приймають ці препарати, оприлюднене в листопаді 2026 року, показало: двоє з трьох не отримали жодних порад щодо білка, коли їм виписували рецепт, і двоє з трьох мають труднощі з твердою білковою їжею. До цих відсотків варто ставитися обережно: опитування замовила компанія, яка продає протеїнові порошки, єдиний експерт у ньому — її ж співробітник, а методику й анкету ніде не оприлюднили. Але напрям важко заперечити, і він збігається з тим, що дослідження мовчки припускають: ніби вам це хтось пояснив."
+      },
+      {
+        "t": "p",
+        "text": "Отже, ціль не змінюється — ті самі 1,2–1,6 г на кілограм, розподілені протягом дня, — а от спосіб її досягти, найпевніше, зміниться. Це той випадок, коли шейк не є лінивим обхідним шляхом, а є розумною відповіддю, і наступний розділ — саме про те, як його обрати. Розподіляйте білок протягом дня, а не намагайтеся з’їсти все за вечерею, коли ситість найсильніша. І сприймайте силові тренування як частину призначення, а не як необов’язкове доповнення: білок — це матеріал, але саме силова робота вирішує, піде він у м’язи чи згорить. Якщо під час призначення з вами нічого з цього не обговорювали, це варто підняти на наступному прийомі: це прогалина в маршруті лікування, а не ваш недогляд."
+      },
+      {
+        "t": "h",
         "text": "Кілька слів про протеїнові шейки"
       },
       {
@@ -706,6 +792,22 @@ export default {
       {
         "t": "p",
         "text": "На що звернути увагу: колаген часто продають поряд із протеїновими порошками, але — як зазначають [гайд Diatribe про білок для контролю цукру](https://diatribe.org/diet-and-nutrition/best-proteins-blood-sugar-management) і ширша спортивно-нутриціологічна література — колаген не є повноцінним білком. Йому бракує триптофану, і в ньому мало лейцину. Колаген може мати інше застосування, але не може замінити повноцінну білкову добавку для підтримки м’язів."
+      },
+      {
+        "t": "h",
+        "text": "Білок і цукор у крові, якщо у вас діабет 1 типу"
+      },
+      {
+        "t": "p",
+        "text": "Сам білок має надійти у досить великій кількості, щоб узагалі зрушити глюкозу. У дослідженні, де 27 людей з діабетом 1 типу пили ізолят сироватки окремо, без інсуліну, через чотири години після вечері, порції 12,5 г і 50 г не дали значущого підйому глюкози за п’ять годин спостереження. На 75 г і 100 г картина змінилася: перші дві години глюкоза була нижчою, ніж на воді, а потім, від трьох годин, піднімалася і тримала підвищення до п’ятої. Саме цю форму варто знати — це не різкий пік, а повільний підйом, який приходить тоді, коли ви вже перестали дивитися."
+      },
+      {
+        "t": "p",
+        "text": "Білок разом із вуглеводами — зовсім інша річ, і порогова кількість падає набагато нижче. Систематичний огляд чотирнадцяти досліджень показав: уже 12,5 г білка у страві з вуглеводами змінювали глюкозу після неї, а сам ефект з’являвся десь між дев’яноста хвилинами і чотирма годинами; жир у тій самій страві робив його сильнішим. В одному дослідженні кількість вуглеводів тримали незмінною і додавали від 0 до 75 г білка: у першу годину глюкоза йшла нижче за контроль, що виглядає як виграш, а від двох із половиною годин — вище, і на 75 г приблизно на 5 ммоль/л. Високобілкова вечеря може чудово виглядати на першій годині й наздогнати на третій."
+      },
+      {
+        "t": "p",
+        "text": "Це не причина їсти менше білка. Це причина знати час і дивитися на вікно від трьох до п’яти годин після великої білкової страви, а не лише на звичну першу годину. Є дослідження про корекцію інсуліну на високобілкові страви, зокрема про те, як її розподіляти, — але в тому дослідженні, де знайшли кількість, яка працювала, крок далі спричинив гіпоглікемію в більшості учасників. Саме тому це розмова з вашою власною діабетичною командою, а не те, що переписують зі статті. Якщо вас цікавить той самий сюжет у контексті тренувань, я окремо писала про [харчування навколо тренування і цукор у крові](/ua/blog/eating-around-training-blood-sugar/). Два обмеження, які варто назвати прямо: ці дослідження проводили на людях від семи до сорока років, тож жодне з них не стосується саме жінок після сорока, і в них використовували рідку сироватку, а не звичайну їжу."
       },
       {
         "t": "h",
@@ -731,6 +833,30 @@ export default {
             "detail": "Дослідження 2025 року в Frontiers in Nutrition розподілило 126 жінок старшого віку із саркопенією на звичайне споживання білка (0,8 г/кг на добу) або помірно високе (1,2 г/кг на добу) на дванадцять тижнів, відстежуючи їх за допомогою МРТ, тестів сили хвату та згинання коліна. Група з вищим білком випередила іншу і за композицією м’язової маси, і за функцією — це пряме порівняння нормативної цифри з тією, що ближча до орієнтира в цій статті.",
             "cite": "Frontiers in Nutrition · Рандомізоване дослідження, 2025",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12104658/"
+          },
+          {
+            "claim": "Доказів щодо вищого споживання білка саме в жінок у постменопаузі мало, і вони невисокої якості.",
+            "detail": "Наративний огляд у журналі Physiologia (вересень 2024) авторства Блек і Маткін-Г’юссі звів разом спостережні та інтервенційні дані про білок, м’язову масу й силу в жінок у постменопаузі. Із чотирьох інтервенційних досліджень у його таблиці, де приблизно 0,8 г/кг порівнювали з 1,2–1,6 г/кг, два не знайшли значущої різниці, одне не побачило впливу на втрату м’язової маси з можливим збереженням сили, а ще одне знайшло незначні додаткові покращення функціональної спроможності. Автори роблять висновок, що жінкам у постменопаузі варто споживати щонайменше норму 0,8 г/кг, що доза в кожному прийомі їжі може мати значення, що і сироваткний, і соєвий білок можуть дати певну користь для сили, і що загалом доказів мало і вони невисокої якості. Це наративний, а не систематичний огляд, дослідження в ньому малі й короткі, але це єдиний синтез, обмежений саме цією групою, — і його нижня межа лежить нижче за діапазон, рекомендований у цій статті.",
+            "cite": "Physiologia · Наративний огляд, 2024",
+            "url": "https://www.mdpi.com/2673-9488/4/3/16"
+          },
+          {
+            "claim": "Сам білок має досягти приблизно 75 г, щоб підняти глюкозу при діабеті 1 типу, і тоді підйом приходить через три–п’ять годин.",
+            "detail": "Рандомізоване дослідження в Diabetic Medicine (2016) дало 27 людям з діабетом 1 типу на інтенсивній інсулінотерапії, віком 7–40 років, шість напоїв з ізолятом сироватки, що містили 0, 12,5, 25, 50, 75 і 100 г білка, та два глюкозні напої — без інсуліну, через чотири години після вечері, з п’ятигодинним безперервним моніторингом глюкози. Порції 12,5 г і 50 г не дали значущого підйому проти води. Порції 75 г і 100 г дали нижчі підйоми, ніж контроль, між 60 і 120 хвилинами, і вищі — між 180 і 300 хвилинами; проти 20 г глюкози вони давали значно відтермінований і тривалий підйом, що починався на третій годині. Віковий діапазон включає дорослих, але не стосується саме жінок після 40, а білок був рідкою сироваткою, а не їжею.",
+            "cite": "Diabetic Medicine · Рандомізоване перехресне дослідження, 2016",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/26499756/"
+          },
+          {
+            "claim": "Якщо у страві є вуглеводи, глюкозу після неї змінюють уже 12,5 г білка.",
+            "detail": "Систематичний огляд у Diabetic Medicine (2019) за 14 дослідженнями, опублікованими між 1992 і 2018 роками. Білок, з’їдений окремо, не давав глікемічного ефекту до 75 г і більше; у страві з вуглеводами на постпрандіальну глюкозу впливали вже 12,5 г і більше. Додавання жиру до високобілкової страви посилювало реакцію і ще більше збільшувало потребу в інсуліні. Час появи ефекту коливався від 90 до 240 хвилин після їжі. Автори закликають до кращих стратегій дозування інсуліну для змішаних страв, а не пропонують єдине правило, — тому ця стаття й відсилає читачок до їхньої власної команди, а не наводить якусь цифру.",
+            "cite": "Diabetic Medicine · Систематичний огляд, 2019",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/31454430/"
+          },
+          {
+            "claim": "Додавання білка до незмінної кількості вуглеводів знижує глюкозу в першу годину і підвищує пізніше — пропорційно до дози.",
+            "detail": "Рандомізоване дослідження в Diabetic Medicine (2017) давало 27 людям з діабетом 1 типу віком 10–40 років напій із 30 г вуглеводів щодня протягом п’яти днів, додаючи 0, 12,5, 25, 50 або 75 г сироваткового білка, з інсуліном, розрахованим лише на вуглеводи. На 30-й і 60-й хвилинах підйоми значущо зменшувалися зі зростанням білка, на 90-й і 120-й зв’язку не було, а далі залежність перевернулася: від 150 до 300 хвилин кожен напій із білком давав значущо більші підйоми, ніж контроль, а порція 75 г — у середньому приблизно на 5 ммоль/л вище. Саме на цьому дослідженні ґрунтується застереження в статті, що висока білкова страва може виглядати добре на першій годині.",
+            "cite": "Diabetic Medicine · Рандомізоване перехресне дослідження, 2017",
+            "url": "https://pubmed.ncbi.nlm.nih.gov/28257160/"
           },
           {
             "claim": "Людям старшого віку потрібно приблизно на 40% більше білка, ніж дозволяють чинні норми.",
@@ -773,6 +899,12 @@ export default {
             "detail": "Трираменне рандомізоване контрольоване дослідження в Nutrients (29 липня 2026) розподілило 100 жінок у постменопаузі на скандинавську ходьбу з високим рівнем білка й обмеженим у часі харчуванням (n=36), скандинавську ходьбу лише з обмеженим у часі харчуванням (n=33) і контрольну групу (n=31) на дванадцять тижнів; завершили 96. Первинним результатом була сила кисті, вторинними — швидкість ходьби на 6 м, час п’яти підйомів зі стільця та показники знежиреної маси. Сила кисті зросла в обох групах втручання і найбільше там, де був білок, а група без білка мала менш сприятливі зміни знежиреної маси. Автори зазначають, що результати слід читати як різницю між цілими комплексами втручань, а не як доказ ізольованого ефекту окремого компонента; розміри ефекту в анотації не наведені.",
             "cite": "Nutrients · Трираменне рандомізоване контрольоване дослідження, липень 2026",
             "url": "https://pubmed.ncbi.nlm.nih.gov/42588093/"
+          },
+          {
+            "claim": "Двоє з трьох опитаних користувачів GLP-1 у Британії не отримали порад щодо білка під час призначення, і двоє з трьох мають труднощі з твердою білковою їжею.",
+            "detail": "Опитування 213 дорослих у Британії, підтверджених як активні або нещодавні користувачі рецептурних препаратів GLP-1/GIP (Wegovy, Mounjaro, Ozempic), замовлене брендом спортивного харчування Applied Nutrition і оприлюднене як пресреліз 26 листопада 2026 року. Наведені результати: 76,5% не знали, скільки білка потрібно для збереження м’язової маси, 66,2% не отримали жодних порад щодо білка під час призначення, 11,7% отримали конкретну денну норму в грамах, 66,7% мають труднощі з твердою білковою їжею, 28,6% помітили втрату м’язового тонусу, а 45,1% — зниження щоденної фізичної активності. Це варто читати як сигнал про прогалину в маршруті призначення, а не як доказ: це комерційне споживче опитування без оприлюдненої методики, вибірки, розподілу за віком і статтю та без рецензування; компанія продає протеїнові порошки й готові шейки і в тому самому релізі повідомила про зростання власних продажів на 237% і 88% за рік; а єдиний експерт, якого цитують, — її ж керівник із досліджень і розробок.",
+            "cite": "Applied Nutrition · Замовлене споживче опитування, пресреліз 26 листопада 2026",
+            "url": "https://www.prnewswire.co.uk/news-releases/the-muscle-loss-generation-over-75-of-surveyed-uk-glp-1-users-dont-know-how-much-protein-they-need---survey-commissioned-by-applied-nutrition-302955179.html"
           }
         ]
       },
@@ -845,7 +977,7 @@ export default {
       },
       {
         "q": "Чи впливає білок на цукор у крові?",
-        "a": "Білок значно менше впливає на глюкозу, ніж вуглеводи, і допомагає сповільнити травлення — що насправді може покращити стабільність цукру. У людей із діабетом 1 типу велика кількість білка без жиру може спричинити поступовий відтермінований підйом глюкози, тож відстежувати власну реакцію розумно."
+        "a": "Білок впливає на глюкозу значно менше й повільніше, ніж вуглеводи, і допомагає сповільнити травлення — що насправді може покращити стабільність. При діабеті 1 типу важливі деталі: сам білок має досягти приблизно 75 г, щоб зрушити глюкозу, і тоді підйом приходить через три–п’ять годин, а не відразу. У страві, де є й вуглеводи, криву змінюють уже 12,5 г білка, а жир робить ефект сильнішим. Вікно від трьох до п’яти годин після великої білкової страви скаже вам більше, ніж перша година. Будь-яку зміну інсуліну на високобілкові страви варто опрацювати з вашою діабетичною командою."
       },
       {
         "q": "На що звертати увагу в протеїновому порошку?",
