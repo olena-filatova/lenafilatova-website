@@ -1,5 +1,5 @@
 # post--glp1-what-we-know
 
-- Last checked: 2026-11-01
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/490
-- Notes: 21 fixes (second cycle). Clipped form «чверть-40%» (5×) → «від чверті до 40%» / «25–40%»; «кістка» as an uncountable calque of "bone" → «кісткова маса» (5×); calques «що вони таке», «як це розійшлося», «шалено перебільшено», «частку уваги», «через що… стає» rewritten; agreement in the protein recommendation fixed; «оглядове дослідження» → «скопінговий огляд» (EN: scoping review). No numbers, links or structure changed.
+- Last checked: 2026-12-13
+- PR: (pending)
+- Notes: 25 fixes (third cycle). Agreement errors: «огляд… дійшло» → «дійшов»; «Майже жодне з них» (матеріали) → «жоден»; «кожна робота… вони… приходить» → «всі роботи… приходять». EN-meaning: "at least a year on the drug" was «понад рік» → «щонайменше року». Calque «прочитання даних» → «тлумачення» (4×); «Джонса Гопкінса» → «Університету Джонса Гопкінса» (3×); clumsy muscle-share sentence, «Крізь призму Корт», «носять одне слово», «стоїть більшість читачок», «не будує силу» rewritten. No numbers, links or structure changed.
