@@ -1,5 +1,5 @@
 # post--fermented-foods-gut-microbiome-review
 
-- Last checked: 2026-11-02
+- Last checked: 2026-12-14
 - PR: (this PR)
-- Notes: Second-cycle pass, 35 fixes. Main one: "ferments" had been rendered as «ферменти» (= enzymes in Ukrainian) in three places — changed to «ферментовані продукти». Also: «все три» → «всі три», «Кефір … перевершили» agreement in the related-reading card, a dropped "or extremely high" restored, «мікробну експозицію» / «непослідовність» / «спотлайт» / «нутрієнтів» calques in refs, «діабет 2 типу» → «цукровий діабет 2 типу», «Якщо ви керуєте діабетом» calque, CI ranges given «від … до». No numbers, doses, study facts or URLs changed.
+- Notes: Third pass, 16 fixes. Regression of the first-cycle error: FAQ 3 again called plant ferments «ферменти» (= enzymes) and used the anglicism «сауеркраут» → «ферментовані продукти — кімчі, квашена капуста, місо». Numeral agreement «142 первинних дослідження» → «142 первинні дослідження» (×2); double «а … а» clause fixed; «діабет 2 типу» / «діабет» → «цукровий діабет» (×2); «цукор крові» → «рівень цукру в крові» (×2); «малоризиковані» → «низькоризикові» (match block 8); «непослідовний склад» → «неоднорідний»; «доведено» → «показано» (EN "shown"); «earlier this month» restored; "what survives" restored (was «зберігається»); calques in title and related-reading card. No numbers, URLs, EN text or medical meaning changed.
