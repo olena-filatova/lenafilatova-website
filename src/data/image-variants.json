@@ -2157,6 +2157,24 @@
       ]
     ]
   },
+  "/images/resistant-starch-cooled-rice-blood-sugar.jpg": {
+    "w": 1600,
+    "h": 900,
+    "avif": [
+      [
+        480,
+        "/images/v/resistant-starch-cooled-rice-blood-sugar-480.avif"
+      ],
+      [
+        800,
+        "/images/v/resistant-starch-cooled-rice-blood-sugar-800.avif"
+      ],
+      [
+        1200,
+        "/images/v/resistant-starch-cooled-rice-blood-sugar-1200.avif"
+      ]
+    ]
+  },
   "/images/resveratrol-skin-ageing-women-over-40.jpg": {
     "w": 1200,
     "h": 675,
