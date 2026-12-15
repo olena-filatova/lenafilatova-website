@@ -1,5 +1,5 @@
 # post--perimenopause-skin-distinct-phase
 
-- Last checked: 2026-11-03
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/499
-- Notes: 37 fixes. Mistranslation «фермент ламінарії» (enzyme) → «ферментат ламінарії» for kelp ferment (3×); restored first-person «I think» in lead; «його автори» ambiguity and «what neither study does» meaning restored; calques reworked («виміряли проти шкірного бар’єра», «групуються навколо», «повітря зробило більше», «щоб це рахувалося», «активів», «доступне у сорок», «менструації ще приходили»); grammar («не вважати, ніби … доведено», «повідомляли нижчу поширеність», «Один з» → «Один із»); «зустріч» → «конференція» for Annual Meeting. No numbers, facts or URLs changed.
+- Last checked: 2026-12-15 (second pass; previously 2026-11-03)
+- PR: (this PR — branch `claude/ua-proofread-20261215-0301`)
+- Notes: 16 fixes. Meaning: excerpt was missing EN "and blame sleep" — restored («і пов’язують це зі сном»), 159 chars. Grammar: case agreement in refs («або з нерегулярними менструаціями»), «працюють у … брандах» → «є працівниками … брендів», «з … групою й оприлюдненими», «Один з авторів», comma before single «і». Calques/style: «найпевніше» repetition in lead, «от-от намагатимуться» → «ось-ось спробують», «має кращу опору», «клінічна заява», «одна з речей, які…», «сон не є тим важелем», «потрапили туди» (no referent), double-dash sentence on the sleep study split in two. Numbers, URLs, slugs, `en` untouched.
