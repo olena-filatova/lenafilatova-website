@@ -1,12 +1,12 @@
 # post--hrt-migraine-burden-menopause
 
-- Last checked: 2026-11-03
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/501
-- Notes: 49 fixes. Grammar — «мігрень» is feminine: «мігреннюм/мігренням» → «мігренню»,
-  «активний мігрень» → «активна мігрень», «мігрень з аурою сам по собі» → «сама по собі»;
-  typos «дойшла» → «досягла», «пійти» → «піти», «Позніший» → «Пізніший»; russianisms «по
-  менопаузі» → «після менопаузи», «по поправках» → «після поправки на інші чинники»,
-  «звичайно» → «зазвичай», «опирається» → «спирається», «перерізні» → «поперечні»;
-  garbled «коли мігрень відбирав день» rewritten; calques («форма результату», «вибрав
-  сторону», «варте дій», «зважити на цих терезах»); restored EN hedges («схоже», «безпечнішим»).
+- Last checked: 2026-12-15 (second pass; previously 2026-11-03)
+- PR: (this PR — branch `claude/ua-proofread-20261215-0601`)
+- Notes: 30 fixes. Meaning: excerpt restored the omitted "no more painkillers"; metaDesc/block 0 now say
+  women "reported" more attacks (EN "reported"), and the metaDesc subject was missing; "past five years"
+  → «останніх» (not «попередніх»), ×2. UA excerpt (191→170) and metaDesc (212→153) brought to target.
+  Calques/style: «ставить акцент», «уражених мігренню», «нижня межа… нижня межа» repetition,
+  «незалежний… незалежно» repetition, «застереження й стає плутаним», «став на чийсь бік»,
+  «Корисний висновок — нудний», run-on sentence in block 11 split, «звертатися за» → «по»,
+  «від» added to CI ranges. EN metaDesc is 179 chars (over 160) — EN untouched, flagged for Lena.
   No numbers, doses, facts or URLs changed.
