@@ -1,7 +1,7 @@
 # post--cosmetic-treatments-with-diabetes
 
 - Last checked: 2026-12-15 (second pass; previously 2026-11-03)
-- PR: (this PR — branch `claude/ua-proofread-20261215-0601`)
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/729
 - Notes: 46 fixes. Meaning: «тут він був би хибним саме тоді, коли це найважливіше» added a claim
   not in EN ("exactly wrong here") → «тут він був би якраз хибним»; «в дні після» → «протягом
   кількох днів після». Grammar: case mismatch in the healing-history list rewritten; block 7

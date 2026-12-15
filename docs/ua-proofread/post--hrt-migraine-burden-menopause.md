@@ -1,7 +1,7 @@
 # post--hrt-migraine-burden-menopause
 
 - Last checked: 2026-12-15 (second pass; previously 2026-11-03)
-- PR: (this PR — branch `claude/ua-proofread-20261215-0601`)
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/729
 - Notes: 30 fixes. Meaning: excerpt restored the omitted "no more painkillers"; metaDesc/block 0 now say
   women "reported" more attacks (EN "reported"), and the metaDesc subject was missing; "past five years"
   → «останніх» (not «попередніх»), ×2. UA excerpt (191→170) and metaDesc (212→153) brought to target.
