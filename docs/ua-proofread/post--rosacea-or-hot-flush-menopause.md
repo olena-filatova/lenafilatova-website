@@ -1,12 +1,10 @@
 # post--rosacea-or-hot-flush-menopause
 
-- Last checked: 2026-11-03
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/500
-- Notes: 57 fixes. Factual mistranslation: T1D odds «втричі з половиною» (3.5×) → «у два з
-  половиною раза» (EN/source OR 2.59), in body and FAQ. Restored omitted EN content (the
-  "brief I started from" aside, the CGM/pump-adhesive "same mechanism" sentence, banded
-  recall in refs, the HRT-risk conclusion of the 2026 review). Non-words/russianisms
-  («гузики» → «горбочки», «жара» → «спека», «лусковиння» → «лущення»), «в вас» → «у вас»,
-  «розвинути розацеа» → «захворіти на розацеа», «некомбінований естроген» → «естроген без
-  прогестогену», calques («форма розмови», «рутина з активами», «керує симптомами»,
-  «залежність від дози» → «доза — ефект»), GP → сімейний лікар. No numbers, doses or URLs changed.
+- Last checked: 2026-12-16 (second pass; previous 2026-11-03, PR #500)
+- PR: (this PR — branch `claude/ua-proofread-20261216-0201`)
+- Notes: 28 fixes. Meaning: «пояснення — саме в падінні естрогену» overstated EN "may explain" →
+  «це можна пояснити». Refs claim had «у жінок у жінок» and dropped "or the pill"; «похибка
+  пригадування» → «упередження пригадування» (recall bias). Grammar («потрібно дві ознаки», «шкіра
+  почала загострюватися», split «не менопауза. А прийом гормонів»), calques («кидати лікування»,
+  «йдете до лікаря зі шкірою», «Актив, який… погіршує червоне обличчя», «дібраними за ознаками»),
+  table cells «Не залучені»/«Іноді волого». No numbers, doses or URLs changed.
