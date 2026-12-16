@@ -1,5 +1,5 @@
 # post--hrt-type-1-diabetes-evidence
 
 - Last checked: 2026-12-16 (second pass; previous 2026-11-04)
-- PR: (this PR — `UA proofread: post--curcumin-glutathione-skin-ageing-evidence, post--hrt-type-1-diabetes-evidence`)
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/731
 - Notes: 30 fixes. Meaning restored: block 22 dropped "Which route suits you" (now restored); «нема куди подітися» overstated EN "fewer places to go"; «засвоювало ці зміни» mistranslated "absorbed the change"; «за три місяці» → «через три місяці» ("three months on"); «зазвичай» → «часто» ("frequently"); «обидві щось читали» → "read something real". Calques: «мій контроль цукру», «підхоплює там, де та закінчується», «має тенденцію зменшуватися», «де перебувають докази», «на початку своїх 40», «відштовхувалися від однакових даних», «без засліплення». Table cells: two sentence fragments rewritten. Grammar: «згадують цього» → «згадують про це», «не лише…, — а в тому» → «не лише…, а й у тому». Not changed (URL, out of scope): the investigator link `/blood-sugar-investigator-ua` (EN and UA) lacks the trailing slash CLAUDE.md requires.
