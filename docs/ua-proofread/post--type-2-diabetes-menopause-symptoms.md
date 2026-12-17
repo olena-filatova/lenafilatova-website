@@ -1,5 +1,5 @@
 # UA proofread: post--type-2-diabetes-menopause-symptoms
 
-- Last checked: 2026-11-05 (second pass; previous 2026-10-01)
+- Last checked: 2026-12-17 (third pass; previous 2026-11-05, 2026-10-01)
 - PR: (this PR)
-- Notes: 24 fixes, mostly calques — no spelling errors or surzhyk. Rewrote literal English constructions («Лікування діабету і менопауза зазвичай живуть у різних кабінетах», «несуть важчий тягар симптомів через перехідний період», «Чесний нюанс», «Лікування менопаузального боку», «штовхають інсулінорезистентність не в той бік», «скромна база», «увесь спектр опцій»); restored two EN nuances ("this study alone can’t tell those apart", "during the transition"); «Схожі новини» → «Читайте також» (site-wide heading), «гінекологічна історія» → «гінекологічний анамнез», «супутні чинники» → «змішувальні чинники» (confounders). «Діабет 2 типу» kept — it is the site's dominant form. No numbers, citations, URLs or `en` text changed.
+- Notes: 12 fixes, no spelling/surzhyk. Meaning (1): metaDesc "What it means" restored. Terminology (2): «гіпертонія» → «артеріальна гіпертензія» (site-wide form). Calques/style (7): «нести більший тягар симптомів», «більше симптомів…, і важчих», double «але» in the stage-split sentence, «доказово після менопаузи», «тягар симптомів, що з’являється пізно», «виміряло симптоми валідованим …», «Що опитування кажуть про те, що…». Grammar (1): dangling «воно» → «дослідження». Word choice (1): ЗГТ «використовувати» → «приймати»; «розриває сон» → «перериває». No numbers, URLs, structure or `en` text changed.
