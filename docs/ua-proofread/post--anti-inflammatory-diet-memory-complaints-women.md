@@ -1,5 +1,5 @@
 # post--anti-inflammatory-diet-memory-complaints-women
 
-- Last checked: 2026-11-03
-- PR: https://github.com/olena-filatova/lenafilatova-website/pull/499
-- Notes: 32 fixes. Calques reworked («це рівно те, що звучить», «нутрієнти зсувають маркери», «на 17% нижчими шансами», «Розійдеться ж цифра», «м’якша, ніж здається», «з причиною у зворотному напрямку», «лежать в іншому місці», «тримати в голові»); wrong referent «з її ж слів» → «зі слів самих учасниць»; grammar («Сама модель … варто» → «Самої моделі … варто», «жодний» → «жоден»); stray soft hyphen in «дев’яностохвилинне»; terminology «цукор крові» → «цукор у крові», «сплутувальні чинники» → «конфаундери», «спостереження в часі» → «лонгітюдні дослідження». No numbers, facts or URLs changed.
+- Last checked: 2026-12-15 (second pass; previously 2026-11-03)
+- PR: (this PR — branch `claude/ua-proofread-20261215-0301`)
+- Notes: 10 fixes; text was already in good shape after the first pass. Clarity: interview-length sentence reordered so the topics no longer read as the "strengths section" contents. Calques: «непомітно найцікавіший» ("quietly interesting"), «продукти, які тут працюють» ("doing the work"), «дієти, названої на честь мозку» ("named for the brain"), «На рівні окремих продуктів — …:» run-on. Terminology: «Валенсійська спільнота» → «Валенсійська громада» (2×), «молочне» → «молочні продукти» (2×), «проявився» → «виявився». Grammar: parallel verbs in «їсти більше готових страв і рідше готувати самостійно». Numbers, URLs, slugs, `en` untouched.
