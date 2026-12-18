@@ -1,5 +1,5 @@
 # post--creatine-women-over-40
 
-- Last checked: 2026-11-02
-- PR: (this PR)
-- Notes: Second pass, 54 fixes. Meaning fixes vs EN: "peri- and postmenopausal" had been rendered «перименопаузі та менопаузі» in 3 places → «постменопаузі»; HbA1c placebo row read «7,5 проти 7,6» (vs) where EN says "to" → «з 7,5 до 7,6»; excerpt dropped "male"; "finally", "emerging", "overall", "apparently healthy", "heavily" and the tattoo line restored. Calques/clumsy phrasing rewritten ("2025 рік дав", "вигадувати скептицизм", "де живуть випадкові знахідки", "не безкоштовно", "немає дедлайну", "подивився і не знайшов", "ріст м'яза"), passive «повідомлялися» → active, «вплив на кістку» → «на кістки», RoB term «є певні сумніви», Hultman → Гультмана, ages given with «роки/років», FAQ heading on bloating made natural. No numbers, doses, URLs or medical meaning changed; EN untouched.
+- Last checked: 2026-12-14 (third pass; previously 2026-11-02)
+- PR: https://github.com/olena-filatova/lenafilatova-website/pull/721
+- Notes: Third pass, 19 fixes; text already in good shape. Meaning: excerpt restored "broadly" (and kept at 168 chars); "you have seen" restored in the brain-fog post line. Calques/clumsy phrasing: «Ваше тіло» possessive, «дослідження на жінках» → «за участю жінок» (×2), «піднімає тему», «ходить по мережі», «не щоб причепитися», «причиною, з якої», repeated «Він не замінює…», «Мене зупиняла… Мене зупиняло», «тренованих із обтяженнями осіб», mixed construction in FAQ on loading, double-dash sentence on secondary outcomes. Numbers, doses, URLs, `en` untouched.
