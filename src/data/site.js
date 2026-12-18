@@ -344,6 +344,16 @@ export const MOST_READ = {
   ],
 };
 
+// Seasonal home page band (Christmas & New Year). Set `on: false` after the
+// holidays. Titles and photos come from the recipes and posts themselves.
+export const SEASON = {
+  on: true,
+  recipes: ['sugar-free-stollen', 'gingerbread-cookies', 'pearl-barley-kutia', 'raw-new-year-cake', 'pear-courgette-salad'],
+  posts: ['alcohol-and-blood-sugar', 'natural-sweeteners', 'walking-after-meals-blood-sugar'],
+  en: { title: 'Christmas & New Year', all: 'All recipes', intro: 'Festive food with less sugar, and what to know before the party table.' },
+  ua: { title: 'Різдво та Новий рік', all: 'Усі рецепти', intro: 'Святкові страви з меншою кількістю цукру та що варто знати перед застіллям.' },
+};
+
 export const HOME = {
   en: {
     seoTitle: 'Lena Filatova — Evidence-based women’s health after 40',
