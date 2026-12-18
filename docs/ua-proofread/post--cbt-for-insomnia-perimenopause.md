@@ -1,0 +1,5 @@
+# post--cbt-for-insomnia-perimenopause
+
+- Last checked: 2026-12-14 (first pass)
+- PR: (this PR)
+- Notes: 39 fixes, apostrophes already ’. Meaning (5): «Не досипати після поганої ночі» said the opposite of "do not sleep in" → «Не відсипатися»; «перепродати» (= resell) → «перебільшити» ("oversold"); Sleepio caveat restored "before being referred"; lead's "one of the more confusing things" no longer turned into a causal «Саме тому»; restless legs "crawling" sensation restored. Excerpt trimmed 224 → 170 chars (UA budget; EN still 222, left untouched). Calques rewritten (~28): «поради відскакують», «класичний малюнок», «А зверху лежить», «вона важить», «тримають систему ввімкненою», «Це й є обмін», «перевтілення», «підлога, а не лікування», «стоять без підпису», «поштова» (postcode), «правильні двері», «задачі», «вскочити в нього», «не привід не робити», «не відгукнеться», «водите за кермом професійно», etc. Terminology: «діабетична команда» → «команда, яка веде ваш діабет» (site consistency), «тривоги сенсора» → «сигнали сенсора». In-text link label reworded, URL unchanged. No numbers, URLs, slugs or `en` text changed.
