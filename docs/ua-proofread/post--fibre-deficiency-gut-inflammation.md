@@ -1,5 +1,5 @@
 # post--fibre-deficiency-gut-inflammation
 
-- **Last checked:** 2026-11-02
-- **PR:** (this PR)
-- **Notes:** Second cycle. 40 fixes: 4 grammar (subject–verb agreement «Кефір … перевершив», infinitive + «переноситься» clause, «не те, на яке» → «не таке, як», euphony «й ввели» → «і ввели»), 25 calques/clumsy phrasing (incl. the idiom «on a Tuesday» rendered literally as «у вівторок», «редакційні столи жіночого здоров’я», «Якщо ви керуєте діабетом», «механіку під нею»), 1 terminology (fermentable fibre had become «ферментовану» = fermented → «клітковину, що ферментується»), 1 consistency (links heading «Схожі новини» → site-standard «Читайте також»), 9 meaning restorations vs EN (adult worms moved to a *low-fibre*, not fibre-free, diet; «mucin-secreting» goblet cells; «fibre-fed» bacteria; «what carries over, and what doesn’t»; «skipped the last paragraph»; «thrived» etc.). No numbers, URLs, slugs, EN text or medical meaning changed.
+- **Last checked:** 2026-12-14
+- **PR:** https://github.com/olena-filatova/lenafilatova-website/pull/722
+- **Notes:** Third pass, 12 fixes. "Not conserved in humans" had been rendered as a bare «не є консервативною» (reads as "conservative") → «не є еволюційно консервативною: у людей її немає» (×3, incl. the research-card claim and detail); "this microRNA, targeting this switch, in this way" restored; «to its credit» calque «що варто визнати» → «що робить їм честь»; «з несподіваного кута» → «боку»; «дивна модель» → «незвична»; «сприяв бактеріям» → «сприяв поширенню бактерій» (match block 4); related-reading card desc/title calques; FAQ 2 «Як дійти до» → «Як вийти на»; «діабет» → «цукровий діабет». No numbers, URLs, EN text or medical meaning changed.
