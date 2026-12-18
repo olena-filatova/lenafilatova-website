@@ -1455,6 +1455,24 @@
       ]
     ]
   },
+  "/images/mediterranean-diet-exercise-diabetes-prevention.jpg": {
+    "w": 1600,
+    "h": 900,
+    "avif": [
+      [
+        480,
+        "/images/v/mediterranean-diet-exercise-diabetes-prevention-480.avif"
+      ],
+      [
+        800,
+        "/images/v/mediterranean-diet-exercise-diabetes-prevention-800.avif"
+      ],
+      [
+        1200,
+        "/images/v/mediterranean-diet-exercise-diabetes-prevention-1200.avif"
+      ]
+    ]
+  },
   "/images/melasma-perimenopause.jpg": {
     "w": 1200,
     "h": 675,

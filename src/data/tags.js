@@ -199,6 +199,7 @@ export const TAGS = [
     key: 'type-2-diabetes', group: 'diabetes',
     en: 'Type 2 diabetes', ua: 'Цукровий діабет 2 типу',
     posts: [
+      'mediterranean-diet-exercise-diabetes-prevention',
       'hidden-high-cortisol-type-2-diabetes',
       'creatine-women-over-40',
       'frozen-shoulder-diabetes',
@@ -235,6 +236,7 @@ export const TAGS = [
     key: 'insulin-resistance', group: 'diabetes',
     en: 'Insulin resistance', ua: 'Інсулінорезистентність',
     posts: [
+      'mediterranean-diet-exercise-diabetes-prevention',
       'hidden-high-cortisol-type-2-diabetes',
       'alcohol-and-blood-sugar',
       'zone-2-or-hiit-after-40',
@@ -344,6 +346,7 @@ export const TAGS = [
     key: 'weight-loss', group: 'weight',
     en: 'Weight loss', ua: 'Схуднення',
     posts: [
+      'mediterranean-diet-exercise-diabetes-prevention',
       'hrt-glp1-weight-loss-midlife-women',
       'glp1-menopause-bone-loss',
       'glp1-older-women-lean-mass',
@@ -483,6 +486,7 @@ export const TAGS = [
     key: 'walking', group: 'movement',
     en: 'Walking', ua: 'Ходьба',
     posts: [
+      'mediterranean-diet-exercise-diabetes-prevention',
       'zone-2-or-hiit-after-40',
       'walking-after-meals-blood-sugar',
       'does-weight-training-raise-blood-sugar',
@@ -555,6 +559,7 @@ export const TAGS = [
     key: 'clinical-trials', group: 'research',
     en: 'Clinical trials', ua: 'Клінічні випробування',
     posts: [
+      'mediterranean-diet-exercise-diabetes-prevention',
       'glp1-what-we-know',
       'creatine-women-over-40',
       'fermented-foods-gut-microbiome-review',
@@ -578,6 +583,7 @@ export const TAGS = [
     key: 'women-in-research', group: 'research',
     en: 'Women in research', ua: 'Жінки в дослідженнях',
     posts: [
+      'mediterranean-diet-exercise-diabetes-prevention',
       'hidden-high-cortisol-type-2-diabetes',
       'glp1-what-we-know',
       'endometriosis-type-2-diabetes-risk',
