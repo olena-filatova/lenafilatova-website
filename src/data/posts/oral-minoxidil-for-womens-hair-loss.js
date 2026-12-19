@@ -7,6 +7,7 @@ export default {
     "type-1-diabetes"
   ],
   "date": "2026-08-24",
+  "updated": "2026-12-15",
   "image": "/images/oral-minoxidil-for-womens-hair-loss.jpg",
   "cats": [
     "skin",
@@ -22,6 +23,10 @@ export default {
     "meta": "24 August 2026 · 11 min read",
     "lead": "If you have searched for minoxidil tablets, you have probably landed on trial news, drug-company announcements or an American telehealth advert. None of them answers the question you were actually asking: what dose, what side effects, and can I get this in Britain. This is that page.",
     "blocks": [
+      {
+        "t": "answer",
+        "text": "For adult women the agreed starting dose is 1.25 mg once a day, within a range of 0.625 to 5 mg — a fraction of the 10 to 40 mg used when minoxidil is prescribed for blood pressure, which is where most of the alarming side-effect figures come from. It suits women with female-pattern hair loss who cannot get on with the scalp solution, and it is prescribed off-label: no minoxidil tablet is licensed for hair loss anywhere, and in the UK only topical minoxidil is licensed for women, with no NHS prescription for either. The side effect you are most likely to meet is extra hair somewhere you did not want it, usually on the face, which is dose-related and reverses when you stop. Expect to wait six months before judging it."
+      },
       {
         "t": "p",
         "text": "Minoxidil began life as a blood-pressure tablet. At the doses used for that — 10 to 40 mg a day — one of its side effects was hair growth, which is how it ended up on scalps in the first place. What is prescribed for hair loss today is a fraction of that: 0.625 to 5 mg a day, which is where the phrase “low-dose oral minoxidil” comes from. It matters that you hold those two numbers apart, because most of the frightening things written about minoxidil come from the blood-pressure dose and get quoted as though they applied to 1.25 mg."
@@ -238,6 +243,10 @@ export default {
     "meta": "24 серпня 2026 · 11 хв читання",
     "lead": "Якщо ви шукали інформацію про міноксидил у таблетках, ви, найімовірніше, натрапили на новини про дослідження, пресрелізи фармкомпаній або американську телемедичну рекламу. Жодне з них не відповідає на запитання, яке вас справді цікавило: яка доза, які побічні ефекти й чи можна це отримати у Великій Британії. Ця сторінка — саме про це.",
     "blocks": [
+      {
+        "t": "answer",
+        "text": "Для дорослих жінок узгоджена стартова доза — 1,25 мг один раз на добу, у межах від 0,625 до 5 мг. Це частка від тих 10–40 мг, які призначають при гіпертензії, — саме звідти походить більшість лячних цифр про побічні ефекти. Таблетка підходить жінкам з андрогенною алопецією, яким не підходить розчин на шкіру голови, і призначається поза інструкцією: жоден міноксидил у таблетках ніде не зареєстрований для лікування випадіння волосся, а у Великій Британії для жінок зареєстрований лише місцевий міноксидил, причому за рецептом NHS не видають ані те, ані інше. Найімовірніший побічний ефект — поява волосся там, де воно не потрібне, зазвичай на обличчі; це залежить від дози й минає після припинення. Оцінювати результат варто не раніше ніж через шість місяців."
+      },
       {
         "t": "p",
         "text": "Міноксидил починався як таблетки від тиску. У дозах, які для цього застосовували, — 10–40 мг на добу — одним із його побічних ефектів був ріст волосся, і саме так він опинився на шкірі голови. Те, що призначають при випадінні волосся сьогодні, — лише частка від тієї дози: 0,625–5 мг на добу, звідки й вислів «міноксидил у низьких дозах». Ці два діапазони важливо не плутати, бо більшість страшних речей, написаних про міноксидил, стосуються дози від тиску, а цитують їх так, ніби вони стосуються 1,25 мг."
