@@ -17,8 +17,8 @@ export default {
     "imageAlt": "A bare upper arm outdoors in daylight, with the dappled shadow of leaves falling across the skin.",
     "title": "Lumps at your injection sites: lipohypertrophy, unexplained hypos and how to check your own skin",
     "seoTitle": "Lipohypertrophy: lumps at insulin sites and hypos",
-    "metaDesc": "Rubbery lumps at injection sites can make insulin absorb unpredictably. How to check your skin, why it causes hypos, and why to plan any change with your team.",
-    "excerpt": "Nearly two-thirds of insulin users in one study had them, and most had never been checked. What the lumps do to your glucose — and why moving away is the risky part.",
+    "metaDesc": "Lumps at injection sites can make insulin absorb unpredictably. How to check your skin, why it is linked to hypos, and why to plan any change with your team.",
+    "excerpt": "Nearly two-thirds of insulin users in one study had them, and they are easy to miss. What the lumps do to your glucose — and why moving away is the risky part.",
     "meta": "8 December 2026 · 9 min read",
     "lead": "For years I would have told you I rotated my injection sites. What I actually did was use the same two handspans of abdomen a few thousand times. The lumps that builds are extremely common, they make insulin absorb unpredictably, and the part nobody warns you about is what happens when you finally start injecting somewhere else.",
     "blocks": [
@@ -40,7 +40,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "It is not lipoatrophy, which is a dent rather than a lump and is now rare. Nor is it cutaneous amyloidosis, a less common lump that can look similar and which [Diabetes UK names alongside lipohypertrophy](https://www.diabetes.org.uk/guide-to-diabetes/managing-your-diabetes/treating-your-diabetes/insulin/injecting) — one reason to have a lump looked at rather than diagnosed from a blog post."
+        "text": "It is not lipoatrophy, which is a dent rather than a lump and is now rare. Nor is it cutaneous amyloidosis, a less common lump that can look similar and which [Diabetes UK names alongside lipohypertrophy](https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/treatments/insulin/injecting) — one reason to have a lump looked at rather than diagnosed from a blog post."
       },
       {
         "t": "p",
@@ -56,11 +56,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Two caveats. It is a cross-sectional study — everything measured at one moment — so it shows that lumps and erratic glucose travel together, not that one caused the other; people with higher insulin needs inject more often, which is itself a route to lumps. And there is a declared interest: one author was at Novartis, another has long been associated with a needle manufacturer, in a paper whose conclusions include not reusing needles. The association has since been seen elsewhere, but it is worth knowing."
+        "text": "Two caveats. It is a cross-sectional study — everything measured at one moment — so it shows that lumps and erratic glucose travel together, not that one caused the other; people with higher insulin needs inject more often, which is itself a route to lumps. And there is a declared interest: one author was at Novartis, another has long been associated with a needle manufacturer, in a paper that links needle reuse to lumps. The association has since been seen elsewhere, but it is worth knowing."
       },
       {
         "t": "p",
-        "text": "The honest position on mechanism is thinner than the confident advice around it suggests. A review in a diabetes technology journal put it plainly: clinicians have always known absorption from altered tissue is irregular, but scientific understanding of why is very limited, and quantitative studies of the effect are few — while control often improves markedly once someone simply injects somewhere else. Fifteen years on, that gap has not closed."
+        "text": "The honest position on mechanism is thinner than the confident advice around it suggests. A review in a diabetes technology journal put it plainly: clinicians have always known absorption from altered tissue is irregular, but scientific understanding of why is very limited, and quantitative studies of the effect are few — while control often improves markedly once someone simply injects somewhere else. Sixteen years on, that gap has not closed."
       },
       {
         "t": "p",
@@ -72,7 +72,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "The method clinicians are taught is simple enough to do yourself, and the order matters more than you would think. Get good light — daylight if you can — and undress the area properly. Look first lying down, then stand and look again, turning so the light falls across the skin from different angles: a raised patch invisible head-on throws a shadow when lit from the side. Keep the muscle relaxed. Then feel, repeatedly and lightly, with the flat pads of your fingers rather than a pinch, comparing each area with the skin next to it. You are feeling for a change in springiness, not a discrete pea-sized lump."
+        "text": "The method set out for clinicians is simple enough to adapt for yourself, and the order matters more than you would think. Get good light — daylight if you can — and undress the area properly. Look first lying down, then stand and look again, turning so the light falls across the skin from different angles: a raised patch invisible head-on throws a shadow when lit from the side. Keep the muscle relaxed. Then feel, repeatedly and lightly, with the flat pads of your fingers, comparing each area with the skin next to it. Then press a little more firmly for deeper changes, and pinch a fold to compare its thickness with skin you do not inject. You are feeling for firmer or thicker tissue, not necessarily a neat pea-sized lump."
       },
       {
         "t": "p",
@@ -116,7 +116,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Lumpy tissue absorbs insulin poorly and erratically. If you have been dosing — knowingly or not — to overcome that, and you move to healthy tissue with the same amount, the same units can suddenly work properly. That is a hypo waiting to happen, and it can happen on the first day. The 2026 evidence synthesis is explicit: once lipohypertrophy is identified, injections should move to healthy tissue and the dose should be reduced on an individual basis, guided by glucose monitoring and a qualified doctor. Reviewed studies observed daily insulin requirements falling by somewhere between about 6% and 30% after the switch — a wide range, offered as reference only, and graded the weakest tier of evidence in the whole document. That weak grading is exactly why this is a conversation with your team, not a calculation you do from an article."
+        "text": "Lumpy tissue absorbs insulin poorly and erratically. If you have been dosing — knowingly or not — to overcome that, and you move to healthy tissue with the same amount, the same units can suddenly work properly. That is a hypo waiting to happen, and it can happen on the first day. The 2026 evidence synthesis is explicit: once lipohypertrophy is identified, injections should move to healthy tissue and the dose should be reduced on an individual basis, guided by glucose monitoring and a qualified doctor. Reviewed studies observed daily insulin requirements falling by somewhere between about 6% and 30% after the switch — a wide range, offered as reference only. The advice to move and lower the dose carries the weakest of the five evidence levels used, and the range itself sits only one level above it. Those low grades are exactly why this is a conversation with your team, not a calculation you do from an article."
       },
       {
         "t": "p",
@@ -140,7 +140,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Usually, slowly, if you leave them completely alone. The 2026 synthesis says most resolve on their own within about six months of stopping injections into the area, and that the majority need no treatment. Cleveland Clinic patient information says the same less precisely — months, sometimes years — and warns a lump will keep growing if you keep injecting into it. Local treatments have been tried and the evidence for all of them is weak, so the active ingredient really is leaving the area alone."
+        "text": "Usually, slowly, if you leave them completely alone. How slowly depends on the type of lump. The 2026 synthesis reports that the commonest type seen on ultrasound can clear completely within about six months of stopping injections into the area, usually without any treatment, while other types take longer. Cleveland Clinic patient information is broader — months, sometimes years — and warns a lump will keep growing if you keep injecting into it. Local treatments have been tried and the evidence for all of them is weak, so the active ingredient really is leaving the area alone."
       },
       {
         "t": "p",
@@ -158,8 +158,8 @@ export default {
             "detail": "Characteristics and morphology of lipohypertrophic lesions in adults with type 1 diabetes with ultrasound screening: an exploratory observational study. BMJ Open Diabetes Research & Care 2021. Seventy-four adults with type 1 diabetes at a diabetes centre in south-east London, mean age 40.6 years and mean diabetes duration 18.3 years, scanned with a 6-13 MHz linear probe. 740 lipohypertrophic nodules were observed, 1.8mm to 40mm wide, mean 10.4 per participant. Delineation between dermal layers was disrupted in all current injection sites. 70% showed a 30% increase in dermal thickness versus non-injected tissue and 48% an increase of 50%. Hypoechogenic areas suggestive of necrotic tissue were seen in 30%. The authors state that further studies are needed to establish the clinical implications, so this describes the tissue rather than its effect on glucose control."
           },
           {
-            "claim": "Once lipohypertrophy is found, injections should move to healthy tissue with an individually reduced dose agreed with a doctor; observed reductions ranged from about 6% to 30%, on the weakest grade of evidence.",
-            "detail": "Best Evidence Summary for Managing Insulin Injection-Related Lipohypertrophy: An International and Contextualized Synthesis. Journal of Multidisciplinary Healthcare 2026. Recommendation 15 states that injections should be moved from affected sites to healthy tissue and the dose reduced on an individualised basis, guided by blood glucose monitoring and a qualified physician, noting studies suggesting daily insulin requirements may decrease by 5.6% to 30% after the transition — described in the paper itself as an observed range provided for reference only, and graded Level 5, the weakest evidence tier used. The synthesis also sets the spacing between consecutive injections at more than 1cm, pump reinsertion at 2-3cm, quadrant rotation with monthly macro-rotation between regions, needles as single-use devices, and a detailed self-examination method using natural light with the patient examined supine then standing. It notes the combined visual-plus-palpation approach is heavily influenced by examiner experience and that ultrasound is for confirming suspected or subclinical cases. The synthesis is contextualised for practice in China, and most individual recommendations sit at Level 4-5."
+            "claim": "Once lipohypertrophy is found, injections should move to healthy tissue with an individually reduced dose agreed with a doctor; observed reductions ranged from about 6% to 30%, on low-grade evidence.",
+            "detail": "Best Evidence Summary for Managing Insulin Injection-Related Lipohypertrophy: An International and Contextualized Synthesis. Journal of Multidisciplinary Healthcare 2026. Recommendation 15 states that injections should be moved from affected sites to healthy tissue and the dose reduced on an individualised basis, guided by blood glucose monitoring and a qualified physician, noting studies suggesting daily insulin requirements may decrease by 5.6% to 30% after the transition — described in the paper itself as an observed range provided for reference only. The paper grades the advice to move and reduce the dose as Level 5, the weakest of its five levels (with a strong, Grade A recommendation), and the 5.6% to 30% range as Level 4. The synthesis also sets the spacing between consecutive injections at more than 1cm, pump reinsertion at 2-3cm, quadrant rotation with monthly macro-rotation between regions, needles as single-use devices, and a structured physical examination for settings without ultrasound, using natural light with the patient examined lying down then standing, including pinching a skinfold to compare thickness. It notes the combined visual-plus-palpation approach is heavily influenced by examiner experience and that ultrasound is for confirming suspected or subclinical cases. The synthesis is contextualised for practice in China, and most individual recommendations sit at Level 4-5."
           },
           {
             "claim": "Prevalence varies widely between populations, and clinical understanding of why altered tissue absorbs insulin irregularly remains limited.",
@@ -187,7 +187,7 @@ export default {
           {
             "name": "Night sweats or a hypo? Telling them apart at 3am",
             "url": "/blog/night-sweats-or-hypo/",
-            "desc": "The unexplained lows lipohypertrophy causes are easy to mistake for something hormonal."
+            "desc": "The unexplained lows linked with lipohypertrophy are easy to mistake for something hormonal."
           },
           {
             "name": "Cosmetic treatments with diabetes: what to tell the practitioner",
@@ -200,7 +200,7 @@ export default {
     "faq": [
       {
         "q": "How do I know if I have lipohypertrophy or just normal fat?",
-        "a": "You are comparing, not measuring. Lipohypertrophic tissue feels firmer and springier than the skin immediately beside it, and the boundary is usually vague rather than a defined lump. Look in daylight, lying down and then standing with the light coming from the side so any raised area casts a shadow, and feel with the flat pads of your fingers rather than pinching. If you are uncertain, that is a question for a diabetes specialist nurse — hand examination depends heavily on how often the examiner does it, and ultrasound picks up changes that fingers miss entirely."
+        "a": "You are comparing, not measuring. Lipohypertrophic tissue feels firmer and springier than the skin immediately beside it, and the boundary is usually vague rather than a defined lump. Look in daylight, lying down and then standing with the light coming from the side so any raised area casts a shadow, and feel with the flat pads of your fingers, then pinch a fold to compare its thickness with skin you do not inject. If you are uncertain, that is a question for a diabetes specialist nurse — hand examination depends heavily on how often the examiner does it, and ultrasound picks up changes that fingers miss entirely."
       },
       {
         "q": "Can lumps at my injection sites cause hypos?",
@@ -208,11 +208,11 @@ export default {
       },
       {
         "q": "Will my insulin dose need to change if I move to a new site?",
-        "a": "Possibly, and it is not yours to work out alone. Current guidance is that the dose should be reduced on an individual basis, decided with a doctor and guided by your glucose readings. Reviewed studies observed total daily insulin falling by roughly 6% to 30% after switching away from affected tissue, but that is a wide observed range on the weakest grade of evidence — a reason to monitor closely with your team, not a number to apply to yourself. Ask for the conversation before you change where you inject, not after."
+        "a": "Possibly, and it is not yours to work out alone. Current guidance is that the dose should be reduced on an individual basis, decided with a doctor and guided by your glucose readings. Reviewed studies observed total daily insulin falling by roughly 6% to 30% after switching away from affected tissue, but that is a wide observed range on low-grade evidence — a reason to monitor closely with your team, not a number to apply to yourself. Ask for the conversation before you change where you inject, not after."
       },
       {
         "q": "Do the lumps ever go away?",
-        "a": "Most settle on their own if the area is left completely alone — current evidence puts it at around six months for the majority, though patient information from the Cleveland Clinic allows for months to years, and a lump will keep growing if you carry on injecting into it. Local treatments have been tried and the evidence for all of them is weak. Do see someone rather than waiting if a lump is painful, hot or red, feels hard rather than rubbery, or is growing even though you have stopped injecting there."
+        "a": "Most settle on their own if the area is left completely alone. The commonest type seen on ultrasound can clear within about six months, others take longer, and patient information from the Cleveland Clinic allows for months to years, and a lump will keep growing if you carry on injecting into it. Local treatments have been tried and the evidence for all of them is weak. Do see someone rather than waiting if a lump is painful, hot or red, feels hard rather than rubbery, or is growing even though you have stopped injecting there."
       }
     ]
   },
@@ -221,8 +221,8 @@ export default {
     "imageAlt": "Оголена верхня частина руки надворі при денному світлі, на шкіру падає мереживна тінь від листя.",
     "title": "Шишки в місцях інʼєкцій: ліпогіпертрофія, незрозумілі гіпоглікемії і як оглянути власну шкіру",
     "seoTitle": "Ліпогіпертрофія: шишки від інсуліну і гіпоглікемії",
-    "metaDesc": "Шишки в місцях інʼєкцій роблять всмоктування інсуліну непередбачуваним. Як оглянути власну шкіру, чому це дає гіпоглікемії і чому зміну планувати з лікарем.",
-    "excerpt": "В одному дослідженні їх мали майже дві третини людей на інсуліні, і більшість ніколи не оглядали. Що шишки роблять із глюкозою — і чому перехід найризикованіший.",
+    "metaDesc": "Шишки в місцях інʼєкцій роблять всмоктування інсуліну непередбачуваним. Як оглянути шкіру, чому це повʼязують із гіпоглікеміями і чому зміну планувати з лікарем.",
+    "excerpt": "В одному дослідженні їх мали майже дві третини людей на інсуліні, і їх легко пропустити. Що шишки роблять із глюкозою — і чому перехід найризикованіший.",
     "meta": "8 грудня 2026 · 9 хв читання",
     "lead": "Роками я б сказала вам, що чергую місця інʼєкцій. Насправді я використовувала ті самі дві долоні живота кілька тисяч разів. Шишки, які від цього утворюються, надзвичайно поширені, вони роблять всмоктування інсуліну непередбачуваним, — а те, про що ніхто не попереджає, це що станеться, коли ви нарешті почнете колоти в інше місце.",
     "blocks": [
@@ -244,7 +244,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Це не ліпоатрофія, яка є западиною, а не шишкою, і зустрічається тепер рідко. І не шкірний амілоїдоз — рідкісніше утворення, яке може виглядати схоже і яке [Diabetes UK згадує поряд із ліпогіпертрофією](https://www.diabetes.org.uk/guide-to-diabetes/managing-your-diabetes/treating-your-diabetes/insulin/injecting). Це одна з причин показати шишку лікарю, а не діагностувати її за статтею в блозі."
+        "text": "Це не ліпоатрофія, яка є западиною, а не шишкою, і зустрічається тепер рідко. І не шкірний амілоїдоз — рідкісніше утворення, яке може виглядати схоже і яке [Diabetes UK згадує поряд із ліпогіпертрофією](https://www.diabetes.org.uk/about-diabetes/looking-after-diabetes/treatments/insulin/injecting). Це одна з причин показати шишку лікарю, а не діагностувати її за статтею в блозі."
       },
       {
         "t": "p",
@@ -260,11 +260,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Два застереження. Це поперечне дослідження — усе виміряно в один момент, тому воно показує, що шишки та хаотична глюкоза ходять разом, а не що одне спричинило інше; люди з вищою потребою в інсуліні колють частіше, а це вже саме собою шлях до шишок. І є задеклароване зацікавлення: один автор працював у Novartis, інший довго був пов'язаний з виробником голок — у роботі, чиї висновки включають заборону повторного використання голок. Цей звʼязок згодом бачили й в інших дослідженнях, але знати про це варто."
+        "text": "Два застереження. Це поперечне дослідження — усе виміряно в один момент, тому воно показує, що шишки та хаотична глюкоза ходять разом, а не що одне спричинило інше; люди з вищою потребою в інсуліні колють частіше, а це вже саме собою шлях до шишок. І є задеклароване зацікавлення: один автор працював у Novartis, інший довго був пов'язаний з виробником голок — у роботі, яка повʼязує повторне використання голок із шишками. Цей звʼязок згодом бачили й в інших дослідженнях, але знати про це варто."
       },
       {
         "t": "p",
-        "text": "Щодо механізму чесна позиція значно скромніша, ніж упевнені поради навколо. Огляд у журналі з діабетичних технологій сформулював це прямо: клініцисти завжди знали, що всмоктування зі зміненої тканини нерівномірне, але наукове розуміння чому — дуже обмежене, а кількісних досліджень цього ефекту мало; натомість контроль часто помітно покращується, коли людина просто починає колоти в інше місце. За пʼятнадцять років ця прогалина не закрилася."
+        "text": "Щодо механізму чесна позиція значно скромніша, ніж упевнені поради навколо. Огляд у журналі з діабетичних технологій сформулював це прямо: клініцисти завжди знали, що всмоктування зі зміненої тканини нерівномірне, але наукове розуміння чому — дуже обмежене, а кількісних досліджень цього ефекту мало; натомість контроль часто помітно покращується, коли людина просто починає колоти в інше місце. За шістнадцять років ця прогалина не закрилася."
       },
       {
         "t": "p",
@@ -276,7 +276,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Метод, якому навчають клініцистів, досить простий, щоб зробити це самій, і порядок дій важить більше, ніж здається. Потрібне добре світло — за можливості денне — і ділянку треба повністю відкрити. Спершу подивіться лежачи, потім встаньте і подивіться знову, повертаючись так, щоб світло падало на шкіру під різними кутами: піднята ділянка, невидима прямо, дає тінь при боковому освітленні. Мʼяз має бути розслаблений. Потім промацуйте — повторно й легко, плоскими подушечками пальців, а не щипком, — порівнюючи кожну ділянку з шкірою поруч. Ви шукаєте зміну пружності, а не окрему шишку розміром з горошину."
+        "text": "Метод, описаний для клініцистів, досить простий, щоб пристосувати його для себе, і порядок дій важить більше, ніж здається. Потрібне добре світло — за можливості денне — і ділянку треба повністю відкрити. Спершу подивіться лежачи, потім встаньте і подивіться знову, повертаючись так, щоб світло падало на шкіру під різними кутами: піднята ділянка, невидима прямо, дає тінь при боковому освітленні. Мʼяз має бути розслаблений. Потім промацуйте — повторно й легко, плоскими подушечками пальців, порівнюючи кожну ділянку зі шкірою поруч. Далі натисніть трохи сильніше, щоб відчути глибші зміни, і захопіть шкіру в складку, щоб порівняти її товщину з місцем, куди ви не колете. Ви шукаєте щільнішу або товщу тканину, а не обовʼязково чітку шишку розміром з горошину."
       },
       {
         "t": "p",
@@ -320,7 +320,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Змінена тканина всмоктує інсулін погано й нерівномірно. Якщо ви — свідомо чи ні — дозували так, щоб це перекрити, і переходите на здорову тканину з тією ж кількістю, ті самі одиниці можуть раптово почати працювати як належить. Це гіпоглікемія, що чекає своєї миті, і статися вона може першого ж дня. Синтез доказів 2026 року формулює це прямо: щойно ліпогіпертрофію виявлено, інʼєкції слід перенести на здорову тканину, а дозу знизити індивідуально, під контролем вимірювань глюкози і з кваліфікованим лікарем. В оглянутих дослідженнях добова потреба в інсуліні після переходу падала приблизно на 6–30% — широкий діапазон, поданий лише для орієнтиру, і віднесений до найслабшого рівня доказовості в усьому документі. Саме ця слабка оцінка і є причиною, чому це розмова з вашою командою, а не розрахунок, який ви робите за статтею."
+        "text": "Змінена тканина всмоктує інсулін погано й нерівномірно. Якщо ви — свідомо чи ні — дозували так, щоб це перекрити, і переходите на здорову тканину з тією ж кількістю, ті самі одиниці можуть раптово почати працювати як належить. Це гіпоглікемія, що чекає своєї миті, і статися вона може першого ж дня. Синтез доказів 2026 року формулює це прямо: щойно ліпогіпертрофію виявлено, інʼєкції слід перенести на здорову тканину, а дозу знизити індивідуально, під контролем вимірювань глюкози і з кваліфікованим лікарем. В оглянутих дослідженнях добова потреба в інсуліні після переходу падала приблизно на 6–30% — широкий діапазон, поданий лише для орієнтиру. Порада перенести інʼєкції та знизити дозу має найслабший із пʼяти використаних рівнів доказовості, а сам діапазон — лише на рівень вище. Саме ці низькі оцінки і є причиною, чому це розмова з вашою командою, а не розрахунок, який ви робите за статтею."
       },
       {
         "t": "p",
@@ -344,7 +344,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Зазвичай так, повільно — якщо повністю залишити їх у спокої. Синтез 2026 року каже, що більшість розсмоктується сама протягом приблизно шести місяців після припинення інʼєкцій у цю ділянку, і що більшості не потрібне жодне лікування. Інформація для пацієнтів від Cleveland Clinic говорить те саме менш точно — місяці, іноді роки — і попереджає, що шишка продовжить рости, якщо колоти в неї далі. Місцеві методи лікування пробували, і доказова база для всіх них слабка, тож діюча речовина тут — справді залишити ділянку в спокої."
+        "text": "Зазвичай так, повільно — якщо повністю залишити їх у спокої. Наскільки повільно, залежить від типу шишки. Синтез 2026 року повідомляє, що найпоширеніший на ультразвуку тип може повністю зникнути приблизно за шість місяців після припинення інʼєкцій у цю ділянку, зазвичай без жодного лікування, а інші типи потребують більше часу. Інформація для пацієнтів від Cleveland Clinic подає ширші рамки — місяці, іноді роки — і попереджає, що шишка продовжить рости, якщо колоти в неї далі. Місцеві методи лікування пробували, і доказова база для всіх них слабка, тож діюча речовина тут — справді залишити ділянку в спокої."
       },
       {
         "t": "p",
@@ -362,8 +362,8 @@ export default {
             "detail": "Characteristics and morphology of lipohypertrophic lesions in adults with type 1 diabetes with ultrasound screening: an exploratory observational study. BMJ Open Diabetes Research & Care 2021. Сімдесят чотири дорослих із діабетом 1 типу в діабетичному центрі південно-східного Лондона, середній вік 40,6 року, середня тривалість діабету 18,3 року, скановані лінійним датчиком 6–13 МГц. Виявлено 740 ліпогіпертрофічних вузликів шириною від 1,8 мм до 40 мм, у середньому 10,4 на учасника. Межа між шарами шкіри була порушена в усіх актуальних місцях інʼєкцій. У 70% товщина дерми зросла на 30% порівняно з неінʼєкованою тканиною, у 48% — на 50%. Гіпоехогенні зони, що вказують на некротичну тканину, виявлено у 30%. Автори зазначають, що потрібні подальші дослідження, щоб встановити клінічне значення, тож це опис тканини, а не її впливу на контроль глюкози."
           },
           {
-            "claim": "Щойно ліпогіпертрофію виявлено, інʼєкції слід перенести на здорову тканину з індивідуально зниженою дозою, узгодженою з лікарем; спостережувані зниження становили приблизно 6–30% за найслабшого рівня доказовості.",
-            "detail": "Best Evidence Summary for Managing Insulin Injection-Related Lipohypertrophy: An International and Contextualized Synthesis. Journal of Multidisciplinary Healthcare 2026. Рекомендація 15 зазначає, що інʼєкції слід перенести з уражених місць на здорову тканину, а дозу знизити індивідуально, під контролем вимірювань глюкози і з кваліфікованим лікарем, із приміткою про дослідження, які вказують на можливе зниження добової потреби в інсуліні на 5,6–30% після переходу — що сама робота описує як спостережуваний діапазон, поданий лише для орієнтиру, і відносить до рівня 5, найслабшого використаного рівня доказовості. Синтез також встановлює відстань між послідовними інʼєкціями понад 1 см, повторне введення канюлі помпи на 2–3 см, чергування по квадрантах із щомісячним переходом між ділянками, голки як одноразові вироби і докладний метод самоогляду при денному світлі з оглядом лежачи, а потім стоячи. Зазначає, що поєднання огляду та промацування значною мірою залежить від досвіду того, хто оглядає, і що ультразвук призначений для підтвердження підозрюваних або субклінічних випадків. Синтез адаптований для практики в Китаї, і більшість окремих рекомендацій мають рівень 4–5."
+            "claim": "Щойно ліпогіпертрофію виявлено, інʼєкції слід перенести на здорову тканину з індивідуально зниженою дозою, узгодженою з лікарем; спостережувані зниження становили приблизно 6–30% за низького рівня доказовості.",
+            "detail": "Best Evidence Summary for Managing Insulin Injection-Related Lipohypertrophy: An International and Contextualized Synthesis. Journal of Multidisciplinary Healthcare 2026. Рекомендація 15 зазначає, що інʼєкції слід перенести з уражених місць на здорову тканину, а дозу знизити індивідуально, під контролем вимірювань глюкози і з кваліфікованим лікарем, із приміткою про дослідження, які вказують на можливе зниження добової потреби в інсуліні на 5,6–30% після переходу — що сама робота описує як спостережуваний діапазон, поданий лише для орієнтиру, Пораду перенести інʼєкції та знизити дозу робота відносить до рівня 5, найслабшого з пʼяти (із сильною рекомендацією класу A), а діапазон 5,6–30% — до рівня 4. Синтез також встановлює відстань між послідовними інʼєкціями понад 1 см, повторне введення канюлі помпи на 2–3 см, чергування по квадрантах із щомісячним переходом між ділянками, голки як одноразові вироби і структурований метод огляду за відсутності ультразвуку: при денному світлі, лежачи, а потім стоячи, з порівнянням товщини шкірної складки. Зазначає, що поєднання огляду та промацування значною мірою залежить від досвіду того, хто оглядає, і що ультразвук призначений для підтвердження підозрюваних або субклінічних випадків. Синтез адаптований для практики в Китаї, і більшість окремих рекомендацій мають рівень 4–5."
           },
           {
             "claim": "Поширеність сильно різниться між популяціями, а клінічне розуміння того, чому змінена тканина всмоктує інсулін нерівномірно, залишається обмеженим.",
@@ -391,7 +391,7 @@ export default {
           {
             "name": "Нічна пітливість чи гіпоглікемія? Як розрізнити їх о третій ночі",
             "url": "/ua/blog/night-sweats-or-hypo/",
-            "desc": "Незрозумілі гіпоглікемії від ліпогіпертрофії легко сприйняти за щось гормональне."
+            "desc": "Незрозумілі гіпоглікемії, повʼязані з ліпогіпертрофією, легко сприйняти за щось гормональне."
           },
           {
             "name": "Косметичні процедури при діабеті: що сказати майстрові",
@@ -404,7 +404,7 @@ export default {
     "faq": [
       {
         "q": "Як зрозуміти, що це ліпогіпертрофія, а не звичайний жир?",
-        "a": "Ви порівнюєте, а не міряєте. Ліпогіпертрофічна тканина на дотик щільніша й пружніша за шкіру безпосередньо поруч, а межа зазвичай розмита, а не чітка шишка. Дивіться при денному світлі — лежачи, а потім стоячи, щоб світло падало збоку і будь-яка піднята ділянка давала тінь, — і промацуйте плоскими подушечками пальців, а не щипком. Якщо не впевнені, це питання до діабетичної медсестри-спеціалістки: огляд руками дуже залежить від того, як часто той, хто оглядає, це робить, а ультразвук виявляє зміни, які пальці пропускають повністю."
+        "a": "Ви порівнюєте, а не міряєте. Ліпогіпертрофічна тканина на дотик щільніша й пружніша за шкіру безпосередньо поруч, а межа зазвичай розмита, а не чітка шишка. Дивіться при денному світлі — лежачи, а потім стоячи, щоб світло падало збоку і будь-яка піднята ділянка давала тінь, — і промацуйте плоскими подушечками пальців, а потім захопіть складку, щоб порівняти її товщину з місцем, куди ви не колете. Якщо не впевнені, це питання до діабетичної медсестри-спеціалістки: огляд руками дуже залежить від того, як часто той, хто оглядає, це робить, а ультразвук виявляє зміни, які пальці пропускають повністю."
       },
       {
         "q": "Чи можуть шишки в місцях інʼєкцій викликати гіпоглікемію?",
@@ -412,11 +412,11 @@ export default {
       },
       {
         "q": "Чи треба буде змінювати дозу інсуліну, якщо я перейду на нове місце?",
-        "a": "Можливо — і це не те, що вам вирішувати самій. Сучасні рекомендації: дозу слід знижувати індивідуально, разом із лікарем і під контролем ваших вимірювань глюкози. В оглянутих дослідженнях добова доза інсуліну після переходу з ураженої тканини падала приблизно на 6–30%, але це широкий спостережуваний діапазон за найслабшого рівня доказовості — причина міряти частіше разом із командою, а не число, яке можна застосувати до себе. Попросіть цю розмову до того, як зміните місце інʼєкцій, а не після."
+        "a": "Можливо — і це не те, що вам вирішувати самій. Сучасні рекомендації: дозу слід знижувати індивідуально, разом із лікарем і під контролем ваших вимірювань глюкози. В оглянутих дослідженнях добова доза інсуліну після переходу з ураженої тканини падала приблизно на 6–30%, але це широкий спостережуваний діапазон за низького рівня доказовості — причина міряти частіше разом із командою, а не число, яке можна застосувати до себе. Попросіть цю розмову до того, як зміните місце інʼєкцій, а не після."
       },
       {
         "q": "Чи взагалі зникають ці шишки?",
-        "a": "Більшість розсмоктується сама, якщо ділянку повністю залишити у спокої — сучасні дані дають близько шести місяців для більшості, хоча інформація для пацієнтів від Cleveland Clinic допускає від місяців до років, і шишка продовжить рости, якщо колоти в неї далі. Місцеві методи лікування пробували, і доказова база для всіх них слабка. Але зверніться до лікаря, не чекаючи, якщо шишка болить, гаряча чи червона, тверда, а не гумоподібна, або росте, хоча ви туди більше не колете."
+        "a": "Більшість розсмоктується сама, якщо ділянку повністю залишити у спокої. Найпоширеніший на ультразвуку тип може зникнути приблизно за шість місяців, інші потребують більше часу, а інформація для пацієнтів від Cleveland Clinic допускає від місяців до років, і шишка продовжить рости, якщо колоти в неї далі. Місцеві методи лікування пробували, і доказова база для всіх них слабка. Але зверніться до лікаря, не чекаючи, якщо шишка болить, гаряча чи червона, тверда, а не гумоподібна, або росте, хоча ви туди більше не колете."
       }
     ]
   }

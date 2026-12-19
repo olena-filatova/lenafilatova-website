@@ -30,8 +30,8 @@ export default {
     "imageAlt": "A bedside lamp lit beside an empty, rumpled bed, with a closed book and a dark mug on the table.",
     "title": "CBT for insomnia in perimenopause: what 11 trials found, and how to get it in the UK",
     "seoTitle": "CBT for insomnia in menopause: what the trials show",
-    "metaDesc": "CBT-I improved sleep in 11 trials of menopausal women. What it involves, why NICE recommends a different treatment, and how to get each on the NHS.",
-    "excerpt": "Eleven trials found that cognitive behavioural therapy for insomnia works in menopausal women. The treatment NICE recommends for menopausal sleep problems is not quite the same one — and the NHS route to each is different.",
+    "metaDesc": "CBT-I improved sleep in a review of 11 menopause trials. What it involves, why NICE recommends a different treatment, and how to get each on the NHS.",
+    "excerpt": "A review of eleven trials found that cognitive behavioural therapy for insomnia works in menopausal women. The treatment NICE recommends for menopausal sleep problems is not quite the same one — and the NHS route to each is different.",
     "meta": "9 December 2026 · 9 min read",
     "lead": "It is ten past three and you are awake again. You went to bed tired. You have cut the coffee, you have bought the blackout blind, you have put the phone in the hall. The leaflet in the waiting room has run out of ideas, and so have you. There is a treatment for this that is better evidenced than any of it — and it is not what the menopause guideline recommends, which is one of the more confusing things about trying to get hold of it in Britain.",
     "blocks": [
@@ -65,19 +65,19 @@ export default {
       },
       {
         "t": "p",
-        "text": "The most recent pooled analysis was published in December 2025 and gathered eleven randomised trials of CBT-I in menopausal women, 973 participants in total, with the literature searched to October 2024. Sleep quality improved substantially — a standardised effect of −1.01, which in this kind of research counts as large. On the Insomnia Severity Index, the questionnaire most clinics use, scores fell by an average of about 4.5 points."
+        "text": "The most recent pooled analysis was published in December 2025 and reviewed eleven randomised trials of CBT-I in menopausal women, 973 participants in total, with the literature searched to October 2024. Nine of them could be pooled. Sleep quality improved substantially — a standardised effect of −1.01, which in this kind of research counts as large. On the Insomnia Severity Index, the questionnaire most clinics use, scores ended about 4.5 points lower with CBT-I than in the comparison groups."
       },
       {
         "t": "p",
-        "text": "That number deserves a moment, because it is the one most likely to be oversold. The Insomnia Severity Index runs from 0 to 28: under 8 is no significant insomnia, 8 to 14 is subthreshold, 15 to 21 is moderate, and above that is severe. An average fall of four and a half points moves the typical participant meaningfully down the scale — out of the middle of moderate insomnia, say — without turning her into someone who sleeps well. It is a real treatment effect, not a transformation, and anyone promising the second is selling something."
+        "text": "That number deserves a moment, because it is the one most likely to be oversold. The Insomnia Severity Index runs from 0 to 28: under 8 is no significant insomnia, 8 to 14 is subthreshold, 15 to 21 is moderate, and above that is severe. A gap of four and a half points is a meaningful distance on that scale — the difference between the middle of moderate insomnia and below it, say — without turning her into someone who sleeps well. It is a real treatment effect, not a transformation, and anyone promising the second is selling something."
       },
       {
         "t": "p",
-        "text": "The encouraging part is how little the delivery seemed to matter. The trials covered face-to-face, telephone and internet-delivered programmes, between four and twelve sessions, with follow-up running out to a year, and the benefit held across all of it — including for women who started with more severe insomnia. A separate scoping review of this literature found improvements still present six months after treatment ended."
+        "text": "The encouraging part is how little the delivery seemed to matter. The trials covered face-to-face, telephone and internet-delivered programmes, between four and twelve sessions, with follow-up running out to a year, and the benefit held across all of it — including for women who started with more severe insomnia, although only one small trial, of 44 women, looked beyond 25 weeks. A separate scoping review of this literature found improvements still present six months after treatment ended."
       },
       {
         "t": "p",
-        "text": "The limits are worth stating plainly. Eleven trials is not many, they varied in length and format, and the pooled insomnia-severity figure rests on about half the total participants. The review authors searched Chinese and Korean databases as well as the usual ones, which is a strength, but the scoping review notes that the underlying trials have mostly recruited white, well-educated women. And none of this research was designed around the specific question of a perimenopausal woman with hot flushes who also has a job."
+        "text": "The limits are worth stating plainly. Eleven trials is not many, they varied in length and format, and the pooled insomnia-severity figure rests on about half the total participants. The review authors searched Chinese and Korean databases as well as the usual ones and included trials from Egypt, China, Iran and South Korea, which is a strength, but the separate scoping review notes that most of the women in the trials it covered were white and well-educated. And none of this research was designed around the specific question of a perimenopausal woman with hot flushes who also has a job."
       },
       {
         "t": "h",
@@ -89,7 +89,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Read that carefully and it is not the same treatment as the one the eleven trials tested. Menopause-specific CBT is aimed at the symptoms of menopause, hot flushes included, and at how you respond to them. CBT-I is aimed at the insomnia. They overlap, and a good therapist will blend them, but the guideline's sleep recommendation is tied to sleep problems that come with hot flushes and night sweats. If your hot flushes have settled and you still cannot sleep, that recommendation does not actually cover you. NICE's word is also \"consider\" rather than \"offer\", which in its vocabulary is the weaker of the two."
+        "text": "Read that carefully and it is not the same treatment as CBT-I, although the pooled review did count a couple of menopause-symptom CBT programmes among its eleven trials. Menopause-specific CBT is aimed at the symptoms of menopause, hot flushes included, and at how you respond to them. CBT-I is aimed at the insomnia. They overlap, and a good therapist will blend them, but the guideline's sleep recommendation is tied to sleep problems that come with hot flushes and night sweats. If your hot flushes have settled and you still cannot sleep, that recommendation does not actually cover you. NICE's word is also \"consider\" rather than \"offer\", which in its vocabulary is the weaker of the two."
       },
       {
         "t": "p",
@@ -101,11 +101,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "The standard NHS self-help list for insomnia is fifteen or so items long: keep the room dark, no big meal late, no screens before bed, exercise during the day, no caffeine after lunch. Most of it is sleep hygiene, which is the floor rather than the treatment — necessary if you are getting it badly wrong, close to useless once you are not. But buried in that list are three lines that are not hygiene at all. Only go to bed when you are sleepy. Get up at the same time every day. Do not sleep in after a bad night."
+        "text": "The standard NHS self-help list for insomnia is thirteen items long: keep the room dark, no big meal late, no screens before bed, exercise during the day, no caffeine within six hours of bed. Most of it is sleep hygiene, which is the floor rather than the treatment — necessary if you are getting it badly wrong, close to useless once you are not. But buried in that list are three lines that are not hygiene at all. Only go to bed when you are sleepy. Get up at the same time every day. Do not sleep in after a bad night."
       },
       {
         "t": "p",
-        "text": "Those three are stimulus control and sleep restriction in miniature — the active ingredients, sitting unlabelled among the ones that do very little. Most people read the list as fifteen equal suggestions, pick the easy ones and skip the hard ones, and the hard ones were the treatment. If you want to try something before you can get a programme, start with those three and ignore the rest for a fortnight."
+        "text": "Those three are stimulus control and sleep restriction in miniature — the active ingredients, sitting unlabelled among the ones that do very little. Most people read the list as thirteen equal suggestions, pick the easy ones and skip the hard ones, and the hard ones were the treatment. If you want to try something before you can get a programme, start with those three and ignore the rest for a fortnight."
       },
       {
         "t": "h",
@@ -141,26 +141,26 @@ export default {
       },
       {
         "t": "p",
-        "text": "Some things that present as bad sleep are not insomnia and will not respond to any of this. Loud snoring, gasping, or a partner reporting that you stop breathing points towards sleep apnoea, and the NHS route there is a referral to a sleep clinic, not a therapy programme. An unbearable crawling urge to move your legs in the evening is restless legs syndrome. Waking at four and finding the day unbearable before it starts can be depression rather than tiredness, and NICE's menopause guideline is explicit that this should be managed alongside the depression guidance rather than as a menopause symptom. If any of that sounds like your nights, take it to the GP first — and take it anyway if poor sleep has been going on for months and is making ordinary days hard to cope with."
+        "text": "Some things that present as bad sleep are not insomnia and will not respond to any of this. Loud snoring, gasping, or a partner reporting that you stop breathing points towards sleep apnoea, and the NHS route there is a referral to a sleep clinic, not a therapy programme. An unbearable crawling urge to move your legs in the evening is restless legs syndrome. Waking at four and finding the day unbearable before it starts can be depression rather than tiredness, and NICE's menopause guideline is explicit that suspected depression should be managed using the depression guideline alongside the menopause one. If any of that sounds like your nights, take it to the GP first — and take it anyway if poor sleep has been going on for months and is making ordinary days hard to cope with."
       },
       {
         "t": "refs",
         "items": [
           {
-            "claim": "In eleven randomised trials of 973 menopausal women, CBT-I improved sleep quality with a standardised mean difference of −1.01 and reduced Insomnia Severity Index scores by about 4.5 points.",
-            "detail": "Moon HJ, Yu SN, Hur MH, \"Effects of cognitive behavioral therapy on sleep quality and insomnia severity index in women with menopausal insomnia: a systematic review and meta-analysis\", Women’s Health Nursing, December 2025. Databases searched to October 2024 (PubMed, EMBASE, Cochrane, CINAHL, plus Chinese and Korean databases). Eleven RCTs, n=973. Sleep quality: SMD −1.01 (95% CI −1.27 to −0.75), n=795. Insomnia severity: mean difference −4.49 (95% CI −6.12 to −2.87), n=504. Interventions were face-to-face, telephone and internet-based, 4 to 12 sessions, follow-up from post-intervention to 52 weeks. Subgroup analyses found the effect held regardless of delivery mode, follow-up duration or baseline insomnia severity. The Insomnia Severity Index runs 0 to 28, with 8 to 14 counted as subthreshold insomnia, 15 to 21 moderate and 22 to 28 severe.",
+            "claim": "A review of eleven randomised trials of 973 menopausal women, nine of them pooled, found CBT-I improved sleep quality with a standardised mean difference of −1.01 and reduced Insomnia Severity Index scores by about 4.5 points.",
+            "detail": "Moon HJ, Yu SN, Hur MH, \"Effects of cognitive behavioral therapy on sleep quality and insomnia severity index in women with menopausal insomnia: a systematic review and meta-analysis\", Women’s Health Nursing, December 2025. Databases searched to October 2024 (PubMed, EMBASE, Cochrane, CINAHL, plus Chinese and Korean databases). Eleven RCTs, n=973, nine of them meta-analysed. Sleep quality: SMD −1.01 (95% CI −1.27 to −0.75), n=795. Insomnia severity: mean difference −4.49 (95% CI −6.12 to −2.87), n=504. Interventions were face-to-face, telephone and internet-based, 4 to 12 sessions, follow-up from post-intervention to 52 weeks. Subgroup analyses found the effect held regardless of delivery mode, follow-up duration or baseline insomnia severity. The Insomnia Severity Index runs 0 to 28, with 8 to 14 counted as subthreshold insomnia, 15 to 21 moderate and 22 to 28 severe.",
             "cite": "Women’s Health Nursing · Systematic review and meta-analysis, December 2025",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12835450/"
           },
           {
-            "claim": "Improvements persisted up to six months after treatment, but the trials recruited predominantly white, well-educated women.",
+            "claim": "Improvements persisted up to six months after treatment, but most trials in that review recruited predominantly white, well-educated women.",
             "detail": "Ntikoudi A, Owens DA, Spyrou A, Evangelou E, Vlachou E, \"The effectiveness of cognitive behavioral therapy on insomnia severity among menopausal women: a scoping review\", Life, 2024. The review found CBT-I consistently improved sleep quality and reduced insomnia severity across randomised trials, performing better than sleep restriction therapy alone or sleep hygiene education, with sleep-quality improvements observed up to six months after treatment. It explicitly notes that most included studies focused on predominantly white and well-educated women and calls for research in more diverse populations.",
             "cite": "Life · Scoping review, 2024",
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11595697/"
           },
           {
             "claim": "NICE's menopause guideline recommends menopause-specific CBT for sleep problems in association with vasomotor symptoms — not CBT-I for insomnia on its own.",
-            "detail": "NICE guideline NG23, Menopause: identification and management, recommendation 1.5.24 (added in the 2024 update): \"Consider menopause-specific CBT as an option for people who have sleep problems (such as night-time awakening) in association with vasomotor symptoms: in addition to other management options (including HRT) or for people for whom other options are contraindicated or for people who prefer not to try other options.\" The guideline's related recommendations cover menopause-specific CBT for vasomotor symptoms (1.5.2) and for depressive symptoms (1.5.22), and 1.5.23 directs that suspected or diagnosed depression be managed alongside NICE's depression guideline. NG23 was published 12 November 2015 and last updated 15 April 2026.",
+            "detail": "NICE guideline NG23, Menopause: identification and management, recommendation 1.5.24 (added in the 2024 update): \"Consider menopause-specific CBT as an option for people who have sleep problems (such as night-time awakening) in association with vasomotor symptoms: in addition to other management options (including HRT) or for people for whom other options are contraindicated or for people who prefer not to try other options.\" The guideline's related recommendations cover menopause-specific CBT for vasomotor symptoms (1.5.2) and CBT for depressive symptoms (1.5.22), and 1.5.23 directs that suspected or diagnosed depression be managed alongside NICE's depression guideline. NG23 was published 12 November 2015 and last updated 15 April 2026.",
             "cite": "NICE · Guideline NG23, recommendation 1.5.24 [2024]",
             "url": "https://www.nice.org.uk/guidance/ng23/chapter/Recommendations"
           },
@@ -215,8 +215,8 @@ export default {
     "imageAlt": "Увімкнена приліжкова лампа біля порожнього зім’ятого ліжка, на тумбочці закрита книжка й темний кухоль.",
     "title": "КПТ при безсонні в перименопаузі: що показали 11 досліджень і як отримати її у Британії",
     "seoTitle": "КПТ при безсонні в менопаузі: що показали дослідження",
-    "metaDesc": "КПТ-Б покращила сон в 11 дослідженнях жінок у менопаузі. Що це за програма, чому NICE радить дещо інше лікування і як отримати кожне з них у NHS.",
-    "excerpt": "Одинадцять досліджень показали, що когнітивно-поведінкова терапія безсоння працює в жінок у менопаузі. Але лікування, яке NICE радить при порушеннях сну в менопаузі, — не зовсім те саме, і шлях до кожного з них у NHS різний.",
+    "metaDesc": "Огляд 11 досліджень: КПТ-Б покращила сон жінок у менопаузі. Що це за програма, чому NICE радить дещо інше лікування і як отримати кожне з них у NHS.",
+    "excerpt": "Огляд одинадцяти досліджень показав, що когнітивно-поведінкова терапія безсоння працює в жінок у менопаузі. Але лікування, яке NICE радить при порушеннях сну в менопаузі, — не зовсім те саме, і шлях до кожного з них у NHS різний.",
     "meta": "9 грудня 2026 · 9 хв читання",
     "lead": "Десять по третій, і ви знову не спите. Лягали втомленою. Ви вже відмовилися від кави, купили щільні штори, лишили телефон у коридорі. У буклеті з приймальні поради скінчилися, і у вас теж. Для цього існує лікування з кращою доказовою базою, ніж усе перелічене, — і це не те, що радить настанова з менопаузи. Саме тому дістати його в Британії так заплутано.",
     "blocks": [
@@ -250,19 +250,19 @@ export default {
       },
       {
         "t": "p",
-        "text": "Найсвіжіший об’єднаний аналіз опублікували в грудні 2025 року: одинадцять рандомізованих досліджень КПТ-Б у жінок у менопаузі, разом 973 учасниці, пошук літератури — до жовтня 2024 року. Якість сну покращилася відчутно: стандартизований ефект −1,01, що для такого типу досліджень вважається великим. За Індексом тяжкості безсоння, опитувальником, яким користується більшість клінік, бали знизилися в середньому приблизно на 4,5."
+        "text": "Найсвіжіший об’єднаний аналіз опублікували в грудні 2025 року: одинадцять рандомізованих досліджень КПТ-Б у жінок у менопаузі, разом 973 учасниці, пошук літератури — до жовтня 2024 року. Об’єднати вдалося дані дев’яти з них. Якість сну покращилася відчутно: стандартизований ефект −1,01, що для такого типу досліджень вважається великим. За Індексом тяжкості безсоння, опитувальником, яким користується більшість клінік, після КПТ-Б бали були приблизно на 4,5 нижчими, ніж у групах порівняння."
       },
       {
         "t": "p",
-        "text": "На цій цифрі варто зупинитися, бо саме її найлегше перепродати. Індекс тяжкості безсоння має шкалу від 0 до 28: менше 8 — клінічно незначуще безсоння, 8–14 — підпорогове, 15–21 — помірне, вище — тяжке. Зниження в середньому на чотири з половиною бали відчутно зсуває типову учасницю вниз по шкалі — скажімо, із середини помірного безсоння, — але не перетворює її на людину, яка добре спить. Це реальний ефект лікування, а не перевтілення, і той, хто обіцяє друге, щось вам продає."
+        "text": "На цій цифрі варто зупинитися, бо саме її найлегше перепродати. Індекс тяжкості безсоння має шкалу від 0 до 28: менше 8 — клінічно незначуще безсоння, 8–14 — підпорогове, 15–21 — помірне, вище — тяжке. Різниця в чотири з половиною бали — це відчутна відстань на цій шкалі, скажімо, між серединою помірного безсоння й рівнем нижче за нього, але вона не перетворює жінку на людину, яка добре спить. Це реальний ефект лікування, а не перевтілення, і той, хто обіцяє друге, щось вам продає."
       },
       {
         "t": "p",
-        "text": "Тішить інше: формат майже не мав значення. Дослідження охоплювали очні, телефонні та інтернет-програми, від чотирьох до дванадцяти сесій, зі спостереженням до року, і користь трималася скрізь — зокрема й у жінок, які починали з тяжчого безсоння. Окремий оглядовий аналіз цієї ж літератури показав, що покращення зберігалися ще через шість місяців після завершення терапії."
+        "text": "Тішить інше: формат майже не мав значення. Дослідження охоплювали очні, телефонні та інтернет-програми, від чотирьох до дванадцяти сесій, зі спостереженням до року, і користь трималася скрізь — зокрема й у жінок, які починали з тяжчого безсоння, хоча довше ніж 25 тижнів стежило лише одне невелике дослідження за участю 44 жінок. Окремий оглядовий аналіз цієї ж літератури показав, що покращення зберігалися ще через шість місяців після завершення терапії."
       },
       {
         "t": "p",
-        "text": "Обмеження варто назвати прямо. Одинадцять досліджень — небагато, вони різнилися тривалістю й форматом, а об’єднана цифра щодо тяжкості безсоння спирається приблизно на половину всіх учасниць. Автори шукали також у китайських і корейських базах, і це сильна сторона, але оглядовий аналіз зазначає: у ці дослідження набирали переважно білих жінок із вищою освітою. І жодне з них не планували навколо конкретного запитання про жінку в перименопаузі, яка має припливи й водночас роботу."
+        "text": "Обмеження варто назвати прямо. Одинадцять досліджень — небагато, вони різнилися тривалістю й форматом, а об’єднана цифра щодо тяжкості безсоння спирається приблизно на половину всіх учасниць. Автори шукали також у китайських і корейських базах і включили дослідження з Єгипту, Китаю, Ірану та Південної Кореї, і це сильна сторона, але окремий оглядовий аналіз зазначає: у дослідженнях, які він охопив, переважали білі жінки з вищою освітою. І жодне з них не планували навколо конкретного запитання про жінку в перименопаузі, яка має припливи й водночас роботу."
       },
       {
         "t": "h",
@@ -274,7 +274,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Якщо вчитатися, це не те саме лікування, яке перевіряли ті одинадцять досліджень. Специфічна для менопаузи КПТ спрямована на симптоми менопаузи, включно з припливами, і на те, як ви на них реагуєте. КПТ-Б спрямована на безсоння. Вони перетинаються, і добрий терапевт поєднає обидві, але рекомендація настанови щодо сну прив’язана до порушень сну, які йдуть разом із припливами й нічною пітливістю. Якщо припливи вже вгамувалися, а спати ви досі не можете, ця рекомендація вас фактично не охоплює. До того ж NICE вживає слово «розглянути», а не «запропонувати», — у його словнику це слабше з двох."
+        "text": "Якщо вчитатися, це не те саме лікування, що й КПТ-Б, хоча об’єднаний огляд зарахував до своїх одинадцяти досліджень і кілька програм КПТ, спрямованих на симптоми менопаузи. Специфічна для менопаузи КПТ спрямована на симптоми менопаузи, включно з припливами, і на те, як ви на них реагуєте. КПТ-Б спрямована на безсоння. Вони перетинаються, і добрий терапевт поєднає обидві, але рекомендація настанови щодо сну прив’язана до порушень сну, які йдуть разом із припливами й нічною пітливістю. Якщо припливи вже вгамувалися, а спати ви досі не можете, ця рекомендація вас фактично не охоплює. До того ж NICE вживає слово «розглянути», а не «запропонувати», — у його словнику це слабше з двох."
       },
       {
         "t": "p",
@@ -286,11 +286,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Стандартний список самодопомоги NHS при безсонні має близько п’ятнадцяти пунктів: тримати кімнату темною, не їсти щільно пізно ввечері, не дивитися в екран перед сном, рухатися вдень, не пити каву після обіду. Більшість із цього — гігієна сну, тобто підлога, а не лікування: потрібна, якщо ви робите щось геть не так, і майже марна, щойно ви цього не робите. Але серед того списку сховані три рядки, які до гігієни не належать зовсім. Лягати, лише коли хочеться спати. Вставати щодня в один і той самий час. Не досипати після поганої ночі."
+        "text": "Стандартний список самодопомоги NHS при безсонні має тринадцять пунктів: тримати кімнату темною, не їсти щільно пізно ввечері, не дивитися в екран перед сном, рухатися вдень, не пити каву менш ніж за шість годин до сну. Більшість із цього — гігієна сну, тобто підлога, а не лікування: потрібна, якщо ви робите щось геть не так, і майже марна, щойно ви цього не робите. Але серед того списку сховані три рядки, які до гігієни не належать зовсім. Лягати, лише коли хочеться спати. Вставати щодня в один і той самий час. Не досипати після поганої ночі."
       },
       {
         "t": "p",
-        "text": "Ці три — контроль стимулів і обмеження сну в мініатюрі, тобто діючі речовини, що стоять без підпису поміж тими, які майже нічого не дають. Більшість читає список як п’ятнадцять рівноцінних порад, обирає легкі й пропускає важкі, — а важкі й були лікуванням. Якщо хочете спробувати щось до того, як отримаєте програму, почніть саме з цих трьох і два тижні не зважайте на решту."
+        "text": "Ці три — контроль стимулів і обмеження сну в мініатюрі, тобто діючі речовини, що стоять без підпису поміж тими, які майже нічого не дають. Більшість читає список як тринадцять рівноцінних порад, обирає легкі й пропускає важкі, — а важкі й були лікуванням. Якщо хочете спробувати щось до того, як отримаєте програму, почніть саме з цих трьох і два тижні не зважайте на решту."
       },
       {
         "t": "h",
@@ -326,26 +326,26 @@ export default {
       },
       {
         "t": "p",
-        "text": "Дещо виглядає як поганий сон, але безсонням не є і на це лікування не відгукнеться. Гучне хропіння, уривчасте дихання чи слова партнера, що ви перестаєте дихати, вказують на апное сну, і маршрут NHS тут — направлення до клініки сну, а не терапевтична програма. Нестерпне відчуття, що ввечері треба рухати ногами, — це синдром неспокійних ніг. Пробудження о четвертій і нестерпний день ще до його початку можуть бути депресією, а не втомою, і настанова NICE з менопаузи прямо каже вести це разом із настановою щодо депресії, а не як симптом менопаузи. Якщо щось із цього схоже на ваші ночі, спершу йдіть до лікаря — і йдіть у будь-якому разі, якщо поганий сон триває місяцями й робить звичайні дні заважкими."
+        "text": "Дещо виглядає як поганий сон, але безсонням не є і на це лікування не відгукнеться. Гучне хропіння, уривчасте дихання чи слова партнера, що ви перестаєте дихати, вказують на апное сну, і маршрут NHS тут — направлення до клініки сну, а не терапевтична програма. Нестерпне відчуття, що ввечері треба рухати ногами, — це синдром неспокійних ніг. Пробудження о четвертій і нестерпний день ще до його початку можуть бути депресією, а не втомою, і настанова NICE з менопаузи прямо каже: за підозри на депресію треба керуватися настановою щодо депресії разом із настановою з менопаузи. Якщо щось із цього схоже на ваші ночі, спершу йдіть до лікаря — і йдіть у будь-якому разі, якщо поганий сон триває місяцями й робить звичайні дні заважкими."
       },
       {
         "t": "refs",
         "items": [
           {
-            "claim": "В одинадцяти рандомізованих дослідженнях за участю 973 жінок у менопаузі КПТ-Б покращила якість сну зі стандартизованою різницею середніх −1,01 і знизила бали Індексу тяжкості безсоння приблизно на 4,5.",
-            "detail": "Moon HJ, Yu SN, Hur MH, «Effects of cognitive behavioral therapy on sleep quality and insomnia severity index in women with menopausal insomnia: a systematic review and meta-analysis», Women’s Health Nursing, грудень 2025. Пошук у базах до жовтня 2024 року (PubMed, EMBASE, Cochrane, CINAHL, а також китайські та корейські бази). Одинадцять РКД, n=973. Якість сну: SMD −1,01 (95% ДІ від −1,27 до −0,75), n=795. Тяжкість безсоння: різниця середніх −4,49 (95% ДІ від −6,12 до −2,87), n=504. Втручання були очними, телефонними та інтернет-програмами, від 4 до 12 сесій, спостереження — від завершення втручання до 52 тижнів. Аналіз підгруп показав, що ефект тримався незалежно від формату, тривалості спостереження чи початкової тяжкості безсоння. Індекс тяжкості безсоння має шкалу від 0 до 28, де 8–14 вважають підпороговим безсонням, 15–21 — помірним, 22–28 — тяжким.",
+            "claim": "Огляд одинадцяти рандомізованих досліджень за участю 973 жінок у менопаузі (дані дев’яти об’єднано) показав, що КПТ-Б покращила якість сну зі стандартизованою різницею середніх −1,01 і знизила бали Індексу тяжкості безсоння приблизно на 4,5.",
+            "detail": "Moon HJ, Yu SN, Hur MH, «Effects of cognitive behavioral therapy on sleep quality and insomnia severity index in women with menopausal insomnia: a systematic review and meta-analysis», Women’s Health Nursing, грудень 2025. Пошук у базах до жовтня 2024 року (PubMed, EMBASE, Cochrane, CINAHL, а також китайські та корейські бази). Одинадцять РКД, n=973, дев’ять із них увійшли до метааналізу. Якість сну: SMD −1,01 (95% ДІ від −1,27 до −0,75), n=795. Тяжкість безсоння: різниця середніх −4,49 (95% ДІ від −6,12 до −2,87), n=504. Втручання були очними, телефонними та інтернет-програмами, від 4 до 12 сесій, спостереження — від завершення втручання до 52 тижнів. Аналіз підгруп показав, що ефект тримався незалежно від формату, тривалості спостереження чи початкової тяжкості безсоння. Індекс тяжкості безсоння має шкалу від 0 до 28, де 8–14 вважають підпороговим безсонням, 15–21 — помірним, 22–28 — тяжким.",
             "cite": "Women’s Health Nursing · Систематичний огляд і метааналіз, грудень 2025",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12835450/"
           },
           {
-            "claim": "Покращення зберігалися до шести місяців після терапії, але в дослідження набирали переважно білих жінок із вищою освітою.",
+            "claim": "Покращення зберігалися до шести місяців після терапії, але в більшості досліджень із цього огляду переважали білі жінки з вищою освітою.",
             "detail": "Ntikoudi A, Owens DA, Spyrou A, Evangelou E, Vlachou E, «The effectiveness of cognitive behavioral therapy on insomnia severity among menopausal women: a scoping review», Life, 2024. Огляд показав, що КПТ-Б послідовно покращувала якість сну й зменшувала тяжкість безсоння в рандомізованих дослідженнях, працюючи краще за саму лише терапію обмеження сну чи навчання гігієні сну, а покращення якості сну спостерігали до шести місяців після лікування. Автори прямо зазначають, що більшість включених досліджень стосувалися переважно білих жінок із вищою освітою, і закликають до досліджень у різноманітніших групах.",
             "cite": "Life · Оглядовий аналіз, 2024",
             "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11595697/"
           },
           {
             "claim": "Настанова NICE з менопаузи рекомендує специфічну для менопаузи КПТ при порушеннях сну, пов’язаних із вазомоторними симптомами, а не КПТ-Б при самостійному безсонні.",
-            "detail": "Настанова NICE NG23, «Menopause: identification and management», рекомендація 1.5.24 (додана в оновленні 2024 року): «Розгляньте специфічну для менопаузи КПТ як варіант для людей із порушеннями сну (як-от нічні пробудження) у зв’язку з вазомоторними симптомами: додатково до інших варіантів лікування (включно із ЗГТ), або для людей, яким інші варіанти протипоказані, або для тих, хто не бажає їх пробувати». Суміжні рекомендації настанови охоплюють специфічну для менопаузи КПТ при вазомоторних симптомах (1.5.2) та при депресивних симптомах (1.5.22), а 1.5.23 вказує вести підозрювану чи діагностовану депресію разом із настановою NICE щодо депресії. NG23 опубліковано 12 листопада 2015 року, востаннє оновлено 15 квітня 2026 року.",
+            "detail": "Настанова NICE NG23, «Menopause: identification and management», рекомендація 1.5.24 (додана в оновленні 2024 року): «Розгляньте специфічну для менопаузи КПТ як варіант для людей із порушеннями сну (як-от нічні пробудження) у зв’язку з вазомоторними симптомами: додатково до інших варіантів лікування (включно із ЗГТ), або для людей, яким інші варіанти протипоказані, або для тих, хто не бажає їх пробувати». Суміжні рекомендації настанови охоплюють специфічну для менопаузи КПТ при вазомоторних симптомах (1.5.2) та КПТ при депресивних симптомах (1.5.22), а 1.5.23 вказує вести підозрювану чи діагностовану депресію разом із настановою NICE щодо депресії. NG23 опубліковано 12 листопада 2015 року, востаннє оновлено 15 квітня 2026 року.",
             "cite": "NICE · Настанова NG23, рекомендація 1.5.24 [2024]",
             "url": "https://www.nice.org.uk/guidance/ng23/chapter/Recommendations"
           },

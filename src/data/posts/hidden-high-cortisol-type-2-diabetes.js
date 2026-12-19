@@ -13,7 +13,7 @@ export default {
     "metaDesc": "About 1 in 4 people with difficult-to-control type 2 diabetes has an abnormal cortisol test. What the December 2026 data shows — and what treating it cost.",
     "excerpt": "Two studies now agree that about a quarter of people with stubborn type 2 diabetes have high cortisol. The trial that treated it is the part worth reading.",
     "meta": "13 December 2026 · 7 min read",
-    "lead": "A finding presented in December puts a treatable hormonal problem behind roughly a quarter of hard-to-control type 2 diabetes. It replicates an earlier study — and the trial that tried treating it tells a more complicated story than the headline.",
+    "lead": "A finding presented in December points to a potentially treatable hormonal problem in roughly a quarter of people with hard-to-control type 2 diabetes. It replicates an earlier study — and the trial that tried treating it tells a more complicated story than the headline.",
     "blocks": [
       {
         "t": "p",
@@ -41,7 +41,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "There is a more specific version of this problem for women, and it is worth knowing about whether or not you ever meet this research again. Oestrogen taken by mouth raises the protein that carries cortisol around in the blood. Because the standard test measures total cortisol rather than the free, active portion, that protein rise pushes the number up without anything being wrong. The Endocrine Society's guidance on diagnosing Cushing's syndrome puts the false-positive rate of the overnight test at roughly half of women taking the combined pill. CATALYST excluded women on hormonal contraception for exactly this reason — which is also a reminder that its prevalence figure was never measured in them."
+        "text": "There is a more specific version of this problem for women, and it is worth knowing about whether or not you ever meet this research again. Oestrogen taken by mouth raises the protein that carries cortisol around in the blood. Because the standard test measures total cortisol rather than the free, active portion, that protein rise pushes the number up without anything being wrong. The Endocrine Society's guidance on diagnosing Cushing's syndrome puts the false-positive rate of the overnight test at roughly half of women taking the combined pill. CATALYST left women on the contraceptive pill out of its screening for exactly this reason — which is also a reminder that its prevalence figure was never measured in them."
       },
       {
         "t": "h",
@@ -49,7 +49,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "This is the part that changes how the December headline reads. CAPTAIN-T2D is still only screening people; its drug, clofutriben, is in a dose-ranging trial whose results are not expected before the end of 2027. But CATALYST already ran the treatment half, and published it."
+        "text": "This is the part that changes how the December headline reads. CAPTAIN-T2D has so far reported only screening results; the dose-ranging part that tests its drug, clofutriben, is not expected to finish before the end of 2027. But CATALYST already ran the treatment half, and published it."
       },
       {
         "t": "p",
@@ -57,7 +57,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "The rest of the result is why this is not yet a treatment anyone is offering. Forty-six per cent of the people on mifepristone stopped taking it, against 18% on placebo; nearly three in ten stopped specifically because of a side effect, against one person on placebo. Serious adverse events ran at 31.9% on the drug versus 4.7% on placebo. Almost three in ten developed low potassium, which nobody on placebo did. And systolic blood pressure went up by about 10 mmHg compared with placebo, in a group where 89% already had hypertension — a third of them had to start a potassium-sparing diuretic during the trial."
+        "text": "The rest of the result is why this is not yet a treatment anyone is offering. Forty-six per cent of the people on mifepristone stopped taking it, against 18% on placebo; nearly three in ten stopped specifically because of a side effect, against one person on placebo. Serious adverse events ran at 31.9% on the drug versus 4.7% on placebo. Almost three in ten developed low potassium, which nobody on placebo did. And systolic blood pressure went up by about 10 mmHg compared with placebo, in a group where 89% already had hypertension — a third of those on the drug had to start a potassium-sparing diuretic during the trial."
       },
       {
         "t": "p",
@@ -69,7 +69,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "The useful version of this research is narrow and specific. If your type 2 diabetes is genuinely not responding — you are on several glucose-lowering medicines, your HbA1c is still sitting somewhere in the 7.5–11.5% range, and your blood pressure needs two or three drugs to hold it down — then there is now reasonable evidence that a cortisol problem is worth looking for, and it is a fair thing to raise with your diabetes team. Both trials recruited exactly that person."
+        "text": "The useful version of this research is narrow and specific. If your type 2 diabetes is genuinely not responding — you are on several glucose-lowering medicines and your HbA1c is still 7.5% or higher, particularly if your blood pressure also needs two or more drugs — then there is now reasonable evidence that a cortisol problem is worth looking for, and it is a fair thing to raise with your diabetes team. Both studies recruited people like this, although neither required everyone to be on blood-pressure medicines."
       },
       {
         "t": "p",
@@ -96,7 +96,7 @@ export default {
             "claim": "An earlier, peer-reviewed study put the figure at 23.8% of 1,057 adults, using the same test threshold.",
             "detail": "The CATALYST study screened 1,057 adults with type 2 diabetes and HbA1c 7.5–11.5% despite multiple glucose-lowering medicines, and found hypercortisolism in 23.8% (252 people). Diagnosis required post-dexamethasone cortisol above 1.8 µg/dL with a confirmed dexamethasone level of at least 140 ng/dL and common causes of false-positive results excluded. Published in Diabetes Care 2025;48:2012–2020; funded by Corcept Therapeutics.",
             "cite": "Diabetes Care · Prevalence study, 2025",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12635952/"
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12635953/"
           },
           {
             "claim": "Blocking cortisol lowered HbA1c substantially — but almost half the treated group stopped the drug, and blood pressure rose.",
@@ -106,13 +106,13 @@ export default {
           },
           {
             "claim": "Specialists reviewing the same data cautioned that an abnormal overnight test is a screening signal, not a diagnosis.",
-            "detail": "An editorial by Lynnette K. Nieman and Ranganath Muniyappa of the National Institutes of Health, published alongside the CATALYST papers, notes the roughly 10% false-positive rate of the dexamethasone suppression test — higher in older adults — and that the 1.8 µg/dL criterion \"maximizes sensitivity at the expense of specificity\". Because the study measured neither urinary free cortisol nor salivary cortisol, the authors write that it is uncertain whether participants had Cushing's syndrome at all, and that the cohort likely mixed overt Cushing's, mild autonomous cortisol secretion, non-functioning adrenal adenomas and false positives. Their recommendation is targeted further investigation of abnormal results rather than routine screening, noting the test \"is more useful as a rule-out test than a confirmatory one\". Diabetes Care 2025;48:1994–1996.",
+            "detail": "An editorial by Lynnette K. Nieman and Ranganath Muniyappa of the National Institutes of Health, published alongside the CATALYST papers, notes the roughly 10% false-positive rate of the dexamethasone suppression test — higher in older adults — and that the 1.8 µg/dL criterion \"maximizes sensitivity at the expense of specificity\". Because the study measured neither urinary free cortisol nor salivary cortisol, the authors write that it is uncertain whether participants had Cushing's syndrome at all, and that the cohort likely mixed overt Cushing's, mild autonomous cortisol secretion, non-functioning adrenal adenomas and false positives. They recommend that people with type 2 diabetes and an abnormal result be investigated further for Cushing's syndrome, and for excess aldosterone if they have high blood pressure, noting the test \"is more useful as a rule-out test than a confirmatory one\". Diabetes Care 2025;48:1994–1996.",
             "cite": "Diabetes Care · Editorial, 2025",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12635885/"
           },
           {
             "claim": "The overnight dexamethasone test misreads in roughly half of women taking the combined oral contraceptive pill.",
-            "detail": "Oestrogen taken by mouth increases cortisol-binding globulin, which raises measured total serum cortisol without a corresponding rise in biologically active free cortisol. The Endocrine Society's clinical practice guideline on diagnosing Cushing's syndrome reports false-positive overnight 1 mg dexamethasone suppression results in around 50% of women taking the oral contraceptive pill, and recommends the low-dose dexamethasone suppression test instead. A crossover study found results were accurate in almost all participants when the test was repeated one week after stopping the contraceptive. CATALYST excluded women using hormonal contraception from enrolment.",
+            "detail": "Oestrogen taken by mouth increases cortisol-binding globulin, which raises measured total serum cortisol without a corresponding rise in biologically active free cortisol. The Endocrine Society's clinical practice guideline on diagnosing Cushing's syndrome reports false-positive overnight 1 mg dexamethasone suppression results in around 50% of women taking the oral contraceptive pill, and advises stopping oestrogen-containing medicines for six weeks before testing or retesting where possible. A separate small crossover study of 13 women (Netherlands Journal of Medicine, 2016) found only one false positive a week after stopping the pill, and none at six weeks. CATALYST excluded women on the pill from screening and women using any hormonal contraception from its treatment trial.",
             "cite": "Endocrine Society · Clinical practice guideline",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
           }
@@ -138,7 +138,7 @@ export default {
     "faq": [
       {
         "q": "Should I ask for a cortisol test if my type 2 diabetes won't come down?",
-        "a": "If you are taking several glucose-lowering medicines and your HbA1c is still high — the trials recruited people between 7.5% and 11.5% — and especially if your blood pressure also needs two or more drugs, then yes, it is a reasonable thing to raise with your diabetes team. That is the exact group in which about one in four people had an abnormal result. It is not a reason to test everyone with type 2 diabetes, and a private cortisol test bought without that clinical picture is more likely to confuse things than clarify them."
+        "a": "If you are taking several glucose-lowering medicines and your HbA1c is still high — CATALYST recruited people between 7.5% and 11.5%, CAPTAIN-T2D 7.5% or higher — and especially if your blood pressure also needs two or more drugs, then yes, it is a reasonable thing to raise with your diabetes team. In studies of people like this, about one in four had an abnormal result. It is not a reason to test everyone with type 2 diabetes, and a private cortisol test bought without that clinical picture is more likely to confuse things than clarify them."
       },
       {
         "q": "Does an abnormal cortisol test mean I have Cushing's syndrome?",
@@ -146,7 +146,7 @@ export default {
       },
       {
         "q": "I'm on the pill, or on HRT — will that affect the test?",
-        "a": "The combined pill, yes, and substantially. Oestrogen taken by mouth raises the protein that carries cortisol in the blood, and because the standard test measures total rather than free cortisol, the number comes out falsely high — in roughly half of women on the pill, according to the Endocrine Society's guidance. The research trials excluded women on hormonal contraception for this reason. If a test is being arranged, tell whoever is arranging it what you are taking: there are ways round it, including repeating the test after a short break or using a different version of it. Oestrogen absorbed through the skin, as in patches and gels, does not raise that carrier protein in the same way as tablets, but it is still worth mentioning."
+        "a": "The combined pill, yes, and substantially. Oestrogen taken by mouth raises the protein that carries cortisol in the blood, and because the standard test measures total rather than free cortisol, the number comes out falsely high — in roughly half of women on the pill, according to the Endocrine Society's guidance. CATALYST left women on the pill out of its screening for this reason. If a test is being arranged, tell whoever is arranging it what you are taking: there are ways round it, including repeating it after a break (guidance suggests six weeks) or using a different test. Do not stop contraception without medical advice. Oestrogen absorbed through the skin, as in patches and gels, does not raise that carrier protein in the same way as tablets, but it is still worth mentioning."
       },
       {
         "q": "Is there a treatment for this yet?",
@@ -162,7 +162,7 @@ export default {
     "metaDesc": "Приблизно в 1 з 4 людей із важко контрольованим діабетом 2 типу тест на кортизол патологічний. Що показали дані грудня 2026 року — і чого коштувало лікування.",
     "excerpt": "Два дослідження тепер згодні: приблизно в чверті людей із важким діабетом 2 типу високий кортизол. Найцікавіше — у випробуванні, де його лікували.",
     "meta": "13 грудня 2026 · 7 хв читання",
-    "lead": "Результат, представлений у грудні, пояснює приблизно чверть випадків важко контрольованого діабету 2 типу виліковною гормональною проблемою. Він відтворює попереднє дослідження — а випробування, де це лікували, розповідає складнішу історію, ніж заголовок.",
+    "lead": "Результат, представлений у грудні, вказує на потенційно виліковну гормональну проблему приблизно в чверті людей із важко контрольованим діабетом 2 типу. Він відтворює попереднє дослідження — а випробування, де це лікували, розповідає складнішу історію, ніж заголовок.",
     "blocks": [
       {
         "t": "p",
@@ -190,7 +190,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Для жінок існує конкретніша версія цієї проблеми, і про неї варто знати незалежно від того, чи зустрінетеся ви колись із цим дослідженням. Естроген, прийнятий у таблетках, підвищує білок, що переносить кортизол у крові. Оскільки стандартний тест вимірює загальний кортизол, а не вільну, активну частину, це зростання білка піднімає цифру без будь-якої патології. Настанова Ендокринологічного товариства щодо діагностики синдрому Кушинга оцінює частоту хибнопозитивних результатів нічного тесту приблизно в половину жінок, які приймають комбіновані контрацептиви. CATALYST виключило жінок на гормональній контрацепції саме з цієї причини — що водночас нагадує: показник поширеності в них ніколи й не вимірювали."
+        "text": "Для жінок існує конкретніша версія цієї проблеми, і про неї варто знати незалежно від того, чи зустрінетеся ви колись із цим дослідженням. Естроген, прийнятий у таблетках, підвищує білок, що переносить кортизол у крові. Оскільки стандартний тест вимірює загальний кортизол, а не вільну, активну частину, це зростання білка піднімає цифру без будь-якої патології. Настанова Ендокринологічного товариства щодо діагностики синдрому Кушинга оцінює частоту хибнопозитивних результатів нічного тесту приблизно в половину жінок, які приймають комбіновані контрацептиви. CATALYST не брало жінок, які приймають контрацептивні таблетки, у скринінг саме з цієї причини — що водночас нагадує: показник поширеності в них ніколи й не вимірювали."
       },
       {
         "t": "h",
@@ -198,7 +198,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Саме ця частина змінює прочитання грудневого заголовка. CAPTAIN-T2D поки лише обстежує людей; його препарат клофутрибен проходить дослідження з підбору дози, результати якого не очікуються раніше кінця 2027 року. Але CATALYST уже провело лікувальну половину — і опублікувало її."
+        "text": "Саме ця частина змінює прочитання грудневого заголовка. CAPTAIN-T2D поки оприлюднило лише результати скринінгу; частина з підбору дози, де випробовують його препарат клофутрибен, не має завершитися раніше кінця 2027 року. Але CATALYST уже провело лікувальну половину — і опублікувало її."
       },
       {
         "t": "p",
@@ -206,7 +206,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Решта результату — причина, чому це поки не лікування, яке комусь пропонують. Сорок шість відсотків людей на міфепристоні припинили його приймати проти 18% на плацебо; майже троє з десяти припинили саме через побічний ефект, проти однієї людини на плацебо. Серйозні небажані явища траплялися у 31,9% проти 4,7% на плацебо. Майже у трьох із десяти розвинувся низький калій, чого не сталося в жодного на плацебо. А систолічний тиск зріс приблизно на 10 мм рт. ст. порівняно з плацебо — у групі, де 89% уже мали гіпертензію, і третині з них довелося почати калійзберігальний діуретик під час дослідження."
+        "text": "Решта результату — причина, чому це поки не лікування, яке комусь пропонують. Сорок шість відсотків людей на міфепристоні припинили його приймати проти 18% на плацебо; майже троє з десяти припинили саме через побічний ефект, проти однієї людини на плацебо. Серйозні небажані явища траплялися у 31,9% проти 4,7% на плацебо. Майже у трьох із десяти розвинувся низький калій, чого не сталося в жодного на плацебо. А систолічний тиск зріс приблизно на 10 мм рт. ст. порівняно з плацебо — у групі, де 89% уже мали гіпертензію, і третині тих, хто приймав препарат, довелося почати калійзберігальний діуретик під час дослідження."
       },
       {
         "t": "p",
@@ -218,7 +218,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Корисна версія цього дослідження вузька й конкретна. Якщо ваш діабет 2 типу справді не відповідає на лікування — ви приймаєте кілька цукрознижувальних препаратів, ваш HbA1c усе ще десь у межах 7,5–11,5%, а тиск тримається лише на двох чи трьох ліках, — то тепер є обґрунтовані підстави шукати проблему з кортизолом, і це справедливо порушити з вашою діабетичною командою. Обидва дослідження набирали саме таку людину."
+        "text": "Корисна версія цього дослідження вузька й конкретна. Якщо ваш діабет 2 типу справді не відповідає на лікування — ви приймаєте кілька цукрознижувальних препаратів, а ваш HbA1c усе ще 7,5% або вищий, особливо якщо тиск теж тримається лише на двох чи більше ліках, — то тепер є обґрунтовані підстави шукати проблему з кортизолом, і це справедливо порушити з вашою діабетичною командою. Обидва дослідження набирали таких людей, хоча жодне не вимагало, щоб усі приймали ліки від тиску."
       },
       {
         "t": "p",
@@ -245,7 +245,7 @@ export default {
             "claim": "Попереднє рецензоване дослідження дало 23,8% із 1 057 дорослих за тим самим порогом тесту.",
             "detail": "Дослідження CATALYST обстежило 1 057 дорослих із діабетом 2 типу та HbA1c 7,5–11,5% попри кілька цукрознижувальних препаратів і виявило гіперкортизолізм у 23,8% (252 особи). Діагноз вимагав кортизолу після дексаметазону вище 1,8 мкг/дл за підтвердженого рівня дексаметазону щонайменше 140 нг/дл і за виключення поширених причин хибнопозитивних результатів. Опубліковано в Diabetes Care 2025;48:2012–2020; фінансування Corcept Therapeutics.",
             "cite": "Diabetes Care · Дослідження поширеності, 2025",
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12635952/"
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12635953/"
           },
           {
             "claim": "Блокування кортизолу суттєво знизило HbA1c — але майже половина лікованих припинила приймати препарат, а тиск зріс.",
@@ -255,13 +255,13 @@ export default {
           },
           {
             "claim": "Фахівці, які переглянули ті самі дані, застерегли: патологічний нічний тест — це скринінговий сигнал, а не діагноз.",
-            "detail": "Редакційна стаття Lynnette K. Nieman та Ranganath Muniyappa з Національних інститутів здоров'я США, опублікована разом зі статтями CATALYST, зазначає приблизно 10% частоту хибнопозитивних результатів дексаметазонового супресивного тесту — вищу в людей старшого віку — і те, що критерій 1,8 мкг/дл «максимізує чутливість коштом специфічності». Оскільки дослідження не вимірювало ні вільного кортизолу сечі, ні кортизолу слини, автори пишуть, що невідомо, чи взагалі учасники мали синдром Кушинга, і що когорта, ймовірно, поєднала явний синдром Кушинга, м'яку автономну секрецію кортизолу, нефункціональні аденоми надниркових залоз і хибнопозитивні результати. Їхня рекомендація — цільове подальше обстеження патологічних результатів, а не рутинний скринінг; тест «корисніший для виключення, ніж для підтвердження». Diabetes Care 2025;48:1994–1996.",
+            "detail": "Редакційна стаття Lynnette K. Nieman та Ranganath Muniyappa з Національних інститутів здоров'я США, опублікована разом зі статтями CATALYST, зазначає приблизно 10% частоту хибнопозитивних результатів дексаметазонового супресивного тесту — вищу в людей старшого віку — і те, що критерій 1,8 мкг/дл «максимізує чутливість коштом специфічності». Оскільки дослідження не вимірювало ні вільного кортизолу сечі, ні кортизолу слини, автори пишуть, що невідомо, чи взагалі учасники мали синдром Кушинга, і що когорта, ймовірно, поєднала явний синдром Кушинга, м'яку автономну секрецію кортизолу, нефункціональні аденоми надниркових залоз і хибнопозитивні результати. Вони рекомендують людей із діабетом 2 типу й патологічним результатом обстежувати далі на синдром Кушинга, а за високого тиску — й на надлишок альдостерону; тест «корисніший для виключення, ніж для підтвердження». Diabetes Care 2025;48:1994–1996.",
             "cite": "Diabetes Care · Редакційна стаття, 2025",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12635885/"
           },
           {
             "claim": "Нічний дексаметазоновий тест хибить приблизно в половини жінок, які приймають комбіновані оральні контрацептиви.",
-            "detail": "Естроген, прийнятий у таблетках, підвищує кортизолзв'язувальний глобулін, що піднімає виміряний загальний кортизол сироватки без відповідного зростання біологічно активного вільного кортизолу. Клінічна настанова Ендокринологічного товариства з діагностики синдрому Кушинга повідомляє про хибнопозитивні результати нічного тесту з 1 мг дексаметазону приблизно в 50% жінок, які приймають оральні контрацептиви, і рекомендує натомість низькодозовий дексаметазоновий супресивний тест. Перехресне дослідження виявило, що результати були точними майже в усіх учасниць, якщо тест повторювали через тиждень після припинення контрацепції. CATALYST виключало жінок на гормональній контрацепції з набору.",
+            "detail": "Естроген, прийнятий у таблетках, підвищує кортизолзв'язувальний глобулін, що піднімає виміряний загальний кортизол сироватки без відповідного зростання біологічно активного вільного кортизолу. Клінічна настанова Ендокринологічного товариства з діагностики синдрому Кушинга повідомляє про хибнопозитивні результати нічного тесту з 1 мг дексаметазону приблизно в 50% жінок, які приймають оральні контрацептиви, і радить, якщо можливо, припинити приймати препарати з естрогеном за шість тижнів до тестування чи повторного тесту. Окреме невелике перехресне дослідження за участю 13 жінок (Netherlands Journal of Medicine, 2016) виявило лише один хибнопозитивний результат через тиждень після припинення таблеток і жодного через шість тижнів. CATALYST не брало жінок на таблетках у скринінг, а жінок на будь-якій гормональній контрацепції — у лікувальне випробування.",
             "cite": "Ендокринологічне товариство · Клінічна настанова",
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2386281/"
           }
@@ -287,7 +287,7 @@ export default {
     "faq": [
       {
         "q": "Чи варто просити тест на кортизол, якщо мій діабет 2 типу не вдається контролювати?",
-        "a": "Якщо ви приймаєте кілька цукрознижувальних препаратів, а HbA1c усе ще високий — у дослідження набирали людей із показником від 7,5% до 11,5% — і особливо якщо тиск теж тримається лише на двох чи більше ліках, то так, це розумно порушити з вашою діабетичною командою. Саме в цій групі приблизно в однієї з чотирьох людей результат був патологічним. Це не підстава обстежувати всіх із діабетом 2 типу, а приватний тест на кортизол, куплений без такої клінічної картини, радше заплутає, ніж прояснить."
+        "a": "Якщо ви приймаєте кілька цукрознижувальних препаратів, а HbA1c усе ще високий — CATALYST набирало людей із показником від 7,5% до 11,5%, CAPTAIN-T2D — від 7,5% — і особливо якщо тиск теж тримається лише на двох чи більше ліках, то так, це розумно порушити з вашою діабетичною командою. У дослідженнях таких людей приблизно в однієї з чотирьох результат був патологічним. Це не підстава обстежувати всіх із діабетом 2 типу, а приватний тест на кортизол, куплений без такої клінічної картини, радше заплутає, ніж прояснить."
       },
       {
         "q": "Чи означає патологічний тест на кортизол, що в мене синдром Кушинга?",
@@ -295,7 +295,7 @@ export default {
       },
       {
         "q": "Я приймаю контрацептиви або ЗГТ — чи вплине це на тест?",
-        "a": "Комбіновані контрацептиви — так, і суттєво. Естроген у таблетках підвищує білок, що переносить кортизол у крові, а оскільки стандартний тест вимірює загальний, а не вільний кортизол, цифра виходить хибно високою — приблизно в половини жінок на таблетках, за даними настанови Ендокринологічного товариства. Дослідження саме через це виключали жінок на гормональній контрацепції. Якщо тест призначають, скажіть тому, хто його призначає, що ви приймаєте: обхідні шляхи є, зокрема повторити тест після короткої перерви або використати іншу його версію. Естроген, що всмоктується через шкіру, як у пластирях і гелях, не підвищує цей білок-переносник так само, як таблетки, але згадати про нього все одно варто."
+        "a": "Комбіновані контрацептиви — так, і суттєво. Естроген у таблетках підвищує білок, що переносить кортизол у крові, а оскільки стандартний тест вимірює загальний, а не вільний кортизол, цифра виходить хибно високою — приблизно в половини жінок на таблетках, за даними настанови Ендокринологічного товариства. CATALYST саме через це не брало жінок на таблетках у скринінг. Якщо тест призначають, скажіть тому, хто його призначає, що ви приймаєте: обхідні шляхи є, зокрема повторити тест після перерви (настанова радить шість тижнів) або використати інший тест. Не припиняйте контрацепцію без поради лікаря. Естроген, що всмоктується через шкіру, як у пластирях і гелях, не підвищує цей білок-переносник так само, як таблетки, але згадати про нього все одно варто."
       },
       {
         "q": "Чи є вже лікування для цього?",

@@ -105,7 +105,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Five more were recruiting in the UK when I last checked the registry: the [zimislecel cell-replacement study](https://clinicaltrials.gov/study/NCT04786262), which runs about 28 sites including British ones; the [baricitinib tablet](https://clinicaltrials.gov/study/NCT07222332) in people recently diagnosed; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), which also tests teplizumab in the newly diagnosed; [TrialNet](https://clinicaltrials.gov/study/NCT00097292), the free screening programme for relatives of someone with type 1, whose UK site is in Bristol; and [ELSA](https://www.isrctn.com/ISRCTN97974414), free childhood screening that runs only in the UK. The seventh, the frexalimab FABULINUS study, is still running but has closed to new participants."
+        "text": "Four more were recruiting in the UK when I last checked the registry: the [zimislecel cell-replacement study](https://clinicaltrials.gov/study/NCT04786262), which runs about 28 sites including British ones; the [baricitinib tablet](https://clinicaltrials.gov/study/NCT07222332) in people recently diagnosed; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), which also tests teplizumab in the newly diagnosed; and [ELSA](https://www.isrctn.com/ISRCTN97974414), free childhood screening that runs only in the UK. [TrialNet](https://clinicaltrials.gov/study/NCT00097292), the screening programme for relatives of someone with type 1, is also in the tracker, but its screening is currently unavailable to UK residents. The seventh, the frexalimab FABULINUS study, is still running but has closed to new participants."
       },
       {
         "t": "p",
@@ -121,7 +121,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "A few practical notes. Many prevention and early-intervention trials (including the path to teplizumab) start with autoantibody screening, which relatives of people with type 1 can often get free through research programmes like TrialNet and, in the UK, ELSA. Trials have strict criteria — age, how long you’ve had diabetes, how much of your own insulin is left — so don’t be discouraged if one doesn’t fit; another may. And never stop or change your current treatment for a trial without your diabetes team; bring the study’s page to your appointment and decide together."
+        "text": "A few practical notes. Many prevention and early-intervention trials (including the path to teplizumab) start with autoantibody screening, which relatives of people with type 1 can often get free through research programmes like ELSA in the UK or TrialNet elsewhere. Trials have strict criteria — age, how long you’ve had diabetes, how much of your own insulin is left — so don’t be discouraged if one doesn’t fit; another may. And never stop or change your current treatment for a trial without your diabetes team; bring the study’s page to your appointment and decide together."
       },
       {
         "t": "p",
@@ -214,7 +214,7 @@ export default {
       },
       {
         "q": "Can I join a type 1 diabetes trial?",
-        "a": "Possibly. Each trial has strict criteria — age, how long you’ve had diabetes, how much of your own insulin remains, and where you live. Use the tracker above to find studies that fit, click through to ClinicalTrials.gov for live recruiting status and contacts, and discuss any trial with your diabetes team before doing anything. Relatives of people with type 1 can also get free autoantibody screening through TrialNet or ELSA, which opens the door to prevention trials."
+        "a": "Possibly. Each trial has strict criteria — age, how long you’ve had diabetes, how much of your own insulin remains, and where you live. Use the tracker above to find studies that fit, click through to ClinicalTrials.gov for live recruiting status and contacts, and discuss any trial with your diabetes team before doing anything. Relatives of people with type 1 can also get free autoantibody screening through ELSA in the UK or TrialNet elsewhere, which opens the door to prevention trials."
       },
       {
         "q": "Do cell-replacement cures require lifelong anti-rejection drugs?",
@@ -222,7 +222,7 @@ export default {
       },
       {
         "q": "Are any of these trials open in the UK?",
-        "a": "Yes. Seven of the twenty programmes in the tracker have a UK arm. Teplizumab is no longer a trial at all — NICE recommended it for NHS use in England and Wales in July 2026 for people aged 8 and over with stage 2 type 1. Five others were recruiting in Britain at the last check: the zimislecel cell-replacement study, the baricitinib tablet, βETA PRESERVE, TrialNet screening (UK site in Bristol) and ELSA, the UK-only childhood screening study. Set the tracker's country filter to the United Kingdom, then confirm today's status on each trial's own registry page."
+        "a": "Yes. Seven of the twenty programmes in the tracker have a UK arm. Teplizumab is no longer a trial at all — NICE recommended it for NHS use in England and Wales in July 2026 for people aged 8 and over with stage 2 type 1. Four others were recruiting in Britain at the last check: the zimislecel cell-replacement study, the baricitinib tablet, βETA PRESERVE and ELSA, the UK-only childhood screening study. TrialNet screening is currently unavailable to UK residents. Set the tracker's country filter to the United Kingdom, then confirm today's status on each trial's own registry page."
       },
       {
         "q": "What about teplizumab — how do I get it?",
@@ -329,7 +329,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Ще п’ять набирали учасників у Британії на момент останньої перевірки реєстру: [дослідження заміщення клітин зиміслецелом](https://clinicaltrials.gov/study/NCT04786262), яке працює приблизно в 28 центрах, зокрема британських; [таблетка барицитинібу](https://clinicaltrials.gov/study/NCT07222332) для недавно діагностованих; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), де теплізумаб тестують у недавно діагностованих; [TrialNet](https://clinicaltrials.gov/study/NCT00097292), безкоштовна програма скринінгу для родичів людей із типом 1, британський центр якої — у Бристолі; та [ELSA](https://www.isrctn.com/ISRCTN97974414), безкоштовний скринінг дітей, який проводять лише у Британії. Сьоме, дослідження фрексалімабу FABULINUS, триває, але вже не набирає нових учасників."
+        "text": "Ще чотири набирали учасників у Британії на момент останньої перевірки реєстру: [дослідження заміщення клітин зиміслецелом](https://clinicaltrials.gov/study/NCT04786262), яке працює приблизно в 28 центрах, зокрема британських; [таблетка барицитинібу](https://clinicaltrials.gov/study/NCT07222332) для недавно діагностованих; [βETA PRESERVE](https://clinicaltrials.gov/study/NCT07088068), де теплізумаб тестують у недавно діагностованих; та [ELSA](https://www.isrctn.com/ISRCTN97974414), безкоштовний скринінг дітей, який проводять лише у Британії. У трекері є також [TrialNet](https://clinicaltrials.gov/study/NCT00097292), програма скринінгу для родичів людей із типом 1, але зараз її скринінг недоступний жителям Британії. Сьоме, дослідження фрексалімабу FABULINUS, триває, але вже не набирає нових учасників."
       },
       {
         "t": "p",
@@ -345,7 +345,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Кілька практичних порад. Багато профілактичних досліджень і досліджень раннього втручання (зокрема шлях до теплізумабу) починаються зі скринінгу на автоантитіла, який родичі людей із діабетом 1 типу часто можуть пройти безкоштовно через дослідницькі програми на кшталт TrialNet, а у Британії — ELSA. У досліджень суворі критерії — вік, скільки років ви живете з діабетом, скільки власного інсуліну залишилося — тож не варто втрачати надію, якщо одне не підходить; може підійти інше. І ніколи не припиняйте й не змінюйте поточне лікування заради дослідження, не порадившись із лікарями, які ведуть ваш діабет; покажіть їм сторінку дослідження на прийомі й ухваліть рішення разом."
+        "text": "Кілька практичних порад. Багато профілактичних досліджень і досліджень раннього втручання (зокрема шлях до теплізумабу) починаються зі скринінгу на автоантитіла, який родичі людей із діабетом 1 типу часто можуть пройти безкоштовно через дослідницькі програми: у Британії — ELSA, в інших країнах — TrialNet. У досліджень суворі критерії — вік, скільки років ви живете з діабетом, скільки власного інсуліну залишилося — тож не варто втрачати надію, якщо одне не підходить; може підійти інше. І ніколи не припиняйте й не змінюйте поточне лікування заради дослідження, не порадившись із лікарями, які ведуть ваш діабет; покажіть їм сторінку дослідження на прийомі й ухваліть рішення разом."
       },
       {
         "t": "p",
@@ -438,7 +438,7 @@ export default {
       },
       {
         "q": "Чи можу я долучитися до дослідження діабету 1 типу?",
-        "a": "Можливо. У кожного дослідження суворі критерії — вік, скільки років ви живете з діабетом, скільки власного інсуліну залишилося й де ви живете. Скористайтеся трекером вище, щоб знайти підходящі дослідження, перейдіть на ClinicalTrials.gov, щоб дізнатися актуальний статус набору й контакти, і обговоріть будь-яке дослідження з лікарями, які ведуть ваш діабет, перш ніж щось робити. Родичі людей із діабетом 1 типу також можуть пройти безкоштовний скринінг на автоантитіла через TrialNet або ELSA — це відкриває шлях до профілактичних досліджень."
+        "a": "Можливо. У кожного дослідження суворі критерії — вік, скільки років ви живете з діабетом, скільки власного інсуліну залишилося й де ви живете. Скористайтеся трекером вище, щоб знайти підходящі дослідження, перейдіть на ClinicalTrials.gov, щоб дізнатися актуальний статус набору й контакти, і обговоріть будь-яке дослідження з лікарями, які ведуть ваш діабет, перш ніж щось робити. Родичі людей із діабетом 1 типу також можуть пройти безкоштовний скринінг на автоантитіла через ELSA у Британії або TrialNet в інших країнах — це відкриває шлях до профілактичних досліджень."
       },
       {
         "q": "Чи потребують лікування із заміною клітин довічних препаратів проти відторгнення?",
@@ -446,7 +446,7 @@ export default {
       },
       {
         "q": "Чи доступні ці дослідження у Великій Британії?",
-        "a": "Так. Сім із двадцяти програм у трекері мають британські центри. Теплізумаб уже не дослідження: NICE рекомендував його для NHS в Англії та Вельсі в липні 2026 року для людей віком від 8 років із 2-ю стадією типу 1. Ще п’ять набирали учасників у Британії на момент останньої перевірки: дослідження зиміслецелу, таблетка барицитинібу, βETA PRESERVE, скринінг TrialNet (британський центр у Бристолі) та ELSA — скринінг дітей, який проводять лише у Британії. У трекері оберіть фільтр країни «Велика Британія» і перевірте статус на сторінці кожного дослідження."
+        "a": "Так. Сім із двадцяти програм у трекері мають британські центри. Теплізумаб уже не дослідження: NICE рекомендував його для NHS в Англії та Вельсі в липні 2026 року для людей віком від 8 років із 2-ю стадією типу 1. Ще чотири набирали учасників у Британії на момент останньої перевірки: дослідження зиміслецелу, таблетка барицитинібу, βETA PRESERVE та ELSA — скринінг дітей, який проводять лише у Британії. Скринінг TrialNet зараз недоступний жителям Британії. У трекері оберіть фільтр країни «Велика Британія» і перевірте статус на сторінці кожного дослідження."
       },
       {
         "q": "А теплізумаб — як його отримати?",

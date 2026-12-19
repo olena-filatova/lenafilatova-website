@@ -15,9 +15,9 @@ export default {
     "title": "Cochrane on turmeric for knee pain: the scores barely moved, but people said it helped",
     "seoTitle": "Turmeric for Knee Arthritis: What Cochrane Found",
     "metaDesc": "A Cochrane review of 9 trials and 1,245 people found turmeric may do little for knee osteoarthritis pain — with one result that went the other way.",
-    "excerpt": "Nine trials, 1,245 people: turmeric moved knee pain by less than the reviewers' own threshold for a noticeable difference. One outcome did favour it.",
+    "excerpt": "Nine trials, 1,245 people: turmeric moved knee pain by less than the reviewers' own threshold for a noticeable difference. Only one outcome was rated a possible improvement.",
     "meta": "12 December 2026 · 7 min read",
-    "lead": "A Cochrane review published on 19 November concluded that turmeric supplements may make little or no difference to pain, function or quality of life in knee osteoarthritis. That is the headline, and it is a fair one. The more interesting part of the review is the single outcome where turmeric did beat placebo, and what the gap between that result and all the others tells you.",
+    "lead": "A Cochrane review published on 19 November concluded that turmeric supplements may make little or no difference to pain, function or quality of life in knee osteoarthritis. That is the headline, and it is a fair one. The more interesting part of the review is the single outcome the reviewers say turmeric may improve, and what the gap between that result and all the others tells you.",
     "blocks": [
       {
         "t": "p",
@@ -33,7 +33,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Participants were also asked a blunter question: did this treatment work for you? On placebo, 107 people in every 1,000 said yes. On turmeric, 191 did — a risk ratio of 1.78, with a confidence interval from 1.19 to 2.67. Close to double, and the interval does not cross one. It is the one outcome in the whole review where turmeric clearly came out ahead."
+        "text": "Participants were also asked a blunter question: did this treatment work for you? On placebo, 107 people in every 1,000 said yes. On turmeric, 191 did — a risk ratio of 1.78, with a confidence interval from 1.19 to 2.67. Close to double, and the interval does not cross one. It is the one outcome in the whole review that the authors say turmeric may improve."
       },
       {
         "t": "p",
@@ -49,11 +49,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "A detail from this review has been travelling faster than the review itself: that ten trials were thrown out as untrustworthy. That is not what happened. Ten trials raised concerns during trustworthiness screening and were placed in a holding category called awaiting classification, pending clarification from their authors. They were left out of the analyses because those queries went unanswered, not because anything was proven wrong with them. Unresolved is not the same as discredited, and the distinction matters if those authors ever reply."
+        "text": "A detail from this review has been travelling faster than the review itself: that ten trials were thrown out as untrustworthy. That is not what happened. Ten trials raised concerns during trustworthiness screening and were placed in a holding category called awaiting classification, pending clarification from their authors. They were left out of the analyses because those concerns remained unresolved, not because anything was proven wrong with them. Unresolved is not the same as discredited, and the distinction matters if those questions are ever resolved."
       },
       {
         "t": "p",
-        "text": "What the screening does explain is why this review reads so differently from the ones before it. Earlier systematic reviews generally found that turmeric improved pain and physical function. They did not apply this screening, and they often included trials that diagnosed osteoarthritis from X-rays alone, used non-oral preparations, or tested curcumin blended with other active ingredients. Narrow the entry criteria and screen the trials, and the effect shrinks. That is the real story here, and it is a story about method rather than about turmeric."
+        "text": "What the screening may help explain is why this review reads so differently from the ones before it. Earlier systematic reviews generally found that turmeric improved pain and physical function. They did not apply this screening, and they often included trials that diagnosed osteoarthritis from X-rays alone, used non-oral preparations, or tested curcumin blended with other active ingredients. Narrow the entry criteria and screen the trials, and the effect appears to shrink. That is the real story here, and it is a story about method rather than about turmeric."
       },
       {
         "t": "h",
@@ -69,7 +69,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Three limits are worth carrying away. Every trial was in knee osteoarthritis, so there is nothing here about hands or hips — and hands are where a great many women in their forties and fifties first notice stiffness. Every trial ran for three months or less, which for a condition measured in decades is barely a look. And \"turmeric\" was not one product: curcuminoid content across the trials ranged from 23% to 88%, two used extracts with essential oils, and one used a formulation designed to be absorbed better. Lumping those together is a compromise the reviewers had to make, and it is part of why the certainty of the evidence was downgraded."
+        "text": "Three limits are worth carrying away. Every trial was in knee osteoarthritis, so there is nothing here about hands or hips — and hands are where a great many women in their forties and fifties first notice stiffness. Every trial ran for three months or less, which for a condition measured in decades is barely a look. And \"turmeric\" was not one product: in the four trials using standardised or rhizome extracts curcuminoid content ranged from 23% to 88%, two used extracts with essential oils, and one used a formulation designed to be absorbed better. Lumping those together is a compromise the reviewers had to make, and it is part of why the certainty of the evidence was downgraded."
       },
       {
         "t": "p",
@@ -147,7 +147,7 @@ export default {
       },
       {
         "q": "Is turmeric safe to take for joint pain?",
-        "a": "Nothing in this review suggests otherwise over three months, but the evidence is too weak to call it settled. Side effects were reported by 226 people per 1,000 on turmeric and 224 per 1,000 on placebo, and no serious adverse events were linked to turmeric in any trial. All of the safety findings were graded very low-certainty, and no trial ran longer than ninety days, so there is nothing here about taking it for years. Turmeric can interact with some medicines, so a pharmacist is the right person to ask before adding it to anything you already take."
+        "a": "Nothing in this review suggests otherwise over three months, but the evidence is too weak to call it settled. Side effects were reported by 226 people per 1,000 on turmeric and 224 per 1,000 on placebo, and no serious adverse events were linked to turmeric in any of the placebo-controlled trials. All of the safety findings were graded very low-certainty, and no trial ran longer than ninety days, so there is nothing here about taking it for years. Turmeric can interact with some medicines, so a pharmacist is the right person to ask before adding it to anything you already take."
       }
     ]
   },
@@ -157,9 +157,9 @@ export default {
     "title": "Кокранівський огляд про куркуму для колін: показники майже не зрушили, але люди казали, що допомогло",
     "seoTitle": "Куркума при артрозі коліна: що показав Кокран",
     "metaDesc": "Кокранівський огляд 9 досліджень за участю 1 245 людей: куркума майже не змінює біль при артрозі коліна — з одним результатом на її користь.",
-    "excerpt": "Дев’ять досліджень, 1 245 людей: куркума зменшила біль у коліні менше, ніж поріг помітної різниці, який встановили самі автори. Один показник був на її боці.",
+    "excerpt": "Дев’ять досліджень, 1 245 людей: куркума зменшила біль у коліні менше, ніж поріг помітної різниці, який встановили самі автори. Лише щодо одного показника автори допускають покращення.",
     "meta": "12 грудня 2026 · 6 хв читання",
-    "lead": "Кокранівський огляд, опублікований 19 листопада, дійшов висновку, що добавки з куркумою можуть майже не впливати на біль, функцію чи якість життя при артрозі колінного суглоба. Це головний підсумок, і він чесний. Але найцікавіше в огляді — єдиний показник, за яким куркума таки перевершила плацебо, і те, що говорить розрив між цим результатом і всіма іншими.",
+    "lead": "Кокранівський огляд, опублікований 19 листопада, дійшов висновку, що добавки з куркумою можуть майже не впливати на біль, функцію чи якість життя при артрозі колінного суглоба. Це головний підсумок, і він чесний. Але найцікавіше в огляді — єдиний показник, який, за словами авторів, куркума може покращити, і те, що говорить розрив між цим результатом і всіма іншими.",
     "blocks": [
       {
         "t": "p",
@@ -175,7 +175,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Учасників також запитували пряміше: чи спрацювало для вас це лікування? На плацебо «так» відповіли 107 осіб із кожної тисячі. На куркумі — 191, тобто відносний ризик 1,78 із довірчим інтервалом від 1,19 до 2,67. Майже вдвічі більше, і інтервал не перетинає одиницю. Це єдиний показник у всьому огляді, де куркума чітко вийшла вперед."
+        "text": "Учасників також запитували пряміше: чи спрацювало для вас це лікування? На плацебо «так» відповіли 107 осіб із кожної тисячі. На куркумі — 191, тобто відносний ризик 1,78 із довірчим інтервалом від 1,19 до 2,67. Майже вдвічі більше, і інтервал не перетинає одиницю. Це єдиний показник у всьому огляді, який, на думку авторів, куркума може покращити."
       },
       {
         "t": "p",
@@ -191,11 +191,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Одна деталь цього огляду розходиться швидше за сам огляд: нібито десять досліджень викинули як недостовірні. Сталося не це. Десять досліджень викликали запитання під час перевірки на достовірність і були переведені до категорії «очікують на класифікацію» — до роз’яснень від їхніх авторів. Їх не включили в аналіз, бо ці запити лишилися без відповіді, а не тому, що в них щось довели хибним. «Нерозв’язано» — не те саме, що «спростовано», і ця різниця матиме значення, якщо автори колись відповідуть."
+        "text": "Одна деталь цього огляду розходиться швидше за сам огляд: нібито десять досліджень викинули як недостовірні. Сталося не це. Десять досліджень викликали запитання під час перевірки на достовірність і були переведені до категорії «очікують на класифікацію» — до роз’яснень від їхніх авторів. Їх не включили в аналіз, бо ці запитання лишилися нерозв’язаними, а не тому, що в них щось довели хибним. «Нерозв’язано» — не те саме, що «спростовано», і ця різниця матиме значення, якщо ці запитання колись вдасться зняти."
       },
       {
         "t": "p",
-        "text": "Зате перевірка пояснює, чому цей огляд так відрізняється від попередніх. Раніші систематичні огляди зазвичай знаходили, що куркума зменшує біль і покращує фізичну функцію. Вони не застосовували такої перевірки й часто включали дослідження, де артроз діагностували лише за рентгеном, де використовували неоральні форми або куркумін у суміші з іншими активними речовинами. Звузьте критерії відбору й перевірте дослідження — і ефект зменшується. Це і є справжня суть історії, і вона радше про метод, ніж про куркуму."
+        "text": "Зате перевірка, ймовірно, частково пояснює, чому цей огляд так відрізняється від попередніх. Раніші систематичні огляди зазвичай знаходили, що куркума зменшує біль і покращує фізичну функцію. Вони не застосовували такої перевірки й часто включали дослідження, де артроз діагностували лише за рентгеном, де використовували неоральні форми або куркумін у суміші з іншими активними речовинами. Звузьте критерії відбору й перевірте дослідження — і ефект, схоже, зменшується. Це і є справжня суть історії, і вона радше про метод, ніж про куркуму."
       },
       {
         "t": "h",
@@ -211,7 +211,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Три обмеження варто забрати із собою. Усі дослідження стосувалися артрозу коліна, тож тут немає нічого про кисті чи кульшові суглоби — а саме в кистях дуже багато жінок за сорок і п’ятдесят уперше помічають скутість. Усі дослідження тривали три місяці або менше, що для стану, який вимірюють десятиліттями, — лише побіжний погляд. І «куркума» не була одним продуктом: вміст куркуміноїдів у дослідженнях коливався від 23% до 88%, у двох використали екстракти з ефірними оліями, а в одному — формулу, розроблену для кращого засвоєння. Об’єднати їх було вимушеним компромісом авторів, і це частина причини, чому певність доказів знизили."
+        "text": "Три обмеження варто забрати із собою. Усі дослідження стосувалися артрозу коліна, тож тут немає нічого про кисті чи кульшові суглоби — а саме в кистях дуже багато жінок за сорок і п’ятдесят уперше помічають скутість. Усі дослідження тривали три місяці або менше, що для стану, який вимірюють десятиліттями, — лише побіжний погляд. І «куркума» не була одним продуктом: у чотирьох дослідженнях зі стандартизованими екстрактами чи екстрактами кореневища вміст куркуміноїдів коливався від 23% до 88%, у двох використали екстракти з ефірними оліями, а в одному — формулу, розроблену для кращого засвоєння. Об’єднати їх було вимушеним компромісом авторів, і це частина причини, чому певність доказів знизили."
       },
       {
         "t": "p",
@@ -289,7 +289,7 @@ export default {
       },
       {
         "q": "Чи безпечно приймати куркуму від болю в суглобах?",
-        "a": "Ніщо в цьому огляді не свідчить про протилежне на горизонті трьох місяців, але доказів замало, щоб вважати питання закритим. Про побічні ефекти повідомили 226 осіб на тисячу на куркумі та 224 на тисячу на плацебо, і в жодному дослідженні серйозних небажаних подій не пов’язали з куркумою. Усі висновки щодо безпечності оцінено як докази дуже низької певності, і жодне дослідження не тривало довше за дев’яносто днів, тож про багаторічний прийом тут немає нічого. Куркума може взаємодіяти з деякими ліками, тож перед тим, як додавати її до вже призначеного лікування, варто запитати фармацевта."
+        "a": "Ніщо в цьому огляді не свідчить про протилежне на горизонті трьох місяців, але доказів замало, щоб вважати питання закритим. Про побічні ефекти повідомили 226 осіб на тисячу на куркумі та 224 на тисячу на плацебо, і в жодному з плацебо-контрольованих досліджень серйозних небажаних подій не пов’язали з куркумою. Усі висновки щодо безпечності оцінено як докази дуже низької певності, і жодне дослідження не тривало довше за дев’яносто днів, тож про багаторічний прийом тут немає нічого. Куркума може взаємодіяти з деякими ліками, тож перед тим, як додавати її до вже призначеного лікування, варто запитати фармацевта."
       }
     ]
   }
