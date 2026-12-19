@@ -41,7 +41,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "At three months, nothing had changed in either group. At six months, both groups had a statistically significant increase in hair count compared with where they started — and there was no significant difference between the two groups, at either time point. Itching of the scalp went up in both groups, and was significantly more common with minoxidil than with rosemary oil."
+        "text": "At three months, hair count had not changed in either group. At six months, both groups had a statistically significant increase in hair count compared with where they started — and there was no significant difference between the two groups, at either time point. Itching of the scalp went up in both groups, and was significantly more common with minoxidil than with rosemary oil."
       },
       {
         "t": "p",
@@ -57,11 +57,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Take a moment with those two lines. A square centimetre of scalp in trials of this kind carries a little over two hundred hairs to begin with. So the rosemary result is roughly three extra hairs in every hundred, after six months of applying oil twice a day. It is not nothing — it is a real, measured, statistically significant change. It is also nowhere near what the before-and-after photographs on social media are implying."
+        "text": "Take a moment with those two lines. A square centimetre of scalp in the rosemary group carried about 123 hairs to begin with. So the rosemary result is roughly five or six extra hairs in every hundred, after six months of applying oil twice a day. It is not nothing — it is a real, measured, statistically significant change. It is also nowhere near what the before-and-after photographs on social media are implying."
       },
       {
         "t": "p",
-        "text": "And the spread around those averages is four to ten times the average itself. That matters for the famous headline, because \"no significant difference between the groups\" is being read as \"the two treatments are equally good\". It does not mean that. With numbers that scattered and fifty people per arm, a trial of this size could not have detected a real difference between the two unless it was very large. Failing to find a difference is not the same as showing there isn't one — and this trial was never designed to show the two were equivalent."
+        "text": "And the spread around those averages is roughly five to ten times the average itself. That matters for the famous headline, because \"no significant difference between the groups\" is being read as \"the two treatments are equally good\". It does not mean that. With numbers that scattered and fifty people per arm, a trial of this size could not have detected a real difference between the two unless it was very large. Failing to find a difference is not the same as showing there isn't one — and this trial was never designed to show the two were equivalent."
       },
       {
         "t": "h",
@@ -81,7 +81,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Both groups in the 2015 trial got an active treatment. There was no third group rubbing in something inert. That matters more than it sounds, because hair counts drift on their own: shedding is seasonal, people who join a hair trial start handling their hair more gently, and being measured changes behaviour. With no dummy arm, there is no way to know how much of the six-month improvement in either group was the treatment at all. The trial was also single-blind, meaning the participants did not know which product they had, but the assessors were not blinded in the same way."
+        "text": "Both groups in the 2015 trial got an active treatment. There was no third group rubbing in something inert. That matters more than it sounds, because hair counts drift on their own: shedding is seasonal, people who join a hair trial start handling their hair more gently, and being measured changes behaviour. With no dummy arm, there is no way to know how much of the six-month improvement in either group was the treatment at all. The trial is also described as only single-blind, so not everyone involved was kept unaware of who was using what."
       },
       {
         "t": "h",
@@ -109,11 +109,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "The 2015 trial used minoxidil 2%. A 2026 systematic review with network meta-analysis placed all the treatments for male pattern hair loss into one statistical network, using change in hair density at 24 weeks as the outcome. In it, topical 5% minoxidil beat rosemary oil by 15.17 hairs per square centimetre, with a credible interval of 2.87 to 27.39 — a difference the analysis treats as real."
+        "text": "The 2015 trial used minoxidil 2%. A 2026 systematic review with network meta-analysis placed off-label treatments and minoxidil for male pattern hair loss into one statistical network, using change in hair density at 24 weeks as the outcome. In it, topical 5% minoxidil beat rosemary oil by 15.17 hairs per square centimetre, with a credible interval of 2.87 to 27.39 — a difference the analysis treats as real."
       },
       {
         "t": "p",
-        "text": "Hold that against the rosemary gain of about 6.8 hairs per square centimetre in the original trial, and the shape of the evidence becomes clear. Rosemary oil is not useless. It is at the bottom of a list, and the gap between it and a treatment you can buy in a UK pharmacy is larger than the effect rosemary produced in the first place."
+        "text": "Hold that against the rosemary gain of about 6.8 hairs per square centimetre in the original trial, and the shape of the evidence becomes clear. Rosemary oil is not useless. The review does not name it among the effective options in its summary, and the gap between it and a treatment you can buy in a UK pharmacy is larger than the effect rosemary produced in the first place."
       },
       {
         "t": "h",
@@ -141,7 +141,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "They are not magic either, and the official advice is honest about the timescale. The 2% solution may need four months or more of twice-daily use before any growth shows, and the guidance is to stop if there is no improvement after a year. The foam gives 12 to 24 weeks before you judge it. Headache is listed as a very common side effect. Unwanted hair growth elsewhere, including facial hair, is listed as common — which is the side effect most women want to know about and most pages skip. Many people also shed more for a couple of weeks starting two to six weeks in, which settles. Anyone with high blood pressure, treated or not, should speak to a pharmacist or GP before starting."
+        "text": "They are not magic either, and the official advice is honest about the timescale. The 2% solution may need four months or more of twice-daily use before any growth shows, and the guidance is to stop if there is no improvement after a year. The foam gives 12 to 24 weeks before you judge it. Headache is listed as a very common side effect. Unwanted hair growth elsewhere, including facial hair, is listed as common — which is the side effect most women want to know about and most pages skip. Some people also shed more for a couple of weeks starting two to six weeks in, which settles. Anyone with high blood pressure, treated or not, should not use either product, according to the official product information — ask a GP instead."
       },
       {
         "t": "p",
@@ -157,7 +157,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Dilute it. Essential oils are not meant to go on skin neat, and scalp irritation is the usual complaint. Patch test on your inner arm first and wait a day. Remember that in the 2015 trial itching rose significantly in the rosemary group too — less than with minoxidil, but it was not side-effect free. Give it six months, because that is when the one trial that found anything found it, and nothing happened at three. And be aware that the preparation used in a clinical trial and the bottle sold to you are not the same thing: strength is not standardised and labels rarely say."
+        "text": "Dilute it. Essential oils are not meant to go on skin neat, and scalp irritation is the usual complaint. Patch test on your inner arm first and wait a day. Remember that in the 2015 trial itching rose significantly in the rosemary group too — less than with minoxidil, but it was not side-effect free. Give it six months, because that is when the 2015 trial found its increase, and hair count had not moved at three. And be aware that the preparation used in a clinical trial and the bottle sold to you are not the same thing: strength is not standardised and labels rarely say."
       },
       {
         "t": "p",
@@ -169,7 +169,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "One trial, six months, a hundred men averaging twenty-four years old, about seven extra hairs per square centimetre, and no dummy treatment to compare against. That is the entire foundation under the rosemary oil trend. The 2025 placebo-controlled trial that followed found plain coconut oil doing nearly as well, and when rosemary is set against 5% minoxidil in a full analysis, minoxidil wins by more than twice what rosemary gained on its own."
+        "text": "One trial, six months, a hundred men averaging twenty-four years old, about seven extra hairs per square centimetre, and no dummy treatment to compare against. That is the entire foundation under the rosemary oil trend. A 2025 placebo-controlled trial found that plain coconut oil also produced significant improvements, though mostly smaller ones than the rosemary oils, and when rosemary is set against 5% minoxidil in a full analysis, minoxidil wins by more than twice what rosemary gained on its own."
       },
       {
         "t": "p",
@@ -191,7 +191,7 @@ export default {
             "url": "https://www.mdpi.com/1648-9144/62/7/1282"
           },
           {
-            "claim": "In the one placebo-controlled trial of rosemary oils, the plain coconut oil control group also improved significantly on every measure.",
+            "claim": "In a 2025 placebo-controlled trial of rosemary oils, the plain coconut oil control group also improved significantly on every measure.",
             "detail": "A double-blind, randomised, three-arm trial in India assigned 90 people aged 18 to 55 with thinning hair to rosemary-lavender oil, rosemary-castor oil or coconut oil for 90 days; 82 completed and were analysed (50 women, 32 men; mean age 38.89). In the coconut oil group, hair growth rate rose from 0.21 to 0.26 mm/day (+21.11% from baseline, p < 0.0001), hair thickness from 13.00 to 16.15 µm (+24.34%, p < 0.0001), hair density from 233 to 256.81 per sq cm (+9.97%, p < 0.0001), hair length +26.94% and hairs shed on the comb test −36.84%, all p < 0.0001. The stated statistical analysis used paired t-tests; between-group results are expressed as fold differences between percentage changes. The study was funded by Soulflower Pt Invent India Private Limited and one author declared employment with the company.",
             "cite": "Patel MN, Tuli N, Patel N, Merja A · Rosmagain™ as a natural therapeutic for hair regrowth and scalp health: a double-blind, randomized, three-armed, placebo-controlled clinical trial · Cureus 2025;17(6):e85906 · PMID 40656290",
             "url": "https://pubmed.ncbi.nlm.nih.gov/40656290/"
@@ -249,7 +249,7 @@ export default {
       },
       {
         "q": "How long does rosemary oil take to work?",
-        "a": "In the only trial to find anything, nothing had changed at three months and the increase appeared at six. So six months is the honest minimum before you decide, applying it twice daily as the trial did. If you are going to try it, start the clock properly — and get your iron, thyroid and blood sugar checked in the meantime rather than waiting out the six months first."
+        "a": "In the 2015 trial, hair count had not changed at three months and the increase appeared at six. So six months is the honest minimum before you decide, applying it twice daily as the trial did. If you are going to try it, start the clock properly — and get your iron, thyroid and blood sugar checked in the meantime rather than waiting out the six months first."
       },
       {
         "q": "Is rosemary oil safe to put on your scalp?",
@@ -293,7 +293,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "На третьому місяці не змінилося нічого в жодній групі. На шостому обидві групи мали статистично значуще збільшення кількості волосся порівняно зі стартом — і значущої різниці між групами не було в жодній точці. Свербіж шкіри голови зріс в обох групах і був значно частішим на міноксидилі, ніж на розмарині."
+        "text": "На третьому місяці кількість волосся не змінилася в жодній групі. На шостому обидві групи мали статистично значуще збільшення кількості волосся порівняно зі стартом — і значущої різниці між групами не було в жодній точці. Свербіж шкіри голови зріс в обох групах і був значно частішим на міноксидилі, ніж на розмарині."
       },
       {
         "t": "p",
@@ -309,11 +309,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "Затримайтеся на цих двох рядках. Квадратний сантиметр шкіри голови в таких дослідженнях на старті має трохи більше за двісті волосин. Тобто результат розмарину — це приблизно три зайві волосини на кожну сотню після шести місяців нанесення олії двічі на день. Це не ніщо: це реальна, виміряна, статистично значуща зміна. Це також і близько не те, що показують фотографії «до і після» в соцмережах."
+        "text": "Затримайтеся на цих двох рядках. Квадратний сантиметр шкіри голови в групі розмарину на старті мав близько 123 волосин. Тобто результат розмарину — це приблизно п'ять-шість зайвих волосин на кожну сотню після шести місяців нанесення олії двічі на день. Це не ніщо: це реальна, виміряна, статистично значуща зміна. Це також і близько не те, що показують фотографії «до і після» в соцмережах."
       },
       {
         "t": "p",
-        "text": "А розкид навколо цих середніх більший за самі середні в чотири-десять разів. Це важливо для знаменитого заголовка, бо «немає значущої різниці між групами» читають як «обидва засоби однаково хороші». Це не те саме. З такими розкиданими цифрами й п'ятдесятьма людьми в групі дослідження такого розміру змогло б побачити різницю між засобами, лише якби вона була дуже великою. Не знайти різниці — не те саме, що показати, що її немає, і це випробування ніколи не планувалося як доказ рівності."
+        "text": "А розкид навколо цих середніх більший за самі середні приблизно в п'ять-десять разів. Це важливо для знаменитого заголовка, бо «немає значущої різниці між групами» читають як «обидва засоби однаково хороші». Це не те саме. З такими розкиданими цифрами й п'ятдесятьма людьми в групі дослідження такого розміру змогло б побачити різницю між засобами, лише якби вона була дуже великою. Не знайти різниці — не те саме, що показати, що її немає, і це випробування ніколи не планувалося як доказ рівності."
       },
       {
         "t": "h",
@@ -333,7 +333,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Обидві групи в дослідженні 2015 року отримували активний засіб. Третьої групи, яка втирала б щось нейтральне, не було. Це важливіше, ніж звучить, бо кількість волосся змінюється й сама собою: випадіння має сезонність, люди, які потрапили в дослідження про волосся, починають поводитися з ним обережніше, а сам факт вимірювання змінює поведінку. Без групи з пустишкою неможливо сказати, яка частина шестимісячного покращення в кожній групі взагалі належить засобу. Дослідження було ще й простим сліпим: учасники не знали, що саме отримують, але оцінювачі не були засліплені так само."
+        "text": "Обидві групи в дослідженні 2015 року отримували активний засіб. Третьої групи, яка втирала б щось нейтральне, не було. Це важливіше, ніж звучить, бо кількість волосся змінюється й сама собою: випадіння має сезонність, люди, які потрапили в дослідження про волосся, починають поводитися з ним обережніше, а сам факт вимірювання змінює поведінку. Без групи з пустишкою неможливо сказати, яка частина шестимісячного покращення в кожній групі взагалі належить засобу. До того ж дослідження описане лише як просте сліпе, тобто не всі його учасники й дослідники були в невіданні щодо того, хто що отримує."
       },
       {
         "t": "h",
@@ -361,11 +361,11 @@ export default {
       },
       {
         "t": "p",
-        "text": "У дослідженні 2015 року був міноксидил 2%. Систематичний огляд 2026 року з мережевим метааналізом звів усі засоби від чоловічого типу випадіння в одну статистичну мережу, узявши за результат зміну щільності волосся на 24-му тижні. У ньому місцевий 5% міноксидил випередив олію розмарину на 15,17 волосини на квадратний сантиметр, із довірчим інтервалом від 2,87 до 27,39 — різниця, яку аналіз вважає реальною."
+        "text": "У дослідженні 2015 року був міноксидил 2%. Систематичний огляд 2026 року з мережевим метааналізом звів засоби поза інструкцією та міноксидил від чоловічого типу випадіння в одну статистичну мережу, узявши за результат зміну щільності волосся на 24-му тижні. У ньому місцевий 5% міноксидил випередив олію розмарину на 15,17 волосини на квадратний сантиметр, із довірчим інтервалом від 2,87 до 27,39 — різниця, яку аналіз вважає реальною."
       },
       {
         "t": "p",
-        "text": "Порівняйте це з приростом розмарину приблизно в 6,8 волосини на квадратний сантиметр у початковому дослідженні — і форма доказів стає зрозумілою. Олія розмарину не марна. Вона внизу списку, і відстань між нею та засобом, який можна купити в британській аптеці, більша за сам ефект, який розмарин дав."
+        "text": "Порівняйте це з приростом розмарину приблизно в 6,8 волосини на квадратний сантиметр у початковому дослідженні — і форма доказів стає зрозумілою. Олія розмарину не марна. У підсумку огляду її не названо серед ефективних варіантів, і відстань між нею та засобом, який можна купити в британській аптеці, більша за сам ефект, який розмарин дав."
       },
       {
         "t": "h",
@@ -393,7 +393,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Вони теж не чарівні, і офіційна інструкція чесна щодо строків. 2% розчину може знадобитися чотири місяці застосування двічі на день або більше, перш ніж з'явиться бодай якийсь ріст, і рекомендація — припинити, якщо за рік покращення немає. Піні дають від 12 до 24 тижнів. Головний біль зазначений як дуже частий побічний ефект. Небажаний ріст волосся в інших місцях, зокрема на обличчі, зазначений як частий — і це саме той побічний ефект, про який жінки хочуть знати, а більшість сторінок його оминає. У багатьох людей на другому-шостому тижні тимчасово посилюється випадіння, яке потім минає. Усім, хто має підвищений тиск, лікований чи ні, варто поговорити з фармацевтом або лікарем до початку."
+        "text": "Вони теж не чарівні, і офіційна інструкція чесна щодо строків. 2% розчину може знадобитися чотири місяці застосування двічі на день або більше, перш ніж з'явиться бодай якийсь ріст, і рекомендація — припинити, якщо за рік покращення немає. Піні дають від 12 до 24 тижнів. Головний біль зазначений як дуже частий побічний ефект. Небажаний ріст волосся в інших місцях, зокрема на обличчі, зазначений як частий — і це саме той побічний ефект, про який жінки хочуть знати, а більшість сторінок його оминає. У деяких людей на другому-шостому тижні тимчасово посилюється випадіння, яке потім минає. Тим, хто має підвищений тиск, лікований чи ні, за офіційною інструкцією не можна застосовувати жоден із цих засобів — натомість зверніться до лікаря."
       },
       {
         "t": "p",
@@ -409,7 +409,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Розводьте. Ефірні олії не призначені для нанесення на шкіру в чистому вигляді, і подразнення шкіри голови — звичайна скарга. Спершу зробіть тест на згині ліктя й зачекайте добу. Пам'ятайте, що в дослідженні 2015 року свербіж значуще зріс і в групі розмарину — рідше, ніж на міноксидилі, але він був. Дайте шість місяців, бо саме тоді єдине дослідження, яке щось знайшло, це знайшло, а на третьому місяці не було нічого. І майте на увазі, що препарат із клінічного дослідження й пляшечка, яку продають вам, — не те саме: концентрація не стандартизована, а етикетки рідко її вказують."
+        "text": "Розводьте. Ефірні олії не призначені для нанесення на шкіру в чистому вигляді, і подразнення шкіри голови — звичайна скарга. Спершу зробіть тест на згині ліктя й зачекайте добу. Пам'ятайте, що в дослідженні 2015 року свербіж значуще зріс і в групі розмарину — рідше, ніж на міноксидилі, але він був. Дайте шість місяців, бо саме тоді дослідження 2015 року побачило приріст, а на третьому місяці кількість волосся не змінилася. І майте на увазі, що препарат із клінічного дослідження й пляшечка, яку продають вам, — не те саме: концентрація не стандартизована, а етикетки рідко її вказують."
       },
       {
         "t": "p",
@@ -421,7 +421,7 @@ export default {
       },
       {
         "t": "p",
-        "text": "Одне дослідження, шість місяців, сто чоловіків із середнім віком двадцять чотири роки, близько семи зайвих волосин на квадратний сантиметр і жодної групи порівняння з пустишкою. Це весь фундамент під трендом на олію розмарину. Плацебо-контрольоване дослідження 2025 року показало, що звичайна кокосова олія дає майже те саме, а коли розмарин ставлять проти 5% міноксидилу в повному аналізі, міноксидил виграє більш ніж удвічі від того, що розмарин дав сам по собі."
+        "text": "Одне дослідження, шість місяців, сто чоловіків із середнім віком двадцять чотири роки, близько семи зайвих волосин на квадратний сантиметр і жодної групи порівняння з пустишкою. Це весь фундамент під трендом на олію розмарину. Плацебо-контрольоване дослідження 2025 року показало, що звичайна кокосова олія теж дає значущі покращення, хоч здебільшого менші, ніж олії з розмарином, а коли розмарин ставлять проти 5% міноксидилу в повному аналізі, міноксидил виграє більш ніж удвічі від того, що розмарин дав сам по собі."
       },
       {
         "t": "p",
@@ -443,7 +443,7 @@ export default {
             "url": "https://www.mdpi.com/1648-9144/62/7/1282"
           },
           {
-            "claim": "У єдиному плацебо-контрольованому дослідженні олій розмарину контрольна група зі звичайною кокосовою олією також значуще покращилася за всіма показниками.",
+            "claim": "У плацебо-контрольованому дослідженні олій розмарину 2025 року контрольна група зі звичайною кокосовою олією також значуще покращилася за всіма показниками.",
             "detail": "Подвійне сліпе рандомізоване тригрупове дослідження в Індії розподілило 90 людей віком від 18 до 55 років із порідінням волосся на олію розмарину з лавандою, розмарину з рициною або кокосову олію на 90 днів; 82 особи завершили й увійшли в аналіз (50 жінок, 32 чоловіки; середній вік 38,89). У групі кокосової олії швидкість росту волосся зросла з 0,21 до 0,26 мм/день (+21,11% від старту, p < 0,0001), товщина волосини — з 13,00 до 16,15 мкм (+24,34%, p < 0,0001), щільність — з 233 до 256,81 на кв. см (+9,97%, p < 0,0001), довжина +26,94%, а кількість волосин на тесті з гребінцем −36,84%, усе з p < 0,0001. Заявлений статистичний аналіз використовував парні t-тести; результати між групами подані як кратні співвідношення відсоткових змін. Дослідження профінансувала компанія Soulflower Pt Invent India Private Limited, і один з авторів задекларував роботу в цій компанії.",
             "cite": "Patel MN, Tuli N, Patel N, Merja A · Rosmagain™ as a natural therapeutic for hair regrowth and scalp health: a double-blind, randomized, three-armed, placebo-controlled clinical trial · Cureus 2025;17(6):e85906 · PMID 40656290",
             "url": "https://pubmed.ncbi.nlm.nih.gov/40656290/"
@@ -501,7 +501,7 @@ export default {
       },
       {
         "q": "Скільки часу потрібно олії розмарину, щоб подіяти?",
-        "a": "У єдиному дослідженні, яке щось знайшло, на третьому місяці не змінилося нічого, а приріст з'явився на шостому. Тож шість місяців — чесний мінімум, перш ніж вирішувати, із нанесенням двічі на день, як було в дослідженні. Якщо збираєтеся пробувати, запустіть відлік одразу — і паралельно перевірте залізо, щитоподібну залозу й цукор крові, а не після цих шести місяців."
+        "a": "У дослідженні 2015 року на третьому місяці кількість волосся не змінилася, а приріст з'явився на шостому. Тож шість місяців — чесний мінімум, перш ніж вирішувати, із нанесенням двічі на день, як було в дослідженні. Якщо збираєтеся пробувати, запустіть відлік одразу — і паралельно перевірте залізо, щитоподібну залозу й цукор крові, а не після цих шести місяців."
       },
       {
         "q": "Чи безпечно наносити олію розмарину на шкіру голови?",
